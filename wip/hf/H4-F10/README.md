@@ -1,0 +1,39 @@
+# H4-F10: Buy outcomes x Resource waste/fragility
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `2` direct, `97` partial, `6` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome, that keeps every retry, dead run, outage break, and unit-cost denominator visible on the public bill
+
+## Verifiable Bar to Eclipse Expectations
+
+Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests
+
+## Capability Anchors
+
+- Direct (`2`): DL, F
+- Partial (`1`, sample): A, AA, AB, AD, AE, AF, AV, AW, AX, AY, AZ, B (+85 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H4-F10`
+
+## Existing Public References
+
+- https://github.com/staccDOTsol/ttfx-zoo/tree/d8455ffff44c097fd0cd7786fd7a59692a04bb61/alternates
+- https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/gates.json
+- https://github.com/staccDOTsol/ttfx-zoo/blob/c00d0e331327f2d33bf9d3d0cd11868702ef028e/README.md
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

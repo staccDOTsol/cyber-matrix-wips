@@ -1,0 +1,26 @@
+{
+  "cell": "T-F2",
+  "capability_id": "T",
+  "capability_name": "Cairn coordination/replay",
+  "axis_id": "F2",
+  "axis_role": "fear",
+  "axis_label": "Pre-conflict compromise",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": true,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-T-F2"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/Cairn"
+  ],
+  "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+  "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/T-F2",
+  "civilian_defensive_only": true
+}

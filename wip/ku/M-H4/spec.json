@@ -1,0 +1,26 @@
+{
+  "cell": "M-H4",
+  "capability_id": "M",
+  "capability_name": "HoloIO Realtime",
+  "axis_id": "H4",
+  "axis_role": "hope",
+  "axis_label": "Buy outcomes",
+  "score": 2,
+  "tier": "current-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-M-H4"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+  ],
+  "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+  "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+  "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+  "wip_path": "wip/ku/M-H4",
+  "civilian_defensive_only": true
+}

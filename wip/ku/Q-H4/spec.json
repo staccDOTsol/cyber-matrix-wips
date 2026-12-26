@@ -1,0 +1,27 @@
+{
+  "cell": "Q-H4",
+  "capability_id": "Q",
+  "capability_name": "Qwencoin deterministic verification",
+  "axis_id": "H4",
+  "axis_role": "hope",
+  "axis_label": "Buy outcomes",
+  "score": 2,
+  "tier": "current-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-Q-H4"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+    "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+  ],
+  "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+  "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+  "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+  "wip_path": "wip/ku/Q-H4",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,40 @@
+# H2-F7: Outage resilience x Expertise outside procurement
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `64` partial, `41` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios, that packages open, vendor-neutral specs and public receipts an outside reviewer can inspect and rerun with no contract
+
+## Verifiable Bar to Eclipse Expectations
+
+Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope
+
+## Capability Anchors
+
+- Direct (`2`): none
+- Partial (`1`, sample): AA, AB, AE, AV, AW, AY, AZ, BA, BD, BF, BH, BI (+52 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H2-F7`
+- `CYBER-2026-H2-F7-1`
+- `CYBER-2026-H2-F7-2`
+- `CYBER-2026-H2-F7-3`
+
+## Existing Public References
+
+- None attached yet in intake metadata.
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

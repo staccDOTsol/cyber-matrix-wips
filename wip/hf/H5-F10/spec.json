@@ -1,0 +1,53 @@
+{
+  "cell": "H5-F10",
+  "hope_id": "H5",
+  "fear_id": "F10",
+  "hope_label": "Information sharing",
+  "fear_label": "Resource waste/fragility",
+  "hope_basis": "stated",
+  "fear_basis": "inferred",
+  "basis": "stated x inferred",
+  "quadrant": "stated_h_inferred_f",
+  "quadrant_label": "Stated H x Inferred F",
+  "score": 1,
+  "tier": "willbe-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 0,
+  "score_1_count": 96,
+  "score_0_count": 9,
+  "cap_ids_score_2": [],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H5-F10",
+    "CYBER-2026-H5-F10-1",
+    "CYBER-2026-H5-F10-2",
+    "CYBER-2026-H5-F10-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/blackrock-audit-lean/tree/b255bada4840",
+    "https://github.com/staccDOTsol/cascades-lean/tree/56aac5ea272d",
+    "https://github.com/staccDOTsol/commits-not-compass/tree/f95dc9713821"
+  ],
+  "deliverable": "Build and maintain one inspectable public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust, that keeps every retry, dead run, outage break, and unit-cost denominator visible on the public bill",
+  "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
+  "wip_path": "wip/hf/H5-F10",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,58 @@
+{
+  "cell": "H6-F8",
+  "hope_id": "H6",
+  "fear_id": "F8",
+  "hope_label": "Lower unit cost",
+  "fear_label": "Opacity and false confidence",
+  "hope_basis": "inferred",
+  "fear_basis": "inferred",
+  "basis": "inferred x inferred",
+  "quadrant": "inferred_5x5",
+  "quadrant_label": "Inferred H6-10 x F6-10",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 7,
+  "score_1_count": 94,
+  "score_0_count": 4,
+  "cap_ids_score_2": [
+    "BJ",
+    "BM",
+    "BO",
+    "BP",
+    "BZ",
+    "DL",
+    "F"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H6-F8"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/openzoo-bench/blob/1a3d6e8195f674f87aede8a56c2f52481f3f135f/benchmark_results_clean.json",
+    "https://github.com/staccDOTsol/openzoo-bench/blob/1a3d6e8195f674f87aede8a56c2f52481f3f135f/benchmark_results_archive.json",
+    "https://github.com/staccDOTsol/openzoo-bench/blob/1a3d6e8195f674f87aede8a56c2f52481f3f135f/memory_arm2_results.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public apples-to-apples cost-per-verified-outcome ledger including retries, failed calls, and hardware amortized cost, that publishes raw failures, withdrawn claims, confidence bounds, and negative tests beside every passing headline metric",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H6-F8",
+  "civilian_defensive_only": true
+}

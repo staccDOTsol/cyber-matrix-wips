@@ -1,0 +1,53 @@
+{
+  "cell": "H8-F10",
+  "hope_id": "H8",
+  "fear_id": "F10",
+  "hope_label": "Independent auditability",
+  "fear_label": "Resource waste/fragility",
+  "hope_basis": "inferred",
+  "fear_basis": "inferred",
+  "basis": "inferred x inferred",
+  "quadrant": "inferred_5x5",
+  "quadrant_label": "Inferred H6-10 x F6-10",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 2,
+  "score_1_count": 102,
+  "score_0_count": 1,
+  "cap_ids_score_2": [
+    "DL",
+    "F"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H8-F10"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/ttfx-zoo/tree/d8455ffff44c097fd0cd7786fd7a59692a04bb61/alternates",
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/gates.json",
+    "https://github.com/staccDOTsol/ttfx-zoo/blob/c00d0e331327f2d33bf9d3d0cd11868702ef028e/README.md"
+  ],
+  "deliverable": "Build and maintain one inspectable public reproducible verifier script (zero-sorry proof, Merkle/hash check, or RPC re-read) with raw input bytes, that keeps every retry, dead run, outage break, and unit-cost denominator visible on the public bill",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H8-F10",
+  "civilian_defensive_only": true
+}

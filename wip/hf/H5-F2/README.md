@@ -1,0 +1,42 @@
+# H5-F2: Information sharing x Pre-conflict compromise
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `33` partial, `72` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust, that adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits
+
+## Verifiable Bar to Eclipse Expectations
+
+Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope
+
+## Capability Anchors
+
+- Direct (`2`): none
+- Partial (`1`, sample): A, AZ, B, BA, BB, BK, CE, CG, CI, CJ, CL, CO (+21 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H5-F2`
+- `CYBER-2026-H5-F2-1`
+- `CYBER-2026-H5-F2-2`
+- `CYBER-2026-H5-F2-3`
+
+## Existing Public References
+
+- https://github.com/staccDOTsol/blackrock-audit-lean/tree/b255bada4840
+- https://github.com/staccDOTsol/cascades-lean/tree/56aac5ea272d
+- https://github.com/staccDOTsol/commits-not-compass/tree/f95dc9713821
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

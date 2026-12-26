@@ -1,0 +1,38 @@
+# KU U-H1: Composer-rescue discovery x Machine-speed defense
+
+**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H1` (`hope`) | **Gist Revision:** `b4b9a869`  
+**Evidence Note:** Public or mixed evidence class.
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Row Baseline
+
+Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary
+
+## Axis Target
+
+Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks
+
+## Verifiable Bar to Eclipse Expectations
+
+Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact
+
+## Linked Intake Keys
+
+- `CYBER-2026-KU-U-H1`
+
+## Existing Public References
+
+- https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4
+- https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md
+- https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

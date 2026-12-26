@@ -1,0 +1,26 @@
+{
+  "cell": "P-F1",
+  "capability_id": "P",
+  "capability_name": "ZeroKnows demand routing",
+  "axis_id": "F1",
+  "axis_role": "fear",
+  "axis_label": "Model theft/tampering",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-P-F1"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+  ],
+  "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+  "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/P-F1",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,40 @@
+# H3-F1: Frontier-model fluency x Model theft/tampering
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `28` partial, `77` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers, that separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits
+
+## Verifiable Bar to Eclipse Expectations
+
+Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope
+
+## Capability Anchors
+
+- Direct (`2`): none
+- Partial (`1`, sample): AA, AE, AW, BH, BL, BU, BX, CA, CD, CE, CF, CG (+16 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H3-F1`
+- `CYBER-2026-H3-F1-1`
+- `CYBER-2026-H3-F1-2`
+- `CYBER-2026-H3-F1-3`
+
+## Existing Public References
+
+- None attached yet in intake metadata.
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

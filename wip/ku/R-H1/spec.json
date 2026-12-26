@@ -1,0 +1,24 @@
+{
+  "cell": "R-H1",
+  "capability_id": "R",
+  "capability_name": "Pinky multi-device interface",
+  "axis_id": "H1",
+  "axis_role": "hope",
+  "axis_label": "Machine-speed defense",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": true,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-R-H1"
+  ],
+  "errors": {},
+  "public_refs": [],
+  "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+  "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/R-H1",
+  "civilian_defensive_only": true
+}

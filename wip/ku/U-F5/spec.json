@@ -1,0 +1,28 @@
+{
+  "cell": "U-F5",
+  "capability_id": "U",
+  "capability_name": "Composer-rescue discovery",
+  "axis_id": "F5",
+  "axis_role": "fear",
+  "axis_label": "Vulnerable external deps",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-U-F5"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+    "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+    "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+  ],
+  "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+  "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/U-F5",
+  "civilian_defensive_only": true
+}

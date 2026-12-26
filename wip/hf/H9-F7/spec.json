@@ -1,0 +1,53 @@
+{
+  "cell": "H9-F7",
+  "hope_id": "H9",
+  "fear_id": "F7",
+  "hope_label": "Accountable delegation",
+  "fear_label": "Expertise outside procurement",
+  "hope_basis": "inferred",
+  "fear_basis": "inferred",
+  "basis": "inferred x inferred",
+  "quadrant": "inferred_5x5",
+  "quadrant_label": "Inferred H6-10 x F6-10",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 3,
+  "score_1_count": 98,
+  "score_0_count": 4,
+  "cap_ids_score_2": [
+    "BJ",
+    "CO",
+    "I"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AB",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B",
+    "BA",
+    "BB"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H9-F7"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/openzoo/tree/c6092e906e45",
+    "https://github.com/staccDOTsol/holosol-iaas/tree/1012a52ff639"
+  ],
+  "deliverable": "Build and maintain one inspectable public scoped authorization policy, expiring approval receipt, revocation drill, and fail-closed rejection log, that packages open, vendor-neutral specs and public receipts an outside reviewer can inspect and rerun with no contract",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H9-F7",
+  "civilian_defensive_only": true
+}

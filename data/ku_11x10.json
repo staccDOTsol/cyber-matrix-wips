@@ -1,0 +1,2981 @@
+{
+  "matrix": "ku_11x10_expanded",
+  "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_sha": "b4b9a869099b400489b62246b9199cc764eab41d",
+  "gist_sha_short": "b4b9a869",
+  "gist_updated_at": "2026-12-26T00:39:11Z",
+  "total_cells": 110,
+  "counts": {
+    "score_2": 19,
+    "score_1": 51,
+    "score_0": 40,
+    "non_2": 91,
+    "owner_local_score_2": 4,
+    "deferred_cells": 0,
+    "queued_cells": 110,
+    "active_wip_cells": 0
+  },
+  "axes": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "rows_meta": [
+    {
+      "capability_id": "K",
+      "name": "Birth-image portable provenance",
+      "score_2": 3,
+      "score_1": 4,
+      "score_0": 3
+    },
+    {
+      "capability_id": "L",
+      "name": "Birth-image confidentiality/integrity",
+      "score_2": 0,
+      "score_1": 6,
+      "score_0": 4
+    },
+    {
+      "capability_id": "M",
+      "name": "HoloIO Realtime",
+      "score_2": 2,
+      "score_1": 4,
+      "score_0": 4
+    },
+    {
+      "capability_id": "N",
+      "name": "HoloIO signed decision routing",
+      "score_2": 2,
+      "score_1": 4,
+      "score_0": 4
+    },
+    {
+      "capability_id": "O",
+      "name": "Triple Node observations",
+      "score_2": 2,
+      "score_1": 4,
+      "score_0": 4
+    },
+    {
+      "capability_id": "P",
+      "name": "ZeroKnows demand routing",
+      "score_2": 2,
+      "score_1": 4,
+      "score_0": 4
+    },
+    {
+      "capability_id": "Q",
+      "name": "Qwencoin deterministic verification",
+      "score_2": 3,
+      "score_1": 4,
+      "score_0": 3
+    },
+    {
+      "capability_id": "R",
+      "name": "Pinky multi-device interface",
+      "score_2": 0,
+      "score_1": 5,
+      "score_0": 5
+    },
+    {
+      "capability_id": "S",
+      "name": "NOCA native tools",
+      "score_2": 1,
+      "score_1": 5,
+      "score_0": 4
+    },
+    {
+      "capability_id": "T",
+      "name": "Cairn coordination/replay",
+      "score_2": 3,
+      "score_1": 4,
+      "score_0": 3
+    },
+    {
+      "capability_id": "U",
+      "name": "Composer-rescue discovery",
+      "score_2": 1,
+      "score_1": 7,
+      "score_0": 2
+    }
+  ],
+  "cells": [
+    {
+      "cell": "K-H1",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/K-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-H2",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/K-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-H3",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/K-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-H4",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/K-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-H5",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/K-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-F1",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/K-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-F2",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/K-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-F3",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/K-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-F4",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/K-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "K-F5",
+      "capability_id": "K",
+      "capability_name": "Birth-image portable provenance",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-K-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+      ],
+      "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/K-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-H1",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/L-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-H2",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/L-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-H3",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/L-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-H4",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/L-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-H5",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/L-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-F1",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/L-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-F2",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/L-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-F3",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/L-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-F4",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/L-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "L-F5",
+      "capability_id": "L",
+      "capability_name": "Birth-image confidentiality/integrity",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-L-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+        "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+        "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+      ],
+      "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/L-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-H1",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/M-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-H2",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/M-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-H3",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/M-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-H4",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/M-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-H5",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/M-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-F1",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/M-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-F2",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/M-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-F3",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/M-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-F4",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/M-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "M-F5",
+      "capability_id": "M",
+      "capability_name": "HoloIO Realtime",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-M-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+      ],
+      "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/M-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-H1",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/N-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-H2",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/N-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-H3",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/N-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-H4",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/N-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-H5",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/N-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-F1",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/N-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-F2",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/N-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-F3",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/N-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-F4",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/N-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "N-F5",
+      "capability_id": "N",
+      "capability_name": "HoloIO signed decision routing",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-N-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+      ],
+      "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/N-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-H1",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/O-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-H2",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/O-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-H3",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/O-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-H4",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/O-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-H5",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/O-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-F1",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/O-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-F2",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/O-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-F3",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/O-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-F4",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/O-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "O-F5",
+      "capability_id": "O",
+      "capability_name": "Triple Node observations",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-O-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+      ],
+      "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/O-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-H1",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/P-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-H2",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/P-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-H3",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/P-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-H4",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/P-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-H5",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/P-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-F1",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/P-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-F2",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/P-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-F3",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/P-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-F4",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/P-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "P-F5",
+      "capability_id": "P",
+      "capability_name": "ZeroKnows demand routing",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-P-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+      ],
+      "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/P-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-H1",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/Q-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-H2",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/Q-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-H3",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/Q-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-H4",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/Q-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-H5",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/Q-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-F1",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/Q-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-F2",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/Q-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-F3",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/Q-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-F4",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/Q-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "Q-F5",
+      "capability_id": "Q",
+      "capability_name": "Qwencoin deterministic verification",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-Q-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+        "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+      ],
+      "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/Q-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-H1",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-H1"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/R-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-H2",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-H2"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/R-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-H3",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-H3"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/R-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-H4",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-H4"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/R-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-H5",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-H5"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/R-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-F1",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-F1"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/R-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-F2",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-F2"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/R-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-F3",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-F3"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/R-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-F4",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-F4"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/R-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "R-F5",
+      "capability_id": "R",
+      "capability_name": "Pinky multi-device interface",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-R-F5"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/R-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-H1",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-H1"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/S-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-H2",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-H2"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/S-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-H3",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-H3"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/S-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-H4",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-H4"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/S-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-H5",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-H5"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/S-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-F1",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-F1"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/S-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-F2",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-F2"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/S-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-F3",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-F3"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/S-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-F4",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-F4"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/S-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "S-F5",
+      "capability_id": "S",
+      "capability_name": "NOCA native tools",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-S-F5"
+      ],
+      "errors": {},
+      "public_refs": [],
+      "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/S-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-H1",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/T-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-H2",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/T-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-H3",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/T-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-H4",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/T-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-H5",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/T-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-F1",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/T-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-F2",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/T-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-F3",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/T-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-F4",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/T-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "T-F5",
+      "capability_id": "T",
+      "capability_name": "Cairn coordination/replay",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": true,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-T-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/Cairn"
+      ],
+      "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/T-F5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-H1",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "H1",
+      "axis_role": "hope",
+      "axis_label": "Machine-speed defense",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-H1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-H1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-H2",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "H2",
+      "axis_role": "hope",
+      "axis_label": "Outage resilience",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-H2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/U-H2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-H3",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "H3",
+      "axis_role": "hope",
+      "axis_label": "Frontier-model fluency",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-H3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-H3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-H4",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "H4",
+      "axis_role": "hope",
+      "axis_label": "Buy outcomes",
+      "score": 2,
+      "tier": "current-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-H4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+      "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
+      "wip_path": "wip/ku/U-H4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-H5",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "H5",
+      "axis_role": "hope",
+      "axis_label": "Information sharing",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-H5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-H5",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-F1",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "F1",
+      "axis_role": "fear",
+      "axis_label": "Model theft/tampering",
+      "score": 0,
+      "tier": "gap-0",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-F1"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+      "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+      "wip_path": "wip/ku/U-F1",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-F2",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "F2",
+      "axis_role": "fear",
+      "axis_label": "Pre-conflict compromise",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-F2"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-F2",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-F3",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "F3",
+      "axis_role": "fear",
+      "axis_label": "AI-speed attacks",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-F3"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-F3",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-F4",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "F4",
+      "axis_role": "fear",
+      "axis_label": "Slow delivery/bureaucracy",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-F4"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-F4",
+      "civilian_defensive_only": true
+    },
+    {
+      "cell": "U-F5",
+      "capability_id": "U",
+      "capability_name": "Composer-rescue discovery",
+      "axis_id": "F5",
+      "axis_role": "fear",
+      "axis_label": "Vulnerable external deps",
+      "score": 1,
+      "tier": "willbe-2",
+      "owner_local_only": false,
+      "status": "queued",
+      "intake_status": "new",
+      "spec_status": "wip-spec-published",
+      "linked_keys": [
+        "CYBER-2026-KU-U-F5"
+      ],
+      "errors": {},
+      "public_refs": [
+        "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+        "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+      ],
+      "row_baseline": "Composer-rescue live interface discovery (77,715 IDs CSV hash + 250/250 sampled, 0 named); publish benign defensive coverage audit with explicit non-exploit boundary",
+      "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+      "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+      "wip_path": "wip/ku/U-F5",
+      "civilian_defensive_only": true
+    }
+  ]
+}

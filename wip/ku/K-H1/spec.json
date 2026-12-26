@@ -1,0 +1,26 @@
+{
+  "cell": "K-H1",
+  "capability_id": "K",
+  "capability_name": "Birth-image portable provenance",
+  "axis_id": "H1",
+  "axis_role": "hope",
+  "axis_label": "Machine-speed defense",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-K-H1"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
+  ],
+  "row_baseline": "Public tree.json Merkle inclusion proofs (194/194); upgrade beyond static snapshot to third-party continuous availability and identity-distinctness checks",
+  "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/K-H1",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,52 @@
+{
+  "cell": "H1-F7",
+  "hope_id": "H1",
+  "fear_id": "F7",
+  "hope_label": "Machine-speed defense",
+  "fear_label": "Expertise outside procurement",
+  "hope_basis": "stated",
+  "fear_basis": "inferred",
+  "basis": "stated x inferred",
+  "quadrant": "stated_h_inferred_f",
+  "quadrant_label": "Stated H x Inferred F",
+  "score": 1,
+  "tier": "willbe-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 0,
+  "score_1_count": 15,
+  "score_0_count": 90,
+  "cap_ids_score_2": [],
+  "cap_ids_score_1_sample": [
+    "BK",
+    "CE",
+    "CF",
+    "CG",
+    "CP",
+    "CX",
+    "CY",
+    "DC",
+    "DD",
+    "DF",
+    "J",
+    "L"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H1-F7",
+    "CYBER-2026-H1-F7-1",
+    "CYBER-2026-H1-F7-2",
+    "CYBER-2026-H1-F7-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json",
+    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks, that packages open, vendor-neutral specs and public receipts an outside reviewer can inspect and rerun with no contract",
+  "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
+  "wip_path": "wip/hf/H1-F7",
+  "civilian_defensive_only": true
+}

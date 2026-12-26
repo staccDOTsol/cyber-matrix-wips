@@ -1,0 +1,53 @@
+{
+  "cell": "H6-F3",
+  "hope_id": "H6",
+  "fear_id": "F3",
+  "hope_label": "Lower unit cost",
+  "fear_label": "AI-speed attacks",
+  "hope_basis": "inferred",
+  "fear_basis": "stated",
+  "basis": "inferred x stated",
+  "quadrant": "inferred_h_stated_f",
+  "quadrant_label": "Inferred H x Stated F",
+  "score": 1,
+  "tier": "willbe-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 0,
+  "score_1_count": 15,
+  "score_0_count": 90,
+  "cap_ids_score_2": [],
+  "cap_ids_score_1_sample": [
+    "BK",
+    "BL",
+    "CP",
+    "CX",
+    "DC",
+    "DD",
+    "DE",
+    "DF",
+    "DG",
+    "DH",
+    "J",
+    "U"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H6-F3",
+    "CYBER-2026-H6-F3-1",
+    "CYBER-2026-H6-F3-2",
+    "CYBER-2026-H6-F3-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
+    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public apples-to-apples cost-per-verified-outcome ledger including retries, failed calls, and hardware amortized cost, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+  "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
+  "wip_path": "wip/hf/H6-F3",
+  "civilian_defensive_only": true
+}

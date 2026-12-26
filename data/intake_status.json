@@ -1,0 +1,151 @@
+{
+  "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_sha": "b4b9a869099b400489b62246b9199cc764eab41d",
+  "gist_sha_short": "b4b9a869",
+  "gist_updated_at": "2026-12-26T00:39:11Z",
+  "baseline_rev": "5a191d41",
+  "synced_at": "2026-12-26T00:46:43Z",
+  "intake_source": "sanitized-local-snapshot",
+  "total_cyber_rows": 375,
+  "status_counts": {
+    "deferred": 165,
+    "new": 150,
+    "queued": 60
+  },
+  "pattern_counts": {
+    "hf_gap_tasks": 165,
+    "hf_wip": 100,
+    "ku_wip": 110
+  },
+  "intake_revs": {
+    "43247b0c": 222,
+    "5a191d41": 153
+  },
+  "coverage": {
+    "hf_not2_covered": 44,
+    "hf_not2_total": 44,
+    "hf_wip_covered": 100,
+    "hf_wip_total": 100,
+    "ku_all_covered": 110,
+    "ku_all_total": 110,
+    "ku_non2_covered": 91,
+    "ku_non2_total": 91
+  },
+  "promoted_cells": [
+    "H10-F6",
+    "H2-F4",
+    "H3-F4",
+    "H3-F7",
+    "H4-F4",
+    "H5-F4",
+    "H6-F4",
+    "H6-F7",
+    "H7-F4",
+    "H8-F4",
+    "H9-F4"
+  ],
+  "dropped_cells": [
+    "H2-F3",
+    "H3-F3",
+    "H4-F3",
+    "H5-F3"
+  ],
+  "deferred_error_count": 8,
+  "deferred_errors": [
+    {
+      "key": "CYBER-2026-H1-F1-1",
+      "cell": "H1-F1",
+      "task_type": "source-evidence",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 3,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F1-2",
+      "cell": "H1-F1",
+      "task_type": "measurement",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 2,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F1-3",
+      "cell": "H1-F1",
+      "task_type": "acceptance-contract",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 2,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F2-1",
+      "cell": "H1-F2",
+      "task_type": "source-evidence",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 3,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F2-2",
+      "cell": "H1-F2",
+      "task_type": "measurement",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 3,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F2-3",
+      "cell": "H1-F2",
+      "task_type": "acceptance-contract",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 2,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F3-1",
+      "cell": "H1-F3",
+      "task_type": "source-evidence",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 3,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F3-2",
+      "cell": "H1-F3",
+      "task_type": "measurement",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 2,
+      "error_codes": [
+        "triage_intent_error: HTTP Error 409: Conflict"
+      ]
+    }
+  ]
+}

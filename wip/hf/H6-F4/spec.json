@@ -1,0 +1,56 @@
+{
+  "cell": "H6-F4",
+  "hope_id": "H6",
+  "fear_id": "F4",
+  "hope_label": "Lower unit cost",
+  "fear_label": "Slow delivery/bureaucracy",
+  "hope_basis": "inferred",
+  "fear_basis": "stated",
+  "basis": "inferred x stated",
+  "quadrant": "inferred_h_stated_f",
+  "quadrant_label": "Inferred H x Stated F",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "promoted",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 2,
+  "score_1_count": 95,
+  "score_0_count": 8,
+  "cap_ids_score_2": [
+    "BJ",
+    "BP"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "BA"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H6-F4",
+    "CYBER-2026-H6-F4-1",
+    "CYBER-2026-H6-F4-2",
+    "CYBER-2026-H6-F4-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/sweep_20260814T000832.json",
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/sweep_20260814T004537.json",
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/sweep_20260813T235220.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public apples-to-apples cost-per-verified-outcome ledger including retries, failed calls, and hardware amortized cost, that publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H6-F4",
+  "civilian_defensive_only": true
+}

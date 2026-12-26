@@ -1,0 +1,38 @@
+# H5-F6: Information sharing x Asymmetric diffusion
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `9` direct, `87` partial, `9` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust, that documents safe dual-use boundaries, access-control gates, and benign verification-only scope for small operators
+
+## Verifiable Bar to Eclipse Expectations
+
+Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests
+
+## Capability Anchors
+
+- Direct (`2`): AV, AW, BL, BW, DP, K, V, W, X
+- Partial (`1`, sample): A, AA, AB, AD, AE, AF, AX, AY, AZ, B, BA, BB (+75 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H5-F6`
+
+## Existing Public References
+
+- https://huggingface.co/staccs/HoloIO-1/blob/534f0bd2ad4281125a3976a76cf8ec13f515f95a/evidence/cluster_main.json
+- https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

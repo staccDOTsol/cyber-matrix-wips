@@ -1,0 +1,26 @@
+{
+  "cell": "N-F5",
+  "capability_id": "N",
+  "capability_name": "HoloIO signed decision routing",
+  "axis_id": "F5",
+  "axis_role": "fear",
+  "axis_label": "Vulnerable external deps",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-N-F5"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/nvidia_decision_conformance.json"
+  ],
+  "row_baseline": "HoloIO signed local decision routing (11/11 self-run); upgrade to external rerun and quality/availability baseline across routes",
+  "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/N-F5",
+  "civilian_defensive_only": true
+}

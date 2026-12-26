@@ -1,0 +1,24 @@
+{
+  "cell": "S-F3",
+  "capability_id": "S",
+  "capability_name": "NOCA native tools",
+  "axis_id": "F3",
+  "axis_role": "fear",
+  "axis_label": "AI-speed attacks",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": true,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-S-F3"
+  ],
+  "errors": {},
+  "public_refs": [],
+  "row_baseline": "NOCA heterogeneous native tools (owner-local only, 1 two); publish sanitized public receipt bundle with reproducible read-only tool call. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+  "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/S-F3",
+  "civilian_defensive_only": true
+}

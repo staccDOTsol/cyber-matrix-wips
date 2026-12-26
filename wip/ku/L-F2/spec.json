@@ -1,0 +1,28 @@
+{
+  "cell": "L-F2",
+  "capability_id": "L",
+  "capability_name": "Birth-image confidentiality/integrity",
+  "axis_id": "F2",
+  "axis_role": "fear",
+  "axis_label": "Pre-conflict compromise",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-L-F2"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+    "https://github.com/staccDOTsol/birth-image-agent/tree/fdbe75fa633c2fc3e355271135d62e87b538198c",
+    "https://github.com/staccDOTsol/birth-image-runtime-archive/tree/837446c458091ebcafc1ddacef7ad05bfd2bb023"
+  ],
+  "row_baseline": "Confidentiality/integrity (0 twos); resolve README self-contradiction on TDX quotes and publish verifiable attestation or explicit scoped limit (no raw quote bytes kept)",
+  "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/L-F2",
+  "civilian_defensive_only": true
+}

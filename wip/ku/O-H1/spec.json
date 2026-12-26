@@ -1,0 +1,26 @@
+{
+  "cell": "O-H1",
+  "capability_id": "O",
+  "capability_name": "Triple Node observations",
+  "axis_id": "H1",
+  "axis_role": "hope",
+  "axis_label": "Machine-speed defense",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-O-H1"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/triple-node/blob/a8efa2429f97a4afbe44797623f50fbedb96a7b6/evm-mainnet-demo.json"
+  ],
+  "row_baseline": "Triple Node independent mainnet observations (digest + 6/6 live RPC check); publish raw RPC response logs and multi-observer anchoring",
+  "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/O-H1",
+  "civilian_defensive_only": true
+}

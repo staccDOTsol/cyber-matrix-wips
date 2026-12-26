@@ -1,0 +1,51 @@
+{
+  "cell": "H9-F4",
+  "hope_id": "H9",
+  "fear_id": "F4",
+  "hope_label": "Accountable delegation",
+  "fear_label": "Slow delivery/bureaucracy",
+  "hope_basis": "inferred",
+  "fear_basis": "stated",
+  "basis": "inferred x stated",
+  "quadrant": "inferred_h_stated_f",
+  "quadrant_label": "Inferred H x Stated F",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "promoted",
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 1,
+  "score_1_count": 96,
+  "score_0_count": 8,
+  "cap_ids_score_2": [
+    "BJ"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AB",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "BA",
+    "BB",
+    "BC"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H9-F4",
+    "CYBER-2026-H9-F4-1",
+    "CYBER-2026-H9-F4-2",
+    "CYBER-2026-H9-F4-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [],
+  "deliverable": "Build and maintain one inspectable public scoped authorization policy, expiring approval receipt, revocation drill, and fail-closed rejection log, that publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H9-F4",
+  "civilian_defensive_only": true
+}

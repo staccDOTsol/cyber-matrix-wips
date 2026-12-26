@@ -1,0 +1,51 @@
+{
+  "cell": "H2-F2",
+  "hope_id": "H2",
+  "fear_id": "F2",
+  "hope_label": "Outage resilience",
+  "fear_label": "Pre-conflict compromise",
+  "hope_basis": "stated",
+  "fear_basis": "stated",
+  "basis": "stated x stated",
+  "quadrant": "og_5x5",
+  "quadrant_label": "OG Stated 5x5",
+  "score": 1,
+  "tier": "willbe-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 0,
+  "score_1_count": 21,
+  "score_0_count": 84,
+  "cap_ids_score_2": [],
+  "cap_ids_score_1_sample": [
+    "AZ",
+    "BA",
+    "BK",
+    "CE",
+    "CG",
+    "CL",
+    "CO",
+    "CS",
+    "CU",
+    "DC",
+    "DF",
+    "DG"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H2-F2",
+    "CYBER-2026-H2-F2-1",
+    "CYBER-2026-H2-F2-2",
+    "CYBER-2026-H2-F2-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios, that adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+  "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
+  "wip_path": "wip/hf/H2-F2",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,42 @@
+# H2-F3: Outage resilience x AI-speed attacks
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`) | Delta: dropped 2 -> 1  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `10` partial, `95` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)
+
+## Verifiable Bar to Eclipse Expectations
+
+Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope
+
+## Capability Anchors
+
+- Direct (`2`): none
+- Partial (`1`, sample): BK, BL, CX, DC, DF, DG, DH, V, W, X
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H2-F3`
+- `CYBER-2026-H2-F3-1`
+- `CYBER-2026-H2-F3-2`
+- `CYBER-2026-H2-F3-3`
+
+## Existing Public References
+
+- https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json
+- https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json
+- https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_swarm_reflex.json
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

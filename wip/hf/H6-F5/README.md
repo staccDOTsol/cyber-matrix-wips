@@ -1,0 +1,37 @@
+# H6-F5: Lower unit cost x Vulnerable external deps
+
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `1` direct, `82` partial, `22` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public apples-to-apples cost-per-verified-outcome ledger including retries, failed calls, and hardware amortized cost, that proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling
+
+## Verifiable Bar to Eclipse Expectations
+
+Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests
+
+## Capability Anchors
+
+- Direct (`2`): BJ
+- Partial (`1`, sample): AA, AB, AD, AE, AF, AV, AW, AX, AY, AZ, BA, BB (+70 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H6-F5`
+
+## Existing Public References
+
+- None attached yet in intake metadata.
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

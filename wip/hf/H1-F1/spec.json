@@ -1,0 +1,90 @@
+{
+  "cell": "H1-F1",
+  "hope_id": "H1",
+  "fear_id": "F1",
+  "hope_label": "Machine-speed defense",
+  "fear_label": "Model theft/tampering",
+  "hope_basis": "stated",
+  "fear_basis": "stated",
+  "basis": "stated x stated",
+  "quadrant": "og_5x5",
+  "quadrant_label": "OG Stated 5x5",
+  "score": 1,
+  "tier": "willbe-2",
+  "rev_delta": "unchanged",
+  "status": "deferred",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 0,
+  "score_1_count": 12,
+  "score_0_count": 93,
+  "cap_ids_score_2": [],
+  "cap_ids_score_1_sample": [
+    "CE",
+    "CF",
+    "CG",
+    "CX",
+    "CY",
+    "DC",
+    "DD",
+    "DF",
+    "J",
+    "L",
+    "V",
+    "W"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H1-F1",
+    "CYBER-2026-H1-F1-1",
+    "CYBER-2026-H1-F1-2",
+    "CYBER-2026-H1-F1-3"
+  ],
+  "deferred_errors": [
+    {
+      "key": "CYBER-2026-H1-F1-1",
+      "cell": "H1-F1",
+      "task_type": "source-evidence",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 3,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F1-2",
+      "cell": "H1-F1",
+      "task_type": "measurement",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 2,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    },
+    {
+      "key": "CYBER-2026-H1-F1-3",
+      "cell": "H1-F1",
+      "task_type": "acceptance-contract",
+      "status": "deferred",
+      "source_rev": "5a191d41",
+      "revision": 2,
+      "error_codes": [
+        "hint_error: intake marker required",
+        "triage_intent_error: invalid intake description"
+      ]
+    }
+  ],
+  "deferred_error_count": 3,
+  "public_refs": [
+    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json",
+    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks, that separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+  "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
+  "wip_path": "wip/hf/H1-F1",
+  "civilian_defensive_only": true
+}

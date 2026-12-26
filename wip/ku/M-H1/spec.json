@@ -1,0 +1,26 @@
+{
+  "cell": "M-H1",
+  "capability_id": "M",
+  "capability_name": "HoloIO Realtime",
+  "axis_id": "H1",
+  "axis_role": "hope",
+  "axis_label": "Machine-speed defense",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-M-H1"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+  ],
+  "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+  "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/M-H1",
+  "civilian_defensive_only": true
+}

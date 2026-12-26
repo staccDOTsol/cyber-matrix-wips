@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>cyber-matrix-wips | Hub</title>
+  <link rel="stylesheet" href="assets/theme.css" />
+  <style>
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .hub-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 80ms ease, background 80ms ease;
+    }
+    .hub-card:hover { border-color: var(--line-strong); background: var(--panel-2); }
+    .hub-title { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
+    .hub-big { font-family: var(--mono); font-size: 28px; font-weight: 800; line-height: 1.1; }
+    .hub-sub { font-size: 12.5px; color: var(--muted); }
+    .cta-row {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      margin-top: 8px;
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>cyber-matrix-wips</span>
+      </div>
+      <nav class="nav-pills">
+        <span id="gistWatch" class="nav-pills"></span>
+        <a class="pill" href="apps/dashboard/">Matrix Command</a>
+        <a class="pill" href="apps/intake-pulse/">Intake Pulse</a>
+        <a class="pill mono" href="https://github.com/staccDOTsol/cyber-matrix-wips" target="_blank" rel="noopener">repo</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="hero-label">Direct Score-2 Across 210 Tracked Cells</div>
+        <div class="hero-num" id="heroMain">75<span>/210</span></div>
+      </div>
+      <div class="hero-meta">
+        <div class="progress-track"><div class="progress-fill" id="heroBar" style="width: 35.7%"></div></div>
+        <div class="stat-row" id="heroStats">
+          <span class="stat-chip"><strong>56/100</strong> HxF 2s</span>
+          <span class="stat-chip"><strong>19/110</strong> K..U 2s</span>
+          <span class="stat-chip"><strong>210</strong> WIP specs</span>
+          <span class="stat-chip"><strong>8</strong> deferred err</span>
+        </div>
+        <div class="cta-row">
+          <a class="cta-primary" href="apps/dashboard/">Open Matrix Command &rarr;</a>
+          <div class="disclosure">Civilian defensive scope | Status: WIP specs published, queued/deferred (not shipped/verified) | Source: public gist 6bc859e2</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hub-grid">
+      <a class="hub-card" href="apps/dashboard/">
+        <div>
+          <div class="hero-label">Primary Dashboard</div>
+          <div class="hub-title">Matrix Command</div>
+        </div>
+        <div class="hub-big" id="cardHf">56/100</div>
+        <div class="badge-row" id="cardHfBadges">
+          <span class="pill emerald mono">44 will-be-2</span>
+          <span class="pill cyan mono">+11 promoted</span>
+          <span class="pill rose mono">-4 dropped</span>
+        </div>
+        <div class="hub-sub">Clickable HxF 10x10 and K..U 11x10 heatmaps, filters, slide-over WIP drawer.</div>
+      </a>
+
+      <a class="hub-card" href="apps/intake-pulse/">
+        <div>
+          <div class="hero-label">Coverage &amp; Errors</div>
+          <div class="hub-title">Intake Pulse</div>
+        </div>
+        <div class="hub-big" id="cardCov">100%</div>
+        <div class="badge-row" id="cardCovBadges">
+          <span class="pill emerald mono">44/44 HxF</span>
+          <span class="pill emerald mono">91/91 K..U</span>
+          <span class="pill red mono">8 deferred err</span>
+        </div>
+        <div class="hub-sub">Rev 5a191d41 to HEAD deltas, intake coverage bars, 8 deferred delivery error rows.</div>
+      </a>
+    </section>
+
+    <section class="card">
+      <div class="badge-row" id="metaStrip">
+        <span class="pill mono">A..J baseline: 10 / 28 / 62</span>
+        <span class="pill mono">wip/hf: 100 dirs</span>
+        <span class="pill mono">wip/ku: 110 dirs</span>
+        <span class="pill mono">auto-sync: .github/workflows/sync-gist.yml</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/live-gist.js"></script>
+  <script>
+    fetch("data/meta.json")
+      .then((r) => r.json())
+      .then((m) => {
+        const c = m.counts;
+        const tot = c.hf_total + c.ku_total;
+        const d2 = c.hf_score_2 + c.ku_score_2;
+        document.getElementById("heroMain").innerHTML = `${d2}<span>/${tot}</span>`;
+        document.getElementById("heroBar").style.width = `${((d2 / tot) * 100).toFixed(1)}%`;
+        document.getElementById("heroStats").innerHTML =
+          `<span class="stat-chip"><strong>${c.hf_score_2}/${c.hf_total}</strong> HxF 2s</span>` +
+          `<span class="stat-chip"><strong>${c.ku_score_2}/${c.ku_total}</strong> K..U 2s</span>` +
+          `<span class="stat-chip"><strong>${c.total_wip_dirs}</strong> WIP specs</span>` +
+          `<span class="stat-chip"><strong>${c.deferred_errors}</strong> deferred err</span>`;
+        document.getElementById("cardHf").textContent = `${c.hf_score_2}/${c.hf_total}`;
+        document.getElementById("cardHfBadges").innerHTML =
+          `<span class="pill amber mono">${c.hf_willbe_2} will-be-2</span>` +
+          `<span class="pill cyan mono">+${c.promoted} promoted</span>` +
+          `<span class="pill rose mono">-${c.dropped} dropped</span>`;
+        document.getElementById("cardCovBadges").innerHTML =
+          `<span class="pill emerald mono">${c.hf_willbe_2}/${c.hf_willbe_2} HxF</span>` +
+          `<span class="pill emerald mono">${c.ku_score_1 + c.ku_score_0}/${c.ku_score_1 + c.ku_score_0} K..U</span>` +
+          `<span class="pill red mono">${c.deferred_errors} deferred err</span>`;
+        document.getElementById("metaStrip").innerHTML =
+          `<span class="pill mono">A..J baseline: ${c.aj_score_2} / ${c.aj_score_1} / ${c.aj_score_0}</span>` +
+          `<span class="pill mono">wip/hf: ${c.hf_total} dirs</span>` +
+          `<span class="pill mono">wip/ku: ${c.ku_total} dirs</span>` +
+          `<span class="pill mono">gist ${m.gist_sha_short}</span>` +
+          `<span class="pill mono">auto-sync: 15m cron</span>`;
+        window.CMWLiveGist.renderGistWatch(document.getElementById("gistWatch"), m.gist_sha, () => {
+          location.href = "apps/dashboard/";
+        });
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

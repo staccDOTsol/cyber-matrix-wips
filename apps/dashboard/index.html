@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Matrix Command | cyber-matrix-wips</title>
+  <link rel="stylesheet" href="../../assets/theme.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <a href="../../" style="display:flex;align-items:center;gap:10px;">
+          <span class="brand-dot"></span>
+          <span>Matrix Command</span>
+        </a>
+      </div>
+      <nav class="nav-pills">
+        <span id="gistWatch" class="nav-pills"></span>
+        <a class="pill active" href="./">Matrix</a>
+        <a class="pill" href="../intake-pulse/">Intake Pulse</a>
+        <a class="pill mono" href="https://github.com/staccDOTsol/cyber-matrix-wips" target="_blank" rel="noopener">repo</a>
+      </nav>
+    </header>
+
+    <div id="liveDiffBar" class="diff-bar hidden"></div>
+
+    <section class="hero">
+      <div>
+        <div class="hero-label" id="heroLabel">H x F Composite Direct 2s</div>
+        <div class="hero-num" id="heroNum">56<span>/100</span></div>
+      </div>
+      <div class="hero-meta">
+        <div class="progress-track"><div class="progress-fill" id="heroBar" style="width:56%"></div></div>
+        <div class="stat-row" id="heroStats"></div>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <div class="tab-group" role="tablist" aria-label="Matrix grid">
+        <button class="tab-btn active" data-grid="hf" id="tabHf" type="button">H x F 10x10</button>
+        <button class="tab-btn" data-grid="ku" id="tabKu" type="button">K..U 11x10</button>
+      </div>
+      <div class="filter-group" id="filterBar"></div>
+      <div class="toolbar-right">
+        <span class="pill mono" id="ajBadge" title="Baseline stated A..J 10x10 grid">A..J 10/28/62</span>
+        <span class="pill mono" id="shownCount">100 shown</span>
+      </div>
+    </section>
+
+    <section class="card matrix-card">
+      <div class="legend">
+        <span><i class="sw s2"></i>2 Direct</span>
+        <span><i class="sw s1"></i>1 Will-be-2</span>
+        <span><i class="sw s0"></i>0 Zero</span>
+        <span><i class="mk up">&uarr;</i>Promoted</span>
+        <span><i class="mk dn">&darr;</i>Dropped</span>
+        <span><i class="mk err">!</i>Deferred</span>
+        <span><i class="mk ol">L</i>Owner-local</span>
+      </div>
+      <div id="heatmapScroll" class="heatmap-scroll">
+        <div id="heatmapGrid" class="heatmap-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="hoverTip" class="hover-tip hidden" role="tooltip"></div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="detailDrawer" class="drawer hidden" aria-label="Cell details">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-eyebrow" id="dEyebrow">H x F Cell</div>
+        <div class="drawer-title" id="dTitle">H1-F1</div>
+      </div>
+      <div class="drawer-head-actions">
+        <button type="button" class="util-btn" id="copyJsonBtn" title="Copy cell JSON">copy json</button>
+        <button type="button" class="close-btn" id="closeDrawerBtn" aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <div class="drawer-body" id="dBody"></div>
+    <div class="drawer-foot">
+      <a class="cta-primary drawer-cta" id="openSpecCta" href="#" target="_blank" rel="noopener">Open WIP Spec &rarr;</a>
+      <div class="disclosure" id="dDisclosure"></div>
+    </div>
+  </aside>
+
+  <script src="../../assets/live-gist.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.git
+.github
+scripts
+__pycache__
+.DS_Store
+.gitignore
+.cfignore

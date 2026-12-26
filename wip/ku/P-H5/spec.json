@@ -1,0 +1,26 @@
+{
+  "cell": "P-H5",
+  "capability_id": "P",
+  "capability_name": "ZeroKnows demand routing",
+  "axis_id": "H5",
+  "axis_role": "hope",
+  "axis_label": "Information sharing",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-P-H5"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
+  ],
+  "row_baseline": "ZeroKnows local demand routing (5.864s cold load; mocked concurrency checks); replace mocked checks with real concurrent inference receipt",
+  "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/P-H5",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,33 @@
+{
+  "repo": "staccDOTsol/cyber-matrix-wips",
+  "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_url": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_sha": "b4b9a869099b400489b62246b9199cc764eab41d",
+  "gist_sha_short": "b4b9a869",
+  "gist_updated_at": "2026-12-26T00:39:11Z",
+  "baseline_rev": "5a191d41",
+  "source_mode": "live",
+  "civilian_defensive_only": true,
+  "counts": {
+    "hf_total": 100,
+    "hf_score_2": 56,
+    "hf_willbe_2": 44,
+    "ku_total": 110,
+    "ku_score_2": 19,
+    "ku_score_1": 51,
+    "ku_score_0": 40,
+    "aj_score_2": 10,
+    "aj_score_1": 28,
+    "aj_score_0": 62,
+    "promoted": 11,
+    "dropped": 4,
+    "deferred_errors": 8,
+    "total_wip_dirs": 210
+  },
+  "sha256": {
+    "hf_10x10.json": "8f1f0353ac9c2979c6fb51faa437e5c73ea5acd15f085c5927eda50458aee718",
+    "ku_11x10.json": "fd65af175453c9ff4ef14977ef8eb8766c1b80508da5382b76f306faeb18f419",
+    "aj_10x10_summary.json": "cea9a446f1d3f9f96a8e7677e57c42d24241969e9b3f1c4bdb3d5a629a52b27a",
+    "intake_status.json": "ff7f961873402d250596edd84817c425c644d9ddb0b43fd44f15d51bee2d9192"
+  }
+}

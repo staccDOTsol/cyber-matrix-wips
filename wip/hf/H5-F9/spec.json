@@ -1,0 +1,59 @@
+{
+  "cell": "H5-F9",
+  "hope_id": "H5",
+  "fear_id": "F9",
+  "hope_label": "Information sharing",
+  "fear_label": "Unaccountable delegation",
+  "hope_basis": "stated",
+  "fear_basis": "inferred",
+  "basis": "stated x inferred",
+  "quadrant": "stated_h_inferred_f",
+  "quadrant_label": "Stated H x Inferred F",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "queued",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 8,
+  "score_1_count": 86,
+  "score_0_count": 11,
+  "cap_ids_score_2": [
+    "BL",
+    "BX",
+    "CF",
+    "CG",
+    "CO",
+    "DF",
+    "DG",
+    "Z"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AB",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B",
+    "BA",
+    "BB"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H5-F9"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_swarm_reflex.json",
+    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_tool_learning.json",
+    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_core_memory.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust, that demonstrates hard spend/scope ceilings, kill-switch latency receipts, and audit trails binding every automated action",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H5-F9",
+  "civilian_defensive_only": true
+}

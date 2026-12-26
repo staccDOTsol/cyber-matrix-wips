@@ -1,0 +1,27 @@
+{
+  "cell": "Q-F4",
+  "capability_id": "Q",
+  "capability_name": "Qwencoin deterministic verification",
+  "axis_id": "F4",
+  "axis_role": "fear",
+  "axis_label": "Slow delivery/bureaucracy",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-Q-F4"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/qwencoin/tree/fb373caeb073c79abc2c6e5974a9a3887b0e8b44",
+    "https://huggingface.co/staccs/Ergo-mxfp8-Qwencoin"
+  ],
+  "row_baseline": "Qwencoin deterministic verification (53/53 offline rerun Dec 25, raw log unpublished); publish offline rerun transcript and independent verifier CI",
+  "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/Q-F4",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,53 @@
+{
+  "cell": "H9-F2",
+  "hope_id": "H9",
+  "fear_id": "F2",
+  "hope_label": "Accountable delegation",
+  "fear_label": "Pre-conflict compromise",
+  "hope_basis": "inferred",
+  "fear_basis": "stated",
+  "basis": "inferred x stated",
+  "quadrant": "inferred_h_stated_f",
+  "quadrant_label": "Inferred H x Stated F",
+  "score": 1,
+  "tier": "willbe-2",
+  "rev_delta": "unchanged",
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 0,
+  "score_1_count": 34,
+  "score_0_count": 71,
+  "cap_ids_score_2": [],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AZ",
+    "B",
+    "BA",
+    "BB",
+    "BK",
+    "CE",
+    "CG",
+    "CI",
+    "CJ",
+    "CL",
+    "CO"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H9-F2",
+    "CYBER-2026-H9-F2-1",
+    "CYBER-2026-H9-F2-2",
+    "CYBER-2026-H9-F2-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/blackrock-audit-lean/tree/b255bada4840",
+    "https://github.com/staccDOTsol/cascades-lean/tree/56aac5ea272d",
+    "https://github.com/staccDOTsol/commits-not-compass/tree/f95dc9713821"
+  ],
+  "deliverable": "Build and maintain one inspectable public scoped authorization policy, expiring approval receipt, revocation drill, and fail-closed rejection log, that adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
+  "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
+  "wip_path": "wip/hf/H9-F2",
+  "civilian_defensive_only": true
+}

@@ -1,0 +1,26 @@
+{
+  "cell": "M-F1",
+  "capability_id": "M",
+  "capability_name": "HoloIO Realtime",
+  "axis_id": "F1",
+  "axis_role": "fear",
+  "axis_label": "Model theft/tampering",
+  "score": 0,
+  "tier": "gap-0",
+  "owner_local_only": false,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-M-F1"
+  ],
+  "errors": {},
+  "public_refs": [
+    "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
+  ],
+  "row_baseline": "HoloIO OpenAI Realtime conformance (12/12 self-run); upgrade to external third-party rerun with raw WebSocket/WebRTC receipt bundle",
+  "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
+  "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "wip_path": "wip/ku/M-F1",
+  "civilian_defensive_only": true
+}

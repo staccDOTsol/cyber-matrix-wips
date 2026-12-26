@@ -1,0 +1,57 @@
+{
+  "cell": "H8-F4",
+  "hope_id": "H8",
+  "fear_id": "F4",
+  "hope_label": "Independent auditability",
+  "fear_label": "Slow delivery/bureaucracy",
+  "hope_basis": "inferred",
+  "fear_basis": "stated",
+  "basis": "inferred x stated",
+  "quadrant": "inferred_h_stated_f",
+  "quadrant_label": "Inferred H x Stated F",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "promoted",
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 3,
+  "score_1_count": 97,
+  "score_0_count": 5,
+  "cap_ids_score_2": [
+    "AZ",
+    "BJ",
+    "BP"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "BA",
+    "BB"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H8-F4",
+    "CYBER-2026-H8-F4-1",
+    "CYBER-2026-H8-F4-2",
+    "CYBER-2026-H8-F4-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/sweep_20260814T000832.json",
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/sweep_20260814T004537.json",
+    "https://github.com/staccDOTsol/supercontext/blob/d561c215d7c885ef544993f6404c38a10144a9a6/results/sweep_20260813T235220.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public reproducible verifier script (zero-sorry proof, Merkle/hash check, or RPC re-read) with raw input bytes, that publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H8-F4",
+  "civilian_defensive_only": true
+}

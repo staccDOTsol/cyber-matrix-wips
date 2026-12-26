@@ -1,0 +1,36 @@
+# KU R-H4: Pinky multi-device interface x Buy outcomes
+
+**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `b4b9a869`  
+**Evidence Note:** Owner-local evidence only (not externally reproducible yet).
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Row Baseline
+
+Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof
+
+## Axis Target
+
+Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome
+
+## Verifiable Bar to Eclipse Expectations
+
+Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact
+
+## Linked Intake Keys
+
+- `CYBER-2026-KU-R-H4`
+
+## Existing Public References
+
+- None attached yet in intake metadata.
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved

@@ -1,0 +1,55 @@
+{
+  "cell": "H10-F6",
+  "hope_id": "H10",
+  "fear_id": "F6",
+  "hope_label": "Access to expertise",
+  "fear_label": "Asymmetric diffusion",
+  "hope_basis": "inferred",
+  "fear_basis": "inferred",
+  "basis": "inferred x inferred",
+  "quadrant": "inferred_5x5",
+  "quadrant_label": "Inferred H6-10 x F6-10",
+  "score": 2,
+  "tier": "current-2",
+  "rev_delta": "promoted",
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "score_2_count": 1,
+  "score_1_count": 101,
+  "score_0_count": 3,
+  "cap_ids_score_2": [
+    "U"
+  ],
+  "cap_ids_score_1_sample": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B"
+  ],
+  "linked_keys": [
+    "CYBER-2026-WIP-H10-F6",
+    "CYBER-2026-H10-F6-1",
+    "CYBER-2026-H10-F6-2",
+    "CYBER-2026-H10-F6-3"
+  ],
+  "deferred_errors": [],
+  "deferred_error_count": 0,
+  "public_refs": [
+    "https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4",
+    "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-15/mainnet-program-universe.md",
+    "https://github.com/staccDOTsol/the-composer-rescue/blob/5d4541c47f70d29bcceca0453054239575ab28e4/composer-runs/2026-10-20/flashx-idl/retrieval-status.json"
+  ],
+  "deliverable": "Build and maintain one inspectable public curated runbook, pinned reproducible research bundle, and operator benchmark runnable without insider access, that documents safe dual-use boundaries, access-control gates, and benign verification-only scope for small operators",
+  "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
+  "wip_path": "wip/hf/H10-F6",
+  "civilian_defensive_only": true
+}

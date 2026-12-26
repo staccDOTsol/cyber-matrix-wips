@@ -1,0 +1,24 @@
+{
+  "cell": "R-H4",
+  "capability_id": "R",
+  "capability_name": "Pinky multi-device interface",
+  "axis_id": "H4",
+  "axis_role": "hope",
+  "axis_label": "Buy outcomes",
+  "score": 1,
+  "tier": "willbe-2",
+  "owner_local_only": true,
+  "status": "queued",
+  "intake_status": "new",
+  "spec_status": "wip-spec-published",
+  "linked_keys": [
+    "CYBER-2026-KU-R-H4"
+  ],
+  "errors": {},
+  "public_refs": [],
+  "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
+  "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
+  "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
+  "wip_path": "wip/ku/R-H4",
+  "civilian_defensive_only": true
+}

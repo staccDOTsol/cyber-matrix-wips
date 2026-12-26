@@ -1,0 +1,39 @@
+# H10-F8: Access to expertise x Opacity and false confidence
+
+**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
+**Gist Revision:** `b4b9a869` | **Capabilities:** `3` direct, `99` partial, `3` zero
+
+## Scope
+
+Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+
+## Deliverable
+
+Build and maintain one inspectable public curated runbook, pinned reproducible research bundle, and operator benchmark runnable without insider access, that publishes raw failures, withdrawn claims, confidence bounds, and negative tests beside every passing headline metric
+
+## Verifiable Bar to Eclipse Expectations
+
+Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests
+
+## Capability Anchors
+
+- Direct (`2`): CO, I, U
+- Partial (`1`, sample): A, AA, AB, AD, AE, AF, AV, AW, AX, AY, AZ, B (+87 more)
+
+## Linked Intake Keys
+
+- `CYBER-2026-WIP-H10-F8`
+
+## Existing Public References
+
+- https://github.com/staccDOTsol/openzoo/tree/c6092e906e45
+- https://github.com/staccDOTsol/holosol-iaas/tree/1012a52ff639
+- https://github.com/staccDOTsol/the-composer-rescue/tree/5d4541c47f70d29bcceca0453054239575ab28e4
+
+## Required Verification Outputs
+
+- Pinned public artifact/repo/endpoint URL
+- SHA-256 checksum manifest
+- Reproducible offline/CI verifier command
+- Raw timestamped logs with exact denominators and failed/negative cases preserved
