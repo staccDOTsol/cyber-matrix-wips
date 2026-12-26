@@ -36,7 +36,6 @@ Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: d
 
 ## Deferred Delivery Errors
 
-- `CYBER-2026-H1-F3-1` (deferred): hint_error: intake marker required; triage_intent_error: invalid intake description
 - `CYBER-2026-H1-F3-2` (deferred): triage_intent_error: HTTP Error 409: Conflict
 
 ## Required Verification Outputs

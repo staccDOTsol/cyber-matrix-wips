@@ -1,6 +1,6 @@
 # H1-F1: Machine-speed defense x Model theft/tampering
 
-**Status:** `deferred` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
 **Gist Revision:** `dfea5707` | **Capabilities:** `0` direct, `12` partial, `93` zero
 
@@ -33,12 +33,6 @@ Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: d
 - https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json
 - https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json
 - https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json
-
-## Deferred Delivery Errors
-
-- `CYBER-2026-H1-F1-1` (deferred): hint_error: intake marker required; triage_intent_error: invalid intake description
-- `CYBER-2026-H1-F1-2` (deferred): hint_error: intake marker required; triage_intent_error: invalid intake description
-- `CYBER-2026-H1-F1-3` (deferred): hint_error: intake marker required; triage_intent_error: invalid intake description
 
 ## Required Verification Outputs
 

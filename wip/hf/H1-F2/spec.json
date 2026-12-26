@@ -12,7 +12,7 @@
   "score": 1,
   "tier": "willbe-2",
   "rev_delta": "unchanged",
-  "status": "deferred",
+  "status": "queued",
   "intake_status": "deferred",
   "spec_status": "wip-spec-published",
   "score_2_count": 0,
@@ -36,45 +36,8 @@
     "CYBER-2026-H1-F2-2",
     "CYBER-2026-H1-F2-3"
   ],
-  "deferred_errors": [
-    {
-      "key": "CYBER-2026-H1-F2-1",
-      "cell": "H1-F2",
-      "task_type": "source-evidence",
-      "status": "deferred",
-      "source_rev": "5a191d41",
-      "revision": 3,
-      "error_codes": [
-        "hint_error: intake marker required",
-        "triage_intent_error: invalid intake description"
-      ]
-    },
-    {
-      "key": "CYBER-2026-H1-F2-2",
-      "cell": "H1-F2",
-      "task_type": "measurement",
-      "status": "deferred",
-      "source_rev": "5a191d41",
-      "revision": 3,
-      "error_codes": [
-        "hint_error: intake marker required",
-        "triage_intent_error: invalid intake description"
-      ]
-    },
-    {
-      "key": "CYBER-2026-H1-F2-3",
-      "cell": "H1-F2",
-      "task_type": "acceptance-contract",
-      "status": "deferred",
-      "source_rev": "5a191d41",
-      "revision": 2,
-      "error_codes": [
-        "hint_error: intake marker required",
-        "triage_intent_error: invalid intake description"
-      ]
-    }
-  ],
-  "deferred_error_count": 3,
+  "deferred_errors": [],
+  "deferred_error_count": 0,
   "public_refs": [
     "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json",
     "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",

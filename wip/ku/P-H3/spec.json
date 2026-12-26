@@ -8,15 +8,13 @@
   "score": 1,
   "tier": "willbe-2",
   "owner_local_only": false,
-  "status": "deferred",
+  "status": "queued",
   "intake_status": "deferred",
   "spec_status": "wip-spec-published",
   "linked_keys": [
     "CYBER-2026-KU-P-H3"
   ],
-  "errors": {
-    "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
-  },
+  "errors": {},
   "public_refs": [
     "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
   ],
