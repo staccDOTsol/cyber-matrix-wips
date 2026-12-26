@@ -1,6 +1,6 @@
 # KU L-F1: Birth-image confidentiality/integrity x Model theft/tampering
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 

@@ -1,6 +1,6 @@
 # KU L-F2: Birth-image confidentiality/integrity x Pre-conflict compromise
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 

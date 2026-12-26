@@ -1,6 +1,6 @@
 # KU M-F2: HoloIO Realtime x Pre-conflict compromise
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `0/2` (`gap-0`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 

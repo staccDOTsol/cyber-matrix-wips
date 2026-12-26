@@ -9,7 +9,7 @@
   "tier": "willbe-2",
   "owner_local_only": false,
   "status": "queued",
-  "intake_status": "deferred",
+  "intake_status": "spawned",
   "spec_status": "wip-spec-published",
   "linked_keys": [
     "CYBER-2026-KU-K-H4"

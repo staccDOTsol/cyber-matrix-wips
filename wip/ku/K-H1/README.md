@@ -1,6 +1,6 @@
 # KU K-H1: Birth-image portable provenance x Machine-speed defense
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `0/2` (`gap-0`) | **Axis:** `H1` (`hope`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 

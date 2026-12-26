@@ -1,6 +1,6 @@
 # H9-F10: Accountable delegation x Resource waste/fragility
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `0` direct, `101` partial, `4` zero
 

@@ -1,6 +1,6 @@
 # KU L-H3: Birth-image confidentiality/integrity x Frontier-model fluency
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `0/2` (`gap-0`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 

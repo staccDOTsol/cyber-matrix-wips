@@ -1,6 +1,6 @@
 # H9-F8: Accountable delegation x Opacity and false confidence
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `21` direct, `80` partial, `4` zero
 
