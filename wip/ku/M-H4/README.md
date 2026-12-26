@@ -1,7 +1,7 @@
 # KU M-H4: HoloIO Realtime x Buy outcomes
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `2/2` (`current-2`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `b4b9a869`  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `2/2` (`current-2`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `3f31cdd4`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

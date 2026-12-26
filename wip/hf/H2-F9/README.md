@@ -1,8 +1,8 @@
 # H2-F9: Outage resilience x Unaccountable delegation
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `3` direct, `60` partial, `42` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `3` direct, `60` partial, `42` zero
 
 ## Scope
 

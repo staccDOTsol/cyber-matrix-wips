@@ -1,7 +1,7 @@
 # KU P-H3: ZeroKnows demand routing x Frontier-model fluency
 
-**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `b4b9a869`  
+**Status:** `deferred` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `3f31cdd4`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

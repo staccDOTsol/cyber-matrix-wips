@@ -1,8 +1,8 @@
 # H6-F7: Lower unit cost x Expertise outside procurement
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`) | Delta: promoted 1 -> 2  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `1` direct, `100` partial, `4` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `1` direct, `100` partial, `4` zero
 
 ## Scope
 

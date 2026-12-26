@@ -1,8 +1,8 @@
 # H1-F6: Machine-speed defense x Asymmetric diffusion
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `15` partial, `90` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `0` direct, `15` partial, `90` zero
 
 ## Scope
 

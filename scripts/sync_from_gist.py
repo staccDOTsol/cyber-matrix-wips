@@ -286,7 +286,7 @@ def parse_intake_sanitized(intake_path: pathlib.Path) -> dict[str, Any]:
                     "eclipse_bar": extract_section(
                         text,
                         "Eclipse-expectations bar:",
-                        ["Required outputs:", "Civilian defensive"],
+                        ["Required outputs:", "Civilian defensive", "Dual-use defensive", "Scope correction"],
                     ),
                     "refs": refs,
                     "anchor_sample": list(meta.get("capability_ids_score_1_sample") or [])[:12],
@@ -313,7 +313,7 @@ def parse_intake_sanitized(intake_path: pathlib.Path) -> dict[str, Any]:
                     "eclipse_bar": extract_section(
                         text,
                         "Combined task (gap-audit + active publicly inspectable WIP):",
-                        ["Required outputs:", "Civilian defensive"],
+                        ["Required outputs:", "Civilian defensive", "Dual-use defensive", "Scope correction"],
                     ),
                     "refs": refs,
                     "errors": errs,

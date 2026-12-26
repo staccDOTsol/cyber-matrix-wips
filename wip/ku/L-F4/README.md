@@ -1,7 +1,7 @@
 # KU L-F4: Birth-image confidentiality/integrity x Slow delivery/bureaucracy
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F4` (`fear`) | **Gist Revision:** `b4b9a869`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F4` (`fear`) | **Gist Revision:** `3f31cdd4`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

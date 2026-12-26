@@ -1,8 +1,8 @@
 # H5-F10: Information sharing x Resource waste/fragility
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `96` partial, `9` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `0` direct, `96` partial, `9` zero
 
 ## Scope
 

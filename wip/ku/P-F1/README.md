@@ -1,7 +1,7 @@
 # KU P-F1: ZeroKnows demand routing x Model theft/tampering
 
-**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `b4b9a869`  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `3f31cdd4`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

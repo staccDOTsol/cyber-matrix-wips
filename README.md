@@ -17,7 +17,8 @@ Public dual-use defensive and authorized offensive-evaluation / red-team researc
 - `wip/ku/<cell>/{README.md,spec.json}` 110 directories (`K-H1` to `U-F5`)
 - `scripts/sync_from_gist.py` deterministic generator (live API or local cache; merges only sanitized public fields)
 - `scripts/secret_scan.py` fail-closed secret, PII, and internal-host scanner
-- `.github/workflows/sync-gist.yml` auto-syncs gist HEAD every 15m (skips empty commits) and deploys Pages
+- `.github/workflows/sync-gist.yml` ready for 15m cron auto-sync once GitHub Actions billing unlocks on `staccDOTsol`
+- `scripts/local_auto_sync.py` idempotent local 5m LaunchAgent runner driving auto-sync, fail-closed `secret_scan.py`, git push, and Cloudflare Pages deploy until GitHub Actions billing unlocks (no secrets or hardcoded user paths committed)
 
 ## Commands
 

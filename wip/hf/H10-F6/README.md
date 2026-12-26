@@ -1,8 +1,8 @@
 # H10-F6: Access to expertise x Asymmetric diffusion
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`) | Delta: promoted 1 -> 2  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `1` direct, `101` partial, `3` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `1` direct, `101` partial, `3` zero
 
 ## Scope
 

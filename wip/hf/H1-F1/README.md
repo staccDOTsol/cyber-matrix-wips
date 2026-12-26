@@ -1,8 +1,8 @@
 # H1-F1: Machine-speed defense x Model theft/tampering
 
-**Status:** `deferred` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `deferred` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `12` partial, `93` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `0` direct, `12` partial, `93` zero
 
 ## Scope
 

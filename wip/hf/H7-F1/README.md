@@ -1,8 +1,8 @@
 # H7-F1: Diversified supply x Model theft/tampering
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `31` partial, `74` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `0` direct, `31` partial, `74` zero
 
 ## Scope
 

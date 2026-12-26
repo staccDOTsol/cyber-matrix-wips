@@ -1,8 +1,8 @@
 # H4-F8: Buy outcomes x Opacity and false confidence
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `75` direct, `24` partial, `6` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `75` direct, `24` partial, `6` zero
 
 ## Scope
 

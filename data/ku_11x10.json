@@ -1,9 +1,9 @@
 {
   "matrix": "ku_11x10_expanded",
   "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
-  "gist_sha": "b4b9a869099b400489b62246b9199cc764eab41d",
-  "gist_sha_short": "b4b9a869",
-  "gist_updated_at": "2026-12-26T00:39:11Z",
+  "gist_sha": "3f31cdd4c72ff307974c53a9fc6e6207f2e3e956",
+  "gist_sha_short": "3f31cdd4",
+  "gist_updated_at": "2026-12-26T01:04:44Z",
   "total_cells": 110,
   "counts": {
     "score_2": 19,
@@ -11,8 +11,8 @@
     "score_0": 40,
     "non_2": 91,
     "owner_local_score_2": 4,
-    "deferred_cells": 3,
-    "queued_cells": 107,
+    "deferred_cells": 4,
+    "queued_cells": 106,
     "active_wip_cells": 0
   },
   "axes": [
@@ -118,7 +118,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H1"
@@ -145,7 +145,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "deferred",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H2"
@@ -174,7 +174,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "deferred",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H3"
@@ -203,7 +203,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H4"
@@ -230,7 +230,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H5"
@@ -257,7 +257,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F1"
@@ -311,7 +311,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F3"
@@ -338,7 +338,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F4"
@@ -365,7 +365,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F5"
@@ -392,7 +392,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H1"
@@ -450,7 +450,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H3"
@@ -479,7 +479,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H4"
@@ -508,7 +508,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H5"
@@ -537,7 +537,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F1"
@@ -566,7 +566,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F2"
@@ -595,7 +595,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F3"
@@ -653,7 +653,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F5"
@@ -682,7 +682,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H1"
@@ -709,7 +709,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H2"
@@ -736,7 +736,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H3"
@@ -763,7 +763,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H4"
@@ -790,7 +790,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H5"
@@ -817,7 +817,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "deferred",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F1"
@@ -846,7 +846,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F2"
@@ -873,7 +873,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F3"
@@ -900,7 +900,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F4"
@@ -927,7 +927,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F5"
@@ -954,7 +954,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H1"
@@ -981,7 +981,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H2"
@@ -1008,7 +1008,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H3"
@@ -1062,7 +1062,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H5"
@@ -1089,7 +1089,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F1"
@@ -1116,7 +1116,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F2"
@@ -1143,7 +1143,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F3"
@@ -1170,7 +1170,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F4"
@@ -1197,7 +1197,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "queued",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F5"
@@ -1224,7 +1224,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-H1"
@@ -1251,7 +1251,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-H2"
@@ -1305,7 +1305,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-H4"
@@ -1332,7 +1332,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-H5"
@@ -1359,7 +1359,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-F1"
@@ -1386,7 +1386,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-F2"
@@ -1413,7 +1413,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-F3"
@@ -1440,7 +1440,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-F4"
@@ -1467,7 +1467,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-F5"
@@ -1494,7 +1494,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-H1"
@@ -1547,13 +1547,15 @@
       "score": 1,
       "tier": "willbe-2",
       "owner_local_only": false,
-      "status": "queued",
-      "intake_status": "new",
+      "status": "deferred",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-H3"
       ],
-      "errors": {},
+      "errors": {
+        "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
+      },
       "public_refs": [
         "https://github.com/staccDOTsol/zeroknows-local-router/blob/f6cb911aee225533c8fd69dc963f15cd6fac77d3/VALIDATION.md"
       ],
@@ -1575,7 +1577,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-H4"
@@ -1629,7 +1631,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-F1"
@@ -1656,7 +1658,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-F2"
@@ -1683,7 +1685,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-F3"
@@ -1710,7 +1712,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-F4"
@@ -1737,7 +1739,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-F5"
@@ -1764,7 +1766,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-H1"
@@ -1792,7 +1794,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-H2"
@@ -1820,7 +1822,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-H3"
@@ -1848,7 +1850,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-H4"
@@ -1904,7 +1906,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-F1"
@@ -1932,7 +1934,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-F2"
@@ -1960,7 +1962,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-F3"
@@ -1988,7 +1990,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-F4"
@@ -2016,7 +2018,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-F5"
@@ -2044,7 +2046,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-H1"
@@ -2069,7 +2071,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-H2"
@@ -2144,7 +2146,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-H5"
@@ -2169,7 +2171,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-F1"
@@ -2194,7 +2196,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-F2"
@@ -2219,7 +2221,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-F3"
@@ -2244,7 +2246,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-F4"
@@ -2269,7 +2271,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-F5"
@@ -2294,7 +2296,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-H1"
@@ -2319,7 +2321,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-H2"
@@ -2369,7 +2371,7 @@
       "tier": "current-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-H4"
@@ -2394,7 +2396,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-H5"
@@ -2444,7 +2446,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-F2"
@@ -2469,7 +2471,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-F3"
@@ -2494,7 +2496,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-F4"
@@ -2519,7 +2521,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-F5"
@@ -2571,7 +2573,7 @@
       "tier": "current-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-H2"
@@ -2598,7 +2600,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-H3"
@@ -2625,7 +2627,7 @@
       "tier": "current-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-H4"
@@ -2706,7 +2708,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-F2"
@@ -2733,7 +2735,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-F3"
@@ -2760,7 +2762,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-F4"
@@ -2787,7 +2789,7 @@
       "tier": "current-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-F5"
@@ -2814,7 +2816,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-H1"
@@ -2843,7 +2845,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-H2"
@@ -2872,7 +2874,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-H3"
@@ -2930,7 +2932,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-H5"
@@ -2988,7 +2990,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-F2"
@@ -3017,7 +3019,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-F3"
@@ -3046,7 +3048,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-F4"
@@ -3075,7 +3077,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-F5"

@@ -1,7 +1,7 @@
 # KU T-F1: Cairn coordination/replay x Model theft/tampering
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `b4b9a869`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `3f31cdd4`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
 ## Scope

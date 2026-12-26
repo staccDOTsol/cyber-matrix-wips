@@ -1,8 +1,8 @@
 # H2-F5: Outage resilience x Vulnerable external deps
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `10` direct, `53` partial, `42` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `10` direct, `53` partial, `42` zero
 
 ## Scope
 

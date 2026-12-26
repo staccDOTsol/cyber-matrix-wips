@@ -1,7 +1,7 @@
 # KU M-H1: HoloIO Realtime x Machine-speed defense
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `H1` (`hope`) | **Gist Revision:** `b4b9a869`  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Score:** `0/2` (`gap-0`) | **Axis:** `H1` (`hope`) | **Gist Revision:** `3f31cdd4`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

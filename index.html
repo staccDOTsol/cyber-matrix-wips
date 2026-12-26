@@ -107,7 +107,7 @@
         <span class="pill mono">A..J baseline: 10 / 28 / 62</span>
         <span class="pill mono">wip/hf: 100 dirs</span>
         <span class="pill mono">wip/ku: 110 dirs</span>
-        <span class="pill mono">auto-sync: .github/workflows/sync-gist.yml</span>
+        <span class="pill mono">auto-sync: 5m local scheduler (GH Actions billing-locked)</span>
       </div>
     </section>
   </main>
@@ -141,7 +141,7 @@
           `<span class="pill mono">wip/hf: ${c.hf_total} dirs</span>` +
           `<span class="pill mono">wip/ku: ${c.ku_total} dirs</span>` +
           `<span class="pill mono">gist ${m.gist_sha_short}</span>` +
-          `<span class="pill mono">auto-sync: 15m cron</span>`;
+          `<span class="pill mono">auto-sync: 5m local (sync-gist.yml ready)</span>`;
         window.CMWLiveGist.renderGistWatch(document.getElementById("gistWatch"), m.gist_sha, () => {
           location.href = "apps/dashboard/";
         });

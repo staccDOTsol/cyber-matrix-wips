@@ -1,8 +1,8 @@
 # H7-F8: Diversified supply x Opacity and false confidence
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
-**Gist Revision:** `b4b9a869` | **Capabilities:** `44` direct, `55` partial, `6` zero
+**Gist Revision:** `3f31cdd4` | **Capabilities:** `44` direct, `55` partial, `6` zero
 
 ## Scope
 
