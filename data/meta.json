@@ -25,9 +25,9 @@
     "total_wip_dirs": 210
   },
   "sha256": {
-    "hf_10x10.json": "8f1f0353ac9c2979c6fb51faa437e5c73ea5acd15f085c5927eda50458aee718",
+    "hf_10x10.json": "b80b24b66a6a4747074cdcb837c76dca8295c6ce9c756e6a563df30dc6fac870",
     "ku_11x10.json": "fd65af175453c9ff4ef14977ef8eb8766c1b80508da5382b76f306faeb18f419",
     "aj_10x10_summary.json": "cea9a446f1d3f9f96a8e7677e57c42d24241969e9b3f1c4bdb3d5a629a52b27a",
-    "intake_status.json": "ff7f961873402d250596edd84817c425c644d9ddb0b43fd44f15d51bee2d9192"
+    "intake_status.json": "5797add2cace9ab40793917a228cd2fb0a5516088bcf5ba59d56d582ff8afff1"
   }
 }

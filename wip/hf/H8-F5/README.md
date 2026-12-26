@@ -1,6 +1,6 @@
 # H8-F5: Independent auditability x Vulnerable external deps
 
-**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`)  
 **Gist Revision:** `b4b9a869` | **Capabilities:** `19` direct, `67` partial, `19` zero
 

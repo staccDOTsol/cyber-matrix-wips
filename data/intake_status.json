@@ -4,13 +4,13 @@
   "gist_sha_short": "b4b9a869",
   "gist_updated_at": "2026-12-26T00:39:11Z",
   "baseline_rev": "5a191d41",
-  "synced_at": "2026-12-26T00:46:43Z",
+  "synced_at": "2026-12-26T00:50:34Z",
   "intake_source": "sanitized-local-snapshot",
   "total_cyber_rows": 375,
   "status_counts": {
     "deferred": 165,
-    "new": 150,
-    "queued": 60
+    "new": 130,
+    "queued": 80
   },
   "pattern_counts": {
     "hf_gap_tasks": 165,

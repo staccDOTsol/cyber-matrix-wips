@@ -1,6 +1,6 @@
 # H8-F8: Independent auditability x Opacity and false confidence
 
-**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
 **Gist Revision:** `b4b9a869` | **Capabilities:** `87` direct, `17` partial, `1` zero
 
