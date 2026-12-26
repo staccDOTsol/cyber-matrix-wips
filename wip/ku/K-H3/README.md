@@ -1,7 +1,7 @@
 # KU K-H3: Birth-image portable provenance x Frontier-model fluency
 
 **Status:** `deferred` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `6dc263f5`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

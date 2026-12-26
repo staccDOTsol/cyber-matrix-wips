@@ -1,7 +1,7 @@
 # KU K-H2: Birth-image portable provenance x Outage resilience
 
 **Status:** `deferred` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `2/2` (`current-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `6dc263f5`  
+**Score:** `2/2` (`current-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

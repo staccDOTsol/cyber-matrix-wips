@@ -1,7 +1,7 @@
 # KU Q-H5: Qwencoin deterministic verification x Information sharing
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `H5` (`hope`) | **Gist Revision:** `6dc263f5`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H5` (`hope`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

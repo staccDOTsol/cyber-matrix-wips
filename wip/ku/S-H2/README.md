@@ -1,7 +1,7 @@
 # KU S-H2: NOCA native tools x Outage resilience
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `6dc263f5`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
 ## Scope

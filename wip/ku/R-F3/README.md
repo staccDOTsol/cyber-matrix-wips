@@ -1,7 +1,7 @@
 # KU R-F3: Pinky multi-device interface x AI-speed attacks
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F3` (`fear`) | **Gist Revision:** `6dc263f5`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F3` (`fear`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
 ## Scope

@@ -1,7 +1,7 @@
 # KU M-F5: HoloIO Realtime x Vulnerable external deps
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `F5` (`fear`) | **Gist Revision:** `6dc263f5`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `F5` (`fear`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

@@ -1,7 +1,7 @@
 # KU K-F1: Birth-image portable provenance x Model theft/tampering
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `6dc263f5`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `dfea5707`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope
