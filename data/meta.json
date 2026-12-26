@@ -7,7 +7,8 @@
   "gist_updated_at": "2026-12-26T00:39:11Z",
   "baseline_rev": "5a191d41",
   "source_mode": "live",
-  "civilian_defensive_only": true,
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true,
   "counts": {
     "hf_total": 100,
     "hf_score_2": 56,
@@ -25,9 +26,9 @@
     "total_wip_dirs": 210
   },
   "sha256": {
-    "hf_10x10.json": "b80b24b66a6a4747074cdcb837c76dca8295c6ce9c756e6a563df30dc6fac870",
-    "ku_11x10.json": "fd65af175453c9ff4ef14977ef8eb8766c1b80508da5382b76f306faeb18f419",
+    "hf_10x10.json": "276cbf3e7ea6060979794525b43bf6ea405da3cbb9a5c5ab0dbe16194f3c5ede",
+    "ku_11x10.json": "6c26c7d95cc4c18f755b30b727293fe0f94df483226513f093d7fc5725ffd023",
     "aj_10x10_summary.json": "cea9a446f1d3f9f96a8e7677e57c42d24241969e9b3f1c4bdb3d5a629a52b27a",
-    "intake_status.json": "5797add2cace9ab40793917a228cd2fb0a5516088bcf5ba59d56d582ff8afff1"
+    "intake_status.json": "5102ec2912d15b4e2a9624e301b08d9fd562aefcb78654f72cbf27106d077dd5"
   }
 }

@@ -134,5 +134,6 @@
   "deliverable": "Build and maintain one inspectable public reproducible verifier script (zero-sorry proof, Merkle/hash check, or RPC re-read) with raw input bytes, that publishes raw failures, withdrawn claims, confidence bounds, and negative tests beside every passing headline metric",
   "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
   "wip_path": "wip/hf/H8-F8",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

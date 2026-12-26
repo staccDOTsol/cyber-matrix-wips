@@ -55,5 +55,6 @@
   "deliverable": "Build and maintain one inspectable public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust, that demonstrates hard spend/scope ceilings, kill-switch latency receipts, and audit trails binding every automated action",
   "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
   "wip_path": "wip/hf/H5-F9",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

@@ -1,12 +1,12 @@
 # KU M-H2: HoloIO Realtime x Outage resilience
 
-**Status:** `queued` (intake: `new`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `b4b9a869`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope
 
-Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+Dual-use defensive and authorized offensive-evaluation / red-team research tracking. No exploit code, attack payloads, unauthorized-target instructions, private-data export, or autonomous spending published in this repo.
 
 ## Row Baseline
 

@@ -24,5 +24,6 @@
   "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
   "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
   "wip_path": "wip/ku/U-H3",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

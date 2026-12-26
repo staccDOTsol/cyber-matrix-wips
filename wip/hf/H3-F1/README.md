@@ -1,12 +1,12 @@
 # H3-F1: Frontier-model fluency x Model theft/tampering
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
 **Gist Revision:** `b4b9a869` | **Capabilities:** `0` direct, `28` partial, `77` zero
 
 ## Scope
 
-Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+Dual-use defensive and authorized offensive-evaluation / red-team research tracking. No exploit code, attack payloads, unauthorized-target instructions, private-data export, or autonomous spending published in this repo.
 
 ## Deliverable
 

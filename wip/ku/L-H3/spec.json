@@ -9,7 +9,7 @@
   "tier": "gap-0",
   "owner_local_only": false,
   "status": "queued",
-  "intake_status": "new",
+  "intake_status": "queued",
   "spec_status": "wip-spec-published",
   "linked_keys": [
     "CYBER-2026-KU-L-H3"
@@ -24,5 +24,6 @@
   "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
   "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
   "wip_path": "wip/ku/L-H3",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

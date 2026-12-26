@@ -13,7 +13,7 @@
   "tier": "willbe-2",
   "rev_delta": "unchanged",
   "status": "queued",
-  "intake_status": "new",
+  "intake_status": "queued",
   "spec_status": "wip-spec-published",
   "score_2_count": 0,
   "score_1_count": 98,
@@ -49,5 +49,6 @@
   "deliverable": "Build and maintain one inspectable public curated runbook, pinned reproducible research bundle, and operator benchmark runnable without insider access, that publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H10-F4",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

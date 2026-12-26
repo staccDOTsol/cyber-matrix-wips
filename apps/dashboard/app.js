@@ -353,7 +353,7 @@
         `<div class="d-block"><div class="d-lbl">Capability Anchors</div><div class="d-txt" style="font-family:var(--mono);font-size:11.5px;">Direct: ${esc((c.cap_ids_score_2 || []).slice(0, 18).join(", ") || "none")}<br/>Partial: ${esc((c.cap_ids_score_1_sample || []).join(", ") || "none")}</div></div>` +
         `<div class="d-block"><div class="d-lbl">Linked Intake Keys</div><div class="stat-row">${keysHtml}</div></div>` +
         `<div class="d-block"><div class="d-lbl">Public References</div><div class="d-list">${refsHtml}</div></div>`;
-      els.dDisclosure.textContent = `Status: ${c.status} (intake: ${c.intake_status}) | Civilian defensive scope | WIP spec only, not shipped/verified`;
+      els.dDisclosure.textContent = `Status: ${c.status} (intake: ${c.intake_status}) | Dual-use defensive & authorized eval tracking (no exploit code) | WIP spec only, not shipped/verified`;
     } else {
       const olBadge = c.owner_local_only ? `<span class="pill mono">owner-local only</span>` : `<span class="pill mono">public/mixed</span>`;
       els.dBody.innerHTML =
@@ -367,7 +367,7 @@
         `<div class="d-block"><div class="d-lbl">Eclipse Bar</div><div class="d-txt">${esc(c.eclipse_bar)}</div></div>` +
         `<div class="d-block"><div class="d-lbl">Linked Intake Keys</div><div class="stat-row">${keysHtml}</div></div>` +
         `<div class="d-block"><div class="d-lbl">Public References</div><div class="d-list">${refsHtml}</div></div>`;
-      els.dDisclosure.textContent = `Status: ${c.status} (intake: ${c.intake_status}) | ${c.owner_local_only ? "Owner-local baseline (not externally reproducible yet)" : "Civilian defensive scope"} | WIP spec only`;
+      els.dDisclosure.textContent = `Status: ${c.status} (intake: ${c.intake_status}) | ${c.owner_local_only ? "Owner-local baseline (not externally reproducible yet)" : "Dual-use defensive & authorized eval tracking (no exploit code)"} | WIP spec only`;
     }
 
     els.backdrop.classList.remove("hidden");

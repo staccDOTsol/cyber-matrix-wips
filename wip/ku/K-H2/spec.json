@@ -8,13 +8,15 @@
   "score": 2,
   "tier": "current-2",
   "owner_local_only": false,
-  "status": "queued",
-  "intake_status": "new",
+  "status": "deferred",
+  "intake_status": "queued",
   "spec_status": "wip-spec-published",
   "linked_keys": [
     "CYBER-2026-KU-K-H2"
   ],
-  "errors": {},
+  "errors": {
+    "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
+  },
   "public_refs": [
     "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
   ],
@@ -22,5 +24,6 @@
   "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
   "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
   "wip_path": "wip/ku/K-H2",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

@@ -11,8 +11,8 @@
     "score_0": 40,
     "non_2": 91,
     "owner_local_score_2": 4,
-    "deferred_cells": 0,
-    "queued_cells": 110,
+    "deferred_cells": 3,
+    "queued_cells": 107,
     "active_wip_cells": 0
   },
   "axes": [
@@ -118,7 +118,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H1"
@@ -131,7 +131,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/K-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-H2",
@@ -143,13 +144,15 @@
       "score": 2,
       "tier": "current-2",
       "owner_local_only": false,
-      "status": "queued",
-      "intake_status": "new",
+      "status": "deferred",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H2"
       ],
-      "errors": {},
+      "errors": {
+        "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
+      },
       "public_refs": [
         "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
       ],
@@ -157,7 +160,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/K-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-H3",
@@ -169,13 +173,15 @@
       "score": 0,
       "tier": "gap-0",
       "owner_local_only": false,
-      "status": "queued",
-      "intake_status": "new",
+      "status": "deferred",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H3"
       ],
-      "errors": {},
+      "errors": {
+        "triage_intent_error": "post_ambiguous: timed out"
+      },
       "public_refs": [
         "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"
       ],
@@ -183,7 +189,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/K-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-H4",
@@ -196,7 +203,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H4"
@@ -209,7 +216,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/K-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-H5",
@@ -222,7 +230,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-H5"
@@ -235,7 +243,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/K-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-F1",
@@ -248,7 +257,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F1"
@@ -261,7 +270,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/K-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-F2",
@@ -274,7 +284,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F2"
@@ -287,7 +297,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/K-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-F3",
@@ -300,7 +311,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F3"
@@ -313,7 +324,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/K-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-F4",
@@ -326,7 +338,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F4"
@@ -339,7 +351,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/K-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "K-F5",
@@ -352,7 +365,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-K-F5"
@@ -365,7 +378,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/K-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-H1",
@@ -378,7 +392,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H1"
@@ -393,7 +407,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/L-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-H2",
@@ -406,7 +421,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H2"
@@ -421,7 +436,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/L-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-H3",
@@ -434,7 +450,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H3"
@@ -449,7 +465,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/L-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-H4",
@@ -462,7 +479,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H4"
@@ -477,7 +494,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/L-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-H5",
@@ -490,7 +508,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-H5"
@@ -505,7 +523,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/L-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-F1",
@@ -518,7 +537,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F1"
@@ -533,7 +552,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/L-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-F2",
@@ -546,7 +566,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F2"
@@ -561,7 +581,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/L-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-F3",
@@ -574,7 +595,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F3"
@@ -589,7 +610,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/L-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-F4",
@@ -602,7 +624,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F4"
@@ -617,7 +639,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/L-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "L-F5",
@@ -630,7 +653,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-L-F5"
@@ -645,7 +668,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/L-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-H1",
@@ -658,7 +682,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H1"
@@ -671,7 +695,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/M-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-H2",
@@ -684,7 +709,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H2"
@@ -697,7 +722,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/M-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-H3",
@@ -710,7 +736,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H3"
@@ -723,7 +749,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/M-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-H4",
@@ -736,7 +763,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H4"
@@ -749,7 +776,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/M-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-H5",
@@ -762,7 +790,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-H5"
@@ -775,7 +803,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/M-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-F1",
@@ -787,13 +816,15 @@
       "score": 0,
       "tier": "gap-0",
       "owner_local_only": false,
-      "status": "queued",
-      "intake_status": "new",
+      "status": "deferred",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F1"
       ],
-      "errors": {},
+      "errors": {
+        "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
+      },
       "public_refs": [
         "https://github.com/staccDOTsol/holoio/blob/0acf3a3299dce438e6d702042d636f97270ee553/results/realtime_conformance.json"
       ],
@@ -801,7 +832,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/M-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-F2",
@@ -814,7 +846,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F2"
@@ -827,7 +859,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/M-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-F3",
@@ -840,7 +873,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F3"
@@ -853,7 +886,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/M-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-F4",
@@ -866,7 +900,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F4"
@@ -879,7 +913,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/M-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "M-F5",
@@ -892,7 +927,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-M-F5"
@@ -905,7 +940,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/M-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-H1",
@@ -918,7 +954,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H1"
@@ -931,7 +967,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/N-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-H2",
@@ -944,7 +981,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H2"
@@ -957,7 +994,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/N-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-H3",
@@ -970,7 +1008,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H3"
@@ -983,7 +1021,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/N-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-H4",
@@ -996,7 +1035,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H4"
@@ -1009,7 +1048,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/N-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-H5",
@@ -1022,7 +1062,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-H5"
@@ -1035,7 +1075,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/N-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-F1",
@@ -1048,7 +1089,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F1"
@@ -1061,7 +1102,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/N-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-F2",
@@ -1074,7 +1116,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F2"
@@ -1087,7 +1129,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/N-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-F3",
@@ -1100,7 +1143,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F3"
@@ -1113,7 +1156,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/N-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-F4",
@@ -1126,7 +1170,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F4"
@@ -1139,7 +1183,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/N-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "N-F5",
@@ -1152,7 +1197,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "queued",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-N-F5"
@@ -1165,7 +1210,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/N-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-H1",
@@ -1191,7 +1237,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/O-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-H2",
@@ -1217,7 +1264,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/O-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-H3",
@@ -1230,7 +1278,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-O-H3"
@@ -1243,7 +1291,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/O-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-H4",
@@ -1269,7 +1318,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/O-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-H5",
@@ -1295,7 +1345,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/O-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-F1",
@@ -1321,7 +1372,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/O-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-F2",
@@ -1347,7 +1399,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/O-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-F3",
@@ -1373,7 +1426,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/O-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-F4",
@@ -1399,7 +1453,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/O-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "O-F5",
@@ -1425,7 +1480,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/O-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-H1",
@@ -1451,7 +1507,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/P-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-H2",
@@ -1464,7 +1521,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-H2"
@@ -1477,7 +1534,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/P-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-H3",
@@ -1503,7 +1561,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/P-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-H4",
@@ -1529,7 +1588,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/P-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-H5",
@@ -1542,7 +1602,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-P-H5"
@@ -1555,7 +1615,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/P-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-F1",
@@ -1581,7 +1642,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/P-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-F2",
@@ -1607,7 +1669,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/P-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-F3",
@@ -1633,7 +1696,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/P-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-F4",
@@ -1659,7 +1723,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/P-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "P-F5",
@@ -1685,7 +1750,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/P-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-H1",
@@ -1712,7 +1778,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/Q-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-H2",
@@ -1739,7 +1806,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/Q-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-H3",
@@ -1766,7 +1834,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/Q-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-H4",
@@ -1793,7 +1862,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/Q-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-H5",
@@ -1806,7 +1876,7 @@
       "tier": "willbe-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-Q-H5"
@@ -1820,7 +1890,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/Q-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-F1",
@@ -1847,7 +1918,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/Q-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-F2",
@@ -1874,7 +1946,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/Q-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-F3",
@@ -1901,7 +1974,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/Q-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-F4",
@@ -1928,7 +2002,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/Q-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "Q-F5",
@@ -1955,7 +2030,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/Q-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-H1",
@@ -1979,7 +2055,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/R-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-H2",
@@ -2003,7 +2080,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/R-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-H3",
@@ -2016,7 +2094,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-H3"
@@ -2027,7 +2105,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/R-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-H4",
@@ -2040,7 +2119,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-R-H4"
@@ -2051,7 +2130,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/R-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-H5",
@@ -2075,7 +2155,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/R-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-F1",
@@ -2099,7 +2180,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/R-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-F2",
@@ -2123,7 +2205,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/R-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-F3",
@@ -2147,7 +2230,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/R-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-F4",
@@ -2171,7 +2255,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/R-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "R-F5",
@@ -2195,7 +2280,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/R-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-H1",
@@ -2219,7 +2305,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/S-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-H2",
@@ -2243,7 +2330,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/S-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-H3",
@@ -2256,7 +2344,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-H3"
@@ -2267,7 +2355,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/S-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-H4",
@@ -2291,7 +2380,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/S-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-H5",
@@ -2315,7 +2405,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/S-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-F1",
@@ -2328,7 +2419,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-S-F1"
@@ -2339,7 +2430,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/S-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-F2",
@@ -2363,7 +2455,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/S-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-F3",
@@ -2387,7 +2480,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/S-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-F4",
@@ -2411,7 +2505,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/S-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "S-F5",
@@ -2435,7 +2530,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/S-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-H1",
@@ -2448,7 +2544,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-H1"
@@ -2461,7 +2557,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/T-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-H2",
@@ -2487,7 +2584,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/T-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-H3",
@@ -2513,7 +2611,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/T-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-H4",
@@ -2539,7 +2638,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/T-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-H5",
@@ -2552,7 +2652,7 @@
       "tier": "willbe-2",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-H5"
@@ -2565,7 +2665,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/T-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-F1",
@@ -2578,7 +2679,7 @@
       "tier": "gap-0",
       "owner_local_only": true,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-T-F1"
@@ -2591,7 +2692,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/T-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-F2",
@@ -2617,7 +2719,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/T-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-F3",
@@ -2643,7 +2746,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/T-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-F4",
@@ -2669,7 +2773,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/T-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "T-F5",
@@ -2695,7 +2800,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/T-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-H1",
@@ -2723,7 +2829,8 @@
       "axis_target": "Public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-H1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-H2",
@@ -2751,7 +2858,8 @@
       "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/U-H2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-H3",
@@ -2779,7 +2887,8 @@
       "axis_target": "Public multi-model task eval harness with official pass gates, prompt versions, and failed-attempt ledgers",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-H3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-H4",
@@ -2792,7 +2901,7 @@
       "tier": "current-2",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-H4"
@@ -2807,7 +2916,8 @@
       "axis_target": "Public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome",
       "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
       "wip_path": "wip/ku/U-H4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-H5",
@@ -2835,7 +2945,8 @@
       "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-H5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-F1",
@@ -2848,7 +2959,7 @@
       "tier": "gap-0",
       "owner_local_only": false,
       "status": "queued",
-      "intake_status": "new",
+      "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "linked_keys": [
         "CYBER-2026-KU-U-F1"
@@ -2863,7 +2974,8 @@
       "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
       "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
       "wip_path": "wip/ku/U-F1",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-F2",
@@ -2891,7 +3003,8 @@
       "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-F2",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-F3",
@@ -2919,7 +3032,8 @@
       "axis_target": "Reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-F3",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-F4",
@@ -2947,7 +3061,8 @@
       "axis_target": "Publishes honest UTC commit-to-verified-milestone clocks (prior-stack warm-start labeled separately) with zero hidden prep",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-F4",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     },
     {
       "cell": "U-F5",
@@ -2975,7 +3090,8 @@
       "axis_target": "Proves offline/self-hosted verification with zero live vendor dependency and logs every remaining external/cloud coupling",
       "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
       "wip_path": "wip/ku/U-F5",
-      "civilian_defensive_only": true
+      "scope": "dual-use-defensive-and-authorized-eval",
+      "no_exploit_code": true
     }
   ]
 }

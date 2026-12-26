@@ -22,5 +22,6 @@
   "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
   "eclipse_bar": "Advance from Tier-1 solo/first-party/owner-local receipt to Tier-2/3 independently re-runnable public verification: publish raw logs, SHA-256 manifest, offline/CI verifier, and measured baseline-vs-new delta with failures preserved",
   "wip_path": "wip/ku/O-H5",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

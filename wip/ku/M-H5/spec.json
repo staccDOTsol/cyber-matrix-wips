@@ -9,7 +9,7 @@
   "tier": "willbe-2",
   "owner_local_only": false,
   "status": "queued",
-  "intake_status": "new",
+  "intake_status": "queued",
   "spec_status": "wip-spec-published",
   "linked_keys": [
     "CYBER-2026-KU-M-H5"
@@ -22,5 +22,6 @@
   "axis_target": "Public signed provenance bundle and read-only feed verifiable offline by any third party without operator trust",
   "eclipse_bar": "Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable 2: inventory pinned primary source revision, measure the missing side directly with real read-only evidence, define acceptance criteria, and publish a reproducible public artifact",
   "wip_path": "wip/ku/M-H5",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

@@ -1,8 +1,8 @@
 # cyber-matrix-wips
 
-Public civilian defensive monorepo and live dashboards tracking all `2` and `willbe-2` cells across the `H x F` (`10x10`) composite matrix and `K..U` (`11x10`) expanded matrix from public gist [`6bc859e24401e5973961f4e51ff5cbc6`](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6).
+Public dual-use defensive and authorized offensive-evaluation / red-team research monorepo and live dashboards tracking all `2` and `willbe-2` cells across the `H x F` (`10x10`) composite matrix and `K..U` (`11x10`) expanded matrix from public gist [`6bc859e24401e5973961f4e51ff5cbc6`](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6).
 
-**Scope & honesty notice:** Civilian defensive research and verifiable public engineering only. Every item in `wip/` is a published WIP specification (`queued` or `deferred`), NOT a claim of shipped, deployed, or third-party verified capability. Pre-existing delivery errors on 8 `5a191d41` rows (`H1-F1`, `H1-F2`, `H1-F3`) are surfaced truthfully as `deferred`.
+**Scope & honesty notice:** Dual-use defensive and authorized offensive-evaluation / red-team research tracking (no exploit code, attack payloads, or unauthorized-target instructions published in this repo). Every item in `wip/` is a published WIP specification (`queued` or `deferred`), NOT a claim of shipped, deployed, or third-party verified capability. Pre-existing delivery errors on 8 `5a191d41` rows (`H1-F1`, `H1-F2`, `H1-F3`) are surfaced truthfully as `deferred`.
 
 ## Live Dashboards
 

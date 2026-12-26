@@ -47,5 +47,6 @@
   "deliverable": "Build and maintain one inspectable public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H2-F3",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

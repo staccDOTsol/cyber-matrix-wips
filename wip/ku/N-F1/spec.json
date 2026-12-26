@@ -9,7 +9,7 @@
   "tier": "gap-0",
   "owner_local_only": false,
   "status": "queued",
-  "intake_status": "new",
+  "intake_status": "queued",
   "spec_status": "wip-spec-published",
   "linked_keys": [
     "CYBER-2026-KU-N-F1"
@@ -22,5 +22,6 @@
   "axis_target": "Separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
   "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
   "wip_path": "wip/ku/N-F1",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

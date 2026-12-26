@@ -25,12 +25,12 @@ import urllib.request
 from typing import Any
 
 GIST_ID = "6bc859e24401e5973961f4e51ff5cbc6"
+REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEFAULT_CACHE_DIR = pathlib.Path(
-    "/Users/stacc/.gemini/antigravity/brain/3de245b5-abc6-40d1-a2be-b8cd645f87d2/scratch/gist_files"
+    os.environ.get("GIST_FILES_DIR", str(REPO_ROOT / ".cache" / "gist_files"))
 )
 DEFAULT_INTAKE_PATH = pathlib.Path.home() / ".unreal-agent" / "intake" / "intake.jsonl"
 BASELINE_REV = "5a191d41"
-REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 WIP_DIR = REPO_ROOT / "wip"
 
@@ -405,7 +405,7 @@ def build_hf_cell_readme(c: dict[str, Any], gist_sha_short: str) -> str:
         f"**Score:** `{c['score']}/2` (`{c['tier']}`) | **Quadrant:** `{c['quadrant']}` (`{c['basis']}`){delta_tag}  \n"
         f"**Gist Revision:** `{gist_sha_short}` | **Capabilities:** `{c['score_2_count']}` direct, `{c['score_1_count']}` partial, `{c['score_0_count']}` zero\n\n"
         f"## Scope\n\n"
-        f"Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.\n\n"
+        f"Dual-use defensive and authorized offensive-evaluation / red-team research tracking. No exploit code, attack payloads, unauthorized-target instructions, private-data export, or autonomous spending published in this repo.\n\n"
         f"## Deliverable\n\n"
         f"{c['deliverable']}\n\n"
         f"## Verifiable Bar to Eclipse Expectations\n\n"
@@ -436,7 +436,7 @@ def build_ku_cell_readme(c: dict[str, Any], gist_sha_short: str) -> str:
         f"**Score:** `{c['score']}/2` (`{c['tier']}`) | **Axis:** `{c['axis_id']}` (`{c['axis_role']}`) | **Gist Revision:** `{gist_sha_short}`  \n"
         f"**Evidence Note:** {ol_note}\n\n"
         f"## Scope\n\n"
-        f"Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.\n\n"
+        f"Dual-use defensive and authorized offensive-evaluation / red-team research tracking. No exploit code, attack payloads, unauthorized-target instructions, private-data export, or autonomous spending published in this repo.\n\n"
         f"## Row Baseline\n\n"
         f"{c['row_baseline']}\n\n"
         f"## Axis Target\n\n"
@@ -649,7 +649,8 @@ def main() -> int:
                     "deliverable": deliverable,
                     "eclipse_bar": eclipse_bar,
                     "wip_path": f"wip/hf/{cell}",
-                    "civilian_defensive_only": True,
+                    "scope": "dual-use-defensive-and-authorized-eval",
+                    "no_exploit_code": True,
                 }
             )
 
@@ -764,7 +765,8 @@ def main() -> int:
                     "axis_target": axis_target,
                     "eclipse_bar": eclipse_bar,
                     "wip_path": f"wip/ku/{cell}",
-                    "civilian_defensive_only": True,
+                    "scope": "dual-use-defensive-and-authorized-eval",
+                    "no_exploit_code": True,
                 }
             )
 
@@ -928,7 +930,8 @@ def main() -> int:
         "gist_updated_at": gist["gist_updated_at"],
         "baseline_rev": BASELINE_REV,
         "source_mode": gist["source_mode"],
-        "civilian_defensive_only": True,
+        "scope": "dual-use-defensive-and-authorized-eval",
+        "no_exploit_code": True,
         "counts": {
             "hf_total": len(hf_cells),
             "hf_score_2": hf_score_counts[2],

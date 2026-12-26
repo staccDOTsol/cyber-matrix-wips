@@ -24,5 +24,6 @@
   "axis_target": "Public offline boot, replay, and multi-host failover transcript with gap timings and complete-check ratios",
   "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
   "wip_path": "wip/ku/U-H2",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

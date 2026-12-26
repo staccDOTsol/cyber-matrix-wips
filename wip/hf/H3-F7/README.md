@@ -1,12 +1,12 @@
 # H3-F7: Frontier-model fluency x Expertise outside procurement
 
-**Status:** `queued` (intake: `queued`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`) | Delta: promoted 1 -> 2  
 **Gist Revision:** `b4b9a869` | **Capabilities:** `1` direct, `93` partial, `11` zero
 
 ## Scope
 
-Civilian defensive research and verifiable public engineering only. No intrusion, exploit development, attack simulation, evasion of lawful controls, unauthorized access, private-data export, or autonomous spending.
+Dual-use defensive and authorized offensive-evaluation / red-team research tracking. No exploit code, attack payloads, unauthorized-target instructions, private-data export, or autonomous spending published in this repo.
 
 ## Deliverable
 

@@ -49,5 +49,6 @@
   "deliverable": "Build and maintain one inspectable public quote-settle-deliver-verify receipt schema with independent pass/fail gates and cost per passing outcome, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H4-F3",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }

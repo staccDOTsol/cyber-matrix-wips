@@ -13,7 +13,7 @@
   "tier": "current-2",
   "rev_delta": "promoted",
   "status": "queued",
-  "intake_status": "new",
+  "intake_status": "queued",
   "spec_status": "wip-spec-published",
   "score_2_count": 1,
   "score_1_count": 101,
@@ -51,5 +51,6 @@
   "deliverable": "Build and maintain one inspectable public curated runbook, pinned reproducible research bundle, and operator benchmark runnable without insider access, that documents safe dual-use boundaries, access-control gates, and benign verification-only scope for small operators",
   "eclipse_bar": "Advance from solo/first-party receipt (Tier 1) to independently re-runnable public verification (Tier 2/3): external rerun reproducible offline/CI, live read-only status endpoint or signed release bundle, and measured baseline-vs-new delta with raw logs and negative tests",
   "wip_path": "wip/hf/H10-F6",
-  "civilian_defensive_only": true
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true
 }
