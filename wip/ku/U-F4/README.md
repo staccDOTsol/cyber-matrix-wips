@@ -1,7 +1,7 @@
 # KU U-F4: Composer-rescue discovery x Slow delivery/bureaucracy
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `F4` (`fear`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `F4` (`fear`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

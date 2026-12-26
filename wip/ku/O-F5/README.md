@@ -1,7 +1,7 @@
 # KU O-F5: Triple Node observations x Vulnerable external deps
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `2/2` (`current-2`) | **Axis:** `F5` (`fear`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `2/2` (`current-2`) | **Axis:** `F5` (`fear`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

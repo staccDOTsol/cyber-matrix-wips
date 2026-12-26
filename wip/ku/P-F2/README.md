@@ -1,7 +1,7 @@
 # KU P-F2: ZeroKnows demand routing x Pre-conflict compromise
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

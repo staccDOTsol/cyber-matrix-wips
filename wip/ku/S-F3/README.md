@@ -1,7 +1,7 @@
 # KU S-F3: NOCA native tools x AI-speed attacks
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F3` (`fear`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F3` (`fear`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
 ## Scope

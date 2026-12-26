@@ -1,7 +1,7 @@
 # KU O-H5: Triple Node observations x Information sharing
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `2/2` (`current-2`) | **Axis:** `H5` (`hope`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `2/2` (`current-2`) | **Axis:** `H5` (`hope`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

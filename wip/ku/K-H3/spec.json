@@ -15,7 +15,7 @@
     "CYBER-2026-KU-K-H3"
   ],
   "errors": {
-    "triage_intent_error": "post_ambiguous: timed out"
+    "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
   },
   "public_refs": [
     "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"

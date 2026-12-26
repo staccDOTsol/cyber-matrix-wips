@@ -1,7 +1,7 @@
 # KU L-H4: Birth-image confidentiality/integrity x Buy outcomes
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

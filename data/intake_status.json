@@ -1,17 +1,18 @@
 {
   "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
-  "gist_sha": "3f31cdd4c72ff307974c53a9fc6e6207f2e3e956",
-  "gist_sha_short": "3f31cdd4",
-  "gist_updated_at": "2026-12-26T01:04:44Z",
+  "gist_sha": "6dc263f5f6a10110fd6e86242fb2afd7417ca98e",
+  "gist_sha_short": "6dc263f5",
+  "gist_updated_at": "2026-12-26T01:17:06Z",
   "baseline_rev": "5a191d41",
-  "synced_at": "2026-12-26T01:09:56Z",
+  "synced_at": "2026-12-26T01:20:36Z",
   "intake_source": "sanitized-local-snapshot",
-  "total_cyber_rows": 375,
+  "total_cyber_rows": 376,
   "status_counts": {
-    "deferred": 375
+    "deferred": 375,
+    "new": 1
   },
   "pattern_counts": {
-    "hf_gap_tasks": 165,
+    "hf_gap_tasks": 166,
     "hf_wip": 100,
     "ku_wip": 110
   },

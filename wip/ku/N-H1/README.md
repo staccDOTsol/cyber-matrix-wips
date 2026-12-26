@@ -1,7 +1,7 @@
 # KU N-H1: HoloIO signed decision routing x Machine-speed defense
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `H1` (`hope`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `H1` (`hope`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

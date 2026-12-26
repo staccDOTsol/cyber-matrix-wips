@@ -1,9 +1,9 @@
 {
   "matrix": "ku_11x10_expanded",
   "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
-  "gist_sha": "3f31cdd4c72ff307974c53a9fc6e6207f2e3e956",
-  "gist_sha_short": "3f31cdd4",
-  "gist_updated_at": "2026-12-26T01:04:44Z",
+  "gist_sha": "6dc263f5f6a10110fd6e86242fb2afd7417ca98e",
+  "gist_sha_short": "6dc263f5",
+  "gist_updated_at": "2026-12-26T01:17:06Z",
   "total_cells": 110,
   "counts": {
     "score_2": 19,
@@ -180,7 +180,7 @@
         "CYBER-2026-KU-K-H3"
       ],
       "errors": {
-        "triage_intent_error": "post_ambiguous: timed out"
+        "triage_intent_error": "post_ambiguous: HTTP Error 503: Service Unavailable"
       },
       "public_refs": [
         "https://github.com/staccDOTsol/birth-image-runtime/blob/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856/tree.json"

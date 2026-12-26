@@ -1,7 +1,7 @@
 # KU Q-F1: Qwencoin deterministic verification x Model theft/tampering
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `3f31cdd4`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `6dc263f5`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

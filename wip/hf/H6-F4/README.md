@@ -2,7 +2,7 @@
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`) | Delta: promoted 1 -> 2  
-**Gist Revision:** `3f31cdd4` | **Capabilities:** `2` direct, `95` partial, `8` zero
+**Gist Revision:** `6dc263f5` | **Capabilities:** `2` direct, `95` partial, `8` zero
 
 ## Scope
 
