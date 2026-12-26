@@ -1,6 +1,6 @@
 # KU R-H2: Pinky multi-device interface x Outage resilience
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 

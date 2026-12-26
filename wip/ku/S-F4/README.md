@@ -1,6 +1,6 @@
 # KU S-F4: NOCA native tools x Slow delivery/bureaucracy
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Axis:** `F4` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 

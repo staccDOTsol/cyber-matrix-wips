@@ -1,6 +1,6 @@
 # KU R-F5: Pinky multi-device interface x Vulnerable external deps
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Axis:** `F5` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
