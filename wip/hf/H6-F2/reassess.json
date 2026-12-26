@@ -1,0 +1,14 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "cell": "H6-F2",
+  "intake_item_id": "in_261225140548_33bf5f",
+  "spawn_order_id": "so_261225140548_33bf5f_261226015304",
+  "reassess_at": "2026-12-26T07:53:04Z",
+  "enrolled_at": "2026-12-26T12:42:42Z",
+  "status": "reassess_at_missed",
+  "result": "unverified",
+  "score": 1,
+  "tier": "willbe-2",
+  "criteria_summary": "AC1-AC5 remain unverified; no real cost-per-verified-outcome ledger or baseline-diff integrity snapshot logs have been submitted.",
+  "note": "Original reassess_at (2026-12-26T07:53:04Z) elapsed before public publication at 2026-12-26T12:42:42Z; recorded honestly without altering target timestamp."
+}

@@ -1,0 +1,113 @@
+{
+  "cell": "H6-F2",
+  "contract_version": 1,
+  "intake_item_id": "in_261225140548_33bf5f",
+  "spawn_order_id": "so_261225140548_33bf5f_261226015304",
+  "source_baseline_rev": "5a191d41",
+  "readme_gist_rev": "abcbd5e7",
+  "repo_head_at_draft": "14848cb4864b3fc2cc3bffd9c8dfdbacb2c30304",
+  "repo_head_at_publish_base": "a9fde32bc37251b971c01fcb4f3ae9cfbd1555e6",
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "result": "unverified",
+  "result_reason": "Result unverified until real evidence exists. Contract, receipt, and reassess records published only; no real cost-per-verified-outcome ledger or integrity snapshot logs have been submitted yet.",
+  "criteria": [
+    {
+      "id": "AC1",
+      "name": "cost-per-verified-outcome ledger",
+      "pass_if": "Public append-only ledger (CSV or JSONL) at a pinned commit where each row has run_id, task_id, attempt, UTC timestamp, outcome in {verified, failed, retried, aborted}, tokens_or_calls, wall_seconds, api_cost_usd, and hardware_amortized_cost_usd with stated amortization formula; cost_per_verified = sum(all_row_costs) / count(verified). Failed, retried, and aborted rows are counted in the numerator, never dropped, and denominators are printed.",
+      "measure": [
+        "denominator_verified",
+        "total_rows",
+        "failed_rows",
+        "retried_rows",
+        "aborted_rows",
+        "total_cost",
+        "cost_per_verified"
+      ]
+    },
+    {
+      "id": "AC2",
+      "name": "apples-to-apples baseline",
+      "pass_if": "Same task set (task_set_sha256), same verifier, and same cost formula for baseline and candidate; the diff is reported as both absolute delta and ratio with both denominators shown.",
+      "measure": [
+        "baseline_cost_per_verified",
+        "candidate_cost_per_verified",
+        "absolute_delta",
+        "cost_ratio",
+        "task_set_sha256"
+      ]
+    },
+    {
+      "id": "AC3",
+      "name": "baseline-diff integrity snapshot",
+      "pass_if": "SHA-256 manifest (SHA256SUMS) of the measured artifacts at a pinned commit; re-running the offline manifest check from a clean clone gives zero mismatches; at least one deliberately altered file is detected with non-zero exit (negative tamper case preserved in raw logs).",
+      "measure": [
+        "manifest_sha256",
+        "files_checked",
+        "mismatches_clean",
+        "mismatches_negative_case"
+      ]
+    },
+    {
+      "id": "AC4",
+      "name": "unauthorized-change alert",
+      "pass_if": "A change not matching an approved manifest raises an alert record and fails closed (non-zero exit); an approved change does not. Both cases are logged with raw UTC timestamps.",
+      "measure": [
+        "alerts_on_unapproved",
+        "alerts_on_approved"
+      ]
+    },
+    {
+      "id": "AC5",
+      "name": "clean-state provenance limits",
+      "pass_if": "ACCEPTANCE.md and/or README.md states exactly what the snapshot does not prove (e.g., no claim about pre-clone compromise of toolchain, compiler, or host OS, nor unpinned external dependencies).",
+      "measure": [
+        "limits_section_present"
+      ]
+    }
+  ],
+  "integrity_rules": [
+    "Cost savings may never be bought by skipping a verifier, approval, secret scan, or manifest check; any such run is scored failed and its cost remains in the numerator.",
+    "Simulated, demo, mock, or testnet runs are excluded from production acceptance and must be labelled non-qualifying.",
+    "No exploit code, attack payloads, unauthorized-target instructions, private-data export, autonomous spending, or unapproved deployment."
+  ],
+  "authorization": {
+    "approver": "repo owner (human)",
+    "approval_record": "signed git commit or tag on staccDOTsol/cyber-matrix-wips that changes result to verified and lists evidence sha256 values",
+    "agents_may_set_verified": false
+  },
+  "revocation": {
+    "triggers": [
+      "any evidence URL stops resolving",
+      "manifest mismatch on re-check",
+      "ledger row found removed or edited",
+      "unreproducible cost or denominator calculation",
+      "overclaim beyond measured scope"
+    ],
+    "action": "set result back to unverified (or revoked), revert score to 1 (willbe-2), record reason and UTC time, preserve history"
+  },
+  "failure_handling": {
+    "on_missing_evidence": "emit scoped blocker; result stays unverified; score stays 1 (willbe-2)",
+    "on_verifier_error": "row recorded as failed, counted in cost numerator",
+    "on_scan_hit": "do not publish; fail closed",
+    "on_reassess_missed": "record missed reassess_at honestly in reassess.json and re-enroll"
+  },
+  "evidence": [],
+  "candidate_evidence_sources_not_yet_accepted": [
+    {
+      "url": "https://github.com/staccDOTsol/blackrock-audit-lean/tree/b255bada4840",
+      "status": "context_only_not_evidence",
+      "note": "Lean 4 formal-math repo; contains no cost-per-verified-outcome ledger or integrity-snapshot logs."
+    },
+    {
+      "url": "https://github.com/staccDOTsol/cascades-lean/tree/56aac5ea272d",
+      "status": "context_only_not_evidence",
+      "note": "Lean 4 formal-math repo; contains no cost-per-verified-outcome ledger or integrity-snapshot logs."
+    },
+    {
+      "url": "https://github.com/staccDOTsol/commits-not-compass/tree/f95dc9713821",
+      "status": "context_only_not_evidence",
+      "note": "Lean 4 formal-math repo; contains no cost-per-verified-outcome ledger or integrity-snapshot logs."
+    }
+  ]
+}
