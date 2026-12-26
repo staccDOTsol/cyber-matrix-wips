@@ -1,6 +1,6 @@
 # H6-F6: Lower unit cost x Asymmetric diffusion
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `4` direct, `97` partial, `4` zero
 

@@ -1,6 +1,6 @@
 # H4-F6: Buy outcomes x Asymmetric diffusion
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `16` direct, `83` partial, `6` zero
 

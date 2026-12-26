@@ -1,6 +1,6 @@
 # H7-F10: Diversified supply x Resource waste/fragility
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `2` direct, `97` partial, `6` zero
 

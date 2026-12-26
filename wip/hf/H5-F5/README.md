@@ -1,6 +1,6 @@
 # H5-F5: Information sharing x Vulnerable external deps
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `8` direct, `72` partial, `25` zero
 

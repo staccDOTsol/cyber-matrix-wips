@@ -1,6 +1,6 @@
 # H7-F9: Diversified supply x Unaccountable delegation
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_5x5` (`inferred x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `13` direct, `83` partial, `9` zero
 

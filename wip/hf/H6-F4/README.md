@@ -1,6 +1,6 @@
 # H6-F4: Lower unit cost x Slow delivery/bureaucracy
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`) | Delta: promoted 1 -> 2  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `2` direct, `95` partial, `8` zero
 

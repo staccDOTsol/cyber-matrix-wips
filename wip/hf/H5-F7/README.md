@@ -1,6 +1,6 @@
 # H5-F7: Information sharing x Expertise outside procurement
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `1` direct, `95` partial, `9` zero
 

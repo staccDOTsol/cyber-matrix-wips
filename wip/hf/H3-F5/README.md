@@ -1,6 +1,6 @@
 # H3-F5: Frontier-model fluency x Vulnerable external deps
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `11` direct, `70` partial, `24` zero
 

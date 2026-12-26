@@ -13,7 +13,7 @@
   "tier": "current-2",
   "rev_delta": "unchanged",
   "status": "queued",
-  "intake_status": "deferred",
+  "intake_status": "spawned",
   "spec_status": "wip-spec-published",
   "score_2_count": 75,
   "score_1_count": 24,

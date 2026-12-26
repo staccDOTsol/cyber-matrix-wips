@@ -1,6 +1,6 @@
 # H5-F8: Information sharing x Opacity and false confidence
 
-**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `2/2` (`current-2`) | **Quadrant:** `stated_h_inferred_f` (`stated x inferred`)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `39` direct, `57` partial, `9` zero
 
