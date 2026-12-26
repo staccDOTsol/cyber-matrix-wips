@@ -1,7 +1,7 @@
 # KU K-H4: Birth-image portable provenance x Buy outcomes
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `dfea5707`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H4` (`hope`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

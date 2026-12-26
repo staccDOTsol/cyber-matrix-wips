@@ -1,8 +1,8 @@
 # H1-F3: Machine-speed defense x AI-speed attacks
 
-**Status:** `deferred` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
+**Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
-**Gist Revision:** `dfea5707` | **Capabilities:** `0` direct, `10` partial, `95` zero
+**Gist Revision:** `abcbd5e7` | **Capabilities:** `0` direct, `10` partial, `95` zero
 
 ## Scope
 
@@ -33,10 +33,6 @@ Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: d
 - https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json
 - https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json
 - https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json
-
-## Deferred Delivery Errors
-
-- `CYBER-2026-H1-F3-2` (deferred): triage_intent_error: HTTP Error 409: Conflict
 
 ## Required Verification Outputs
 

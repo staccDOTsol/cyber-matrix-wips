@@ -1,10 +1,10 @@
 {
   "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
-  "gist_sha": "dfea570733d756b2d915ec14020405df4639eef0",
-  "gist_sha_short": "dfea5707",
-  "gist_updated_at": "2026-12-26T01:21:17Z",
+  "gist_sha": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_sha_short": "abcbd5e7",
+  "gist_updated_at": "2026-12-26T01:31:24Z",
   "baseline_rev": "5a191d41",
-  "synced_at": "2026-12-26T01:31:21Z",
+  "synced_at": "2026-12-26T01:36:42Z",
   "intake_source": "sanitized-local-snapshot",
   "total_cyber_rows": 376,
   "status_counts": {
@@ -49,18 +49,6 @@
     "H4-F3",
     "H5-F3"
   ],
-  "deferred_error_count": 1,
-  "deferred_errors": [
-    {
-      "key": "CYBER-2026-H1-F3-2",
-      "cell": "H1-F3",
-      "task_type": "measurement",
-      "status": "deferred",
-      "source_rev": "5a191d41",
-      "revision": 2,
-      "error_codes": [
-        "triage_intent_error: HTTP Error 409: Conflict"
-      ]
-    }
-  ]
+  "deferred_error_count": 0,
+  "deferred_errors": []
 }

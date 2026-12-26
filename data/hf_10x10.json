@@ -1,9 +1,9 @@
 {
   "matrix": "hf_10x10_composite",
   "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
-  "gist_sha": "dfea570733d756b2d915ec14020405df4639eef0",
-  "gist_sha_short": "dfea5707",
-  "gist_updated_at": "2026-12-26T01:21:17Z",
+  "gist_sha": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_sha_short": "abcbd5e7",
+  "gist_updated_at": "2026-12-26T01:31:24Z",
   "baseline_rev": "5a191d41",
   "total_cells": 100,
   "counts": {
@@ -12,8 +12,8 @@
     "score_0": 0,
     "promoted": 11,
     "dropped": 4,
-    "deferred_cells": 1,
-    "queued_cells": 99,
+    "deferred_cells": 0,
+    "queued_cells": 100,
     "active_wip_cells": 0
   },
   "quadrants": {
@@ -266,7 +266,7 @@
       "score": 1,
       "tier": "willbe-2",
       "rev_delta": "unchanged",
-      "status": "deferred",
+      "status": "queued",
       "intake_status": "deferred",
       "spec_status": "wip-spec-published",
       "score_2_count": 0,
@@ -291,20 +291,8 @@
         "CYBER-2026-H1-F3-2",
         "CYBER-2026-H1-F3-3"
       ],
-      "deferred_errors": [
-        {
-          "key": "CYBER-2026-H1-F3-2",
-          "cell": "H1-F3",
-          "task_type": "measurement",
-          "status": "deferred",
-          "source_rev": "5a191d41",
-          "revision": 2,
-          "error_codes": [
-            "triage_intent_error: HTTP Error 409: Conflict"
-          ]
-        }
-      ],
-      "deferred_error_count": 1,
+      "deferred_errors": [],
+      "deferred_error_count": 0,
       "public_refs": [
         "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
         "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",

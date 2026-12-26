@@ -2,7 +2,7 @@
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
 **Score:** `1/2` (`willbe-2`) | **Quadrant:** `og_5x5` (`stated x stated`)  
-**Gist Revision:** `dfea5707` | **Capabilities:** `0` direct, `9` partial, `96` zero
+**Gist Revision:** `abcbd5e7` | **Capabilities:** `0` direct, `9` partial, `96` zero
 
 ## Scope
 

@@ -1,7 +1,7 @@
 # KU U-F1: Composer-rescue discovery x Model theft/tampering
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `dfea5707`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F1` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

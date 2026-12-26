@@ -1,7 +1,7 @@
 # KU S-F2: NOCA native tools x Pre-conflict compromise
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `0/2` (`gap-0`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `dfea5707`  
+**Score:** `0/2` (`gap-0`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
 ## Scope

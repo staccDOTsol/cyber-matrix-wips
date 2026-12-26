@@ -1,7 +1,7 @@
 # KU N-H2: HoloIO signed decision routing x Outage resilience
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `dfea5707`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H2` (`hope`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Public or mixed evidence class.
 
 ## Scope

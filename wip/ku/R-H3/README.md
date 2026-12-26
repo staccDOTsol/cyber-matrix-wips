@@ -1,7 +1,7 @@
 # KU R-H3: Pinky multi-device interface x Frontier-model fluency
 
 **Status:** `queued` (intake: `deferred`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `dfea5707`  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `H3` (`hope`) | **Gist Revision:** `abcbd5e7`  
 **Evidence Note:** Owner-local evidence only (not externally reproducible yet).
 
 ## Scope
