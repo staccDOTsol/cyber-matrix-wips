@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # cyber-matrix-wips
 
 Public dual-use defensive and authorized offensive-evaluation / red-team research monorepo and live dashboards tracking all `2` and `willbe-2` cells across the `H x F` (`10x10`) composite matrix and `K..U` (`11x10`) expanded matrix from public gist [`6bc859e24401e5973961f4e51ff5cbc6`](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6).
