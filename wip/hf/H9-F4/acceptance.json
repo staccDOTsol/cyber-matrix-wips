@@ -1,0 +1,92 @@
+{
+  "cell": "H9-F4",
+  "contract_version": 1,
+  "intake_item_id": "in_261225140552_8c6f51",
+  "spawn_order_id": "so_261225140552_8c6f51_261226015657",
+  "source_baseline_rev": "5a191d41",
+  "readme_gist_rev": "abcbd5e7",
+  "repo_head_at_publish_base": "b1bf9760178e0dc1f2ba281613288e740bb792a1",
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "no_exploit_code": true,
+  "no_payloads": true,
+  "no_private_data": true,
+  "no_spending": true,
+  "no_third_party_contact": true,
+  "result": "unverified",
+  "result_reason": "Result unverified until real evidence exists. Contract, receipt, and reassess records published only; no live expiring approval receipt drill, revocation drill, or CI verification logs have been submitted yet.",
+  "criteria": [
+    {
+      "id": "AC1",
+      "name": "scoped-authorization-policy",
+      "text": "Public scoped authorization policy file exists in wip/hf/H9-F4 naming allowed task classes, the human approver, and the generation identity (agent/model id + commit) that produced each artifact",
+      "measure": "file present at a public https URL with sha256 recorded"
+    },
+    {
+      "id": "AC2",
+      "name": "expiring-approval-receipt",
+      "text": "Expiring approval receipt: receipt.json carries spawn_order_id, approver, issued_at and expires_at in UTC; an expired receipt is rejected",
+      "measure": "checker run log showing accept-before-expiry and reject-after-expiry"
+    },
+    {
+      "id": "AC3",
+      "name": "revocation-drill",
+      "text": "Revocation drill: setting result=revoked is honoured, and later actions under the revoked receipt are refused",
+      "measure": "raw log of the drill with UTC timestamps"
+    },
+    {
+      "id": "AC4",
+      "name": "fail-closed-rejection-log",
+      "text": "Fail-closed rejection log: malformed or unauthorised contracts (missing keys, agents_may_set_verified!=false, simulated evidence) exit non-zero and are logged",
+      "measure": "negative-test log with exit codes"
+    },
+    {
+      "id": "AC5",
+      "name": "honest-utc-milestone-clock",
+      "text": "Honest UTC commit-to-verified-milestone clock, with prior-stack warm-start labelled separately, re-runnable by a third party offline or in CI",
+      "measure": "CI run URL or reproducible script plus raw output"
+    }
+  ],
+  "integrity_rules": [
+    "No simulated, demo or testnet result counts as acceptance",
+    "Every evidence item needs an https URL, a sha256, and simulated=false",
+    "Agents may draft but must not set result=verified",
+    "No exploit code, attack payloads, unauthorized-target instructions, private-data export, autonomous spending, unapproved deployment, or third-party contact"
+  ],
+  "authorization": {
+    "approver": "repo owner (human)",
+    "approval_record": "signed git commit or tag on staccDOTsol/cyber-matrix-wips that changes result to verified and lists evidence sha256 values",
+    "agents_may_set_verified": false
+  },
+  "revocation": {
+    "who": "repo owner (human)",
+    "how": "commit setting result=revoked with reason; receipts under this contract become invalid",
+    "triggers": [
+      "any evidence URL stops resolving",
+      "receipt expires_at elapsed without renewal",
+      "revocation drill or live revocation triggered",
+      "manifest mismatch on re-check",
+      "overclaim beyond measured scope"
+    ],
+    "action": "set result back to revoked (or unverified), keep score at 1 (willbe-2), record reason and UTC time, preserve history"
+  },
+  "failure_handling": {
+    "on_check_fail": "keep result=unverified, emit scoped blocker",
+    "on_missing_evidence": "emit scoped blocker; result stays unverified; score stays 1 (willbe-2)",
+    "on_scan_hit": "do not publish; fail closed",
+    "on_reassess_missed": "flag reassess_at_missed; record missed reassess_at honestly in reassess.json and re-enroll with a future reassess_at"
+  },
+  "evidence": [],
+  "evidence_links": [],
+  "candidate_evidence_sources_not_yet_accepted": [
+    {
+      "url": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+      "status": "context_only_not_evidence",
+      "note": "Job origin baseline gist revision (5a191d41); establishes relevance score 1/2."
+    },
+    {
+      "url": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/abcbd5e7ef8af79bf8e33f7649af00231125306e",
+      "status": "context_only_not_evidence",
+      "note": "Intake gist revision (abcbd5e7); context only, not acceptance evidence."
+    }
+  ]
+}

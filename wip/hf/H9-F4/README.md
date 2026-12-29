@@ -1,7 +1,7 @@
 # H9-F4: Accountable delegation x Slow delivery/bureaucracy
 
 **Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `2/2` (`current-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`) | Delta: promoted 1 -> 2  
+**Score:** `1/2` (`willbe-2`) | **Quadrant:** `inferred_h_stated_f` (`inferred x stated`) | Reconciled to job baseline `1/2` (intake gist `abcbd5e7` listed `2/2`, origin `5a191d41` is `1/2`; remains unverified)  
 **Gist Revision:** `abcbd5e7` | **Capabilities:** `1` direct, `96` partial, `8` zero
 
 ## Scope
@@ -30,7 +30,9 @@ Advance from solo/first-party receipt (Tier 1) to independently re-runnable publ
 
 ## Existing Public References
 
-- None attached yet in intake metadata.
+- Job origin baseline gist (`5a191d41`): https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27
+- Intake gist (`abcbd5e7`): https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/abcbd5e7ef8af79bf8e33f7649af00231125306e
+- Acceptance contract: [`acceptance.json`](./acceptance.json) | [`ACCEPTANCE.md`](./ACCEPTANCE.md) | [`receipt.json`](./receipt.json) | [`reassess.json`](./reassess.json)
 
 ## Required Verification Outputs
 
