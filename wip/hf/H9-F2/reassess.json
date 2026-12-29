@@ -1,0 +1,23 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "project_id": "proj_1105",
+  "cell": "H9-F2",
+  "intake_item_id": "in_261225140552_51ff6a",
+  "spawn_order_id": "so_261225140552_51ff6a_261226015657",
+  "receipt_id": "rcpt_423ead5aa320ad50",
+  "wip_receipt_id": "wip_rcpt_proj_1105_H9_F2_20261229T030644Z",
+  "reassess_hint_key": "proj_024:h9063",
+  "reassess_intent_key": "proj_024:i1231",
+  "original_contract_reassess_at": "2026-12-26T07:56:57Z",
+  "reassess_at": "2026-12-29T06:56:57Z",
+  "cairn_enrolled_at": "2026-12-26T06:36:56Z",
+  "cairn_cycle": 4,
+  "enrolled_at": "2026-12-29T03:06:44Z",
+  "status": "enrolled_next_cycle",
+  "result": "unverified",
+  "score": 1,
+  "tier": "willbe-2",
+  "promotion_blocker_id": "H9-F2-PROMOTION-BLOCKER",
+  "criteria_summary": "Source-evidence mapping completed with 14 pinned primary docs, full 40-char gist reconciliation, observed/reported split, and 105-row accounting. Score remains 1/2 (unverified) until live scoped authorization policy, expiring approval receipt, revocation drill, and baseline-diff manifest are submitted.",
+  "note": "Cairn spawner proj_023 enrolled proj_1105 on-time at 2026-12-26T06:36:56Z (receipt rcpt_423ead5aa320ad50, proj_024:h9063, proj_024:i1231) ahead of original contract deadline 2026-12-26T07:56:57Z. Public H9-F2 source-evidence publication occurred after the original deadline; next active Cairn reassess cycle 4 is scheduled at 2026-12-29T06:56:57Z."
+}
