@@ -1,0 +1,20 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "cell": "H7-F4",
+  "intake_item_id": "in_261225140550_ac4d41",
+  "spawn_order_id": "so_261225140550_ac4d41_261226015657",
+  "project": "proj_1084",
+  "original_reassess_at": "2026-12-26T07:56:57Z",
+  "original_reassess_at_missed": true,
+  "reassess_at": "2026-12-30T07:56:57Z",
+  "proposed_reassess_at": "2026-12-30T07:56:57Z",
+  "recorded_at": "2026-12-29T10:30:00Z",
+  "status": "reassess_at_missed_proposed_next",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "promotion_blocker_id": "H7-F4-PROMOTION-BLOCKER",
+  "criteria_summary": "Source-evidence remediation published for H7-F4 pinning 5a191d41 and abcbd5e7 with observed-vs-reported split, D/AZ/BJ F4 rescore explanation, reconciled counts, filled acceptance, and scoped evidence gaps. Score reconciled to 1/2 (unverified) until multi-provider cutover conformance matrix and operator procurement evidence are published.",
+  "note": "Original reassess_at (2026-12-26T07:56:57Z) elapsed before remediation and is recorded honestly as missed without altering the original timestamp. Proposed next reassess_at is 2026-12-30T07:56:57Z; live Cairn database re-enrollment requires Cairn write access."
+}

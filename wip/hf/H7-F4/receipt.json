@@ -1,0 +1,49 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "H7-F4",
+  "intake_item_id": "in_261225140550_ac4d41",
+  "spawn_order_id": "so_261225140550_ac4d41_261226015657",
+  "decision_key": "in_261225140550_ac4d41@2026-12-26T01:56:57Z",
+  "project": "proj_1084",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/hf/H7-F4",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_revision_head_at_uat": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_revision_live_head": "88b930c9d17d8d3179c61b02f1f6ad48c895efd0",
+  "gist_axes_csv_5a191d41_sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89",
+  "gist_axes_csv_abcbd5e7_sha256": "e3ee01429fd2917af60987e0c53aa03aab18c1891b19fddf2e9600bc3760dc17",
+  "status": "source_evidence_remediated_unverified",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "promotion_blocker_id": "H7-F4-PROMOTION-BLOCKER",
+  "declared_sockets": {
+    "in": [
+      "facts",
+      "hints",
+      "intents"
+    ],
+    "out": [
+      "facts",
+      "receipts",
+      "reassess"
+    ]
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": false,
+    "original_reassess_at_missed": true
+  },
+  "artifacts": [
+    "wip/hf/H7-F4/README.md",
+    "wip/hf/H7-F4/spec.json",
+    "wip/hf/H7-F4/receipt.json",
+    "wip/hf/H7-F4/reassess.json",
+    "data/hf_10x10.json"
+  ],
+  "emitted_at": "2026-12-29T10:30:00Z",
+  "note": "Remediated UAT failures in f004 and misses in f002 for H7-F4: pinned intake 5a191d41 and comparison abcbd5e7 with observed byte sizes, added observed-vs-reported split, explained D/AZ/BJ F4 rescore (0/1/1 -> 2/2/2) from capability-cube-openai.md, reconciled min(H7,F4) counts (0/95/10 at 5a191d41; 3/93/9 at abcbd5e7), filled acceptance in spec.json, and documented scoped gaps and proposed score 1/2 under H7-F4-PROMOTION-BLOCKER."
+}
