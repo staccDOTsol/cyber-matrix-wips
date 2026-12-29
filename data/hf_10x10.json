@@ -3170,8 +3170,8 @@
       "intake_status": "spawned",
       "spec_status": "wip-spec-published",
       "score_2_count": 0,
-      "score_1_count": 15,
-      "score_0_count": 90,
+      "score_1_count": 17,
+      "score_0_count": 88,
       "cap_ids_score_2": [],
       "cap_ids_score_1_sample": [
         "BK",
@@ -3184,8 +3184,8 @@
         "DF",
         "DG",
         "DH",
-        "J",
-        "U"
+        "DJ",
+        "DP"
       ],
       "linked_keys": [
         "CYBER-2026-WIP-H6-F3",
@@ -3196,6 +3196,7 @@
       "deferred_errors": [],
       "deferred_error_count": 0,
       "public_refs": [
+        "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
         "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
         "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
         "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json"
@@ -3204,7 +3205,28 @@
       "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
       "wip_path": "wip/hf/H6-F3",
       "scope": "dual-use-defensive-and-authorized-eval",
-      "no_exploit_code": true
+      "no_exploit_code": true,
+      "cap_ids_score_1": [
+        "BK",
+        "BL",
+        "CP",
+        "CX",
+        "DC",
+        "DD",
+        "DE",
+        "DF",
+        "DG",
+        "DH",
+        "DJ",
+        "DP",
+        "J",
+        "U",
+        "V",
+        "W",
+        "X"
+      ],
+      "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "combination_rule": "min(H6, F3)"
     },
     {
       "cell": "H6-F4",

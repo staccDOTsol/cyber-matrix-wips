@@ -1,0 +1,19 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "cell": "H6-F3",
+  "intake_item_id": "in_261225140549_745f72",
+  "spawn_order_id": "so_261225140549_745f72_261226015304",
+  "original_reassess_at": "2026-12-26T07:53:04Z",
+  "original_reassess_at_missed": true,
+  "reassess_at": "2026-12-30T07:53:04Z",
+  "proposed_reassess_at": "2026-12-30T07:53:04Z",
+  "recorded_at": "2026-12-29T10:08:32Z",
+  "status": "reassess_at_missed_proposed_next",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "promotion_blocker_id": "H6-F3-PROMOTION-BLOCKER",
+  "criteria_summary": "Source-evidence remediation published at job-pinned gist 5a191d41 (0 direct / 17 partial / 88 zero under min(H6, F3)) with observed-vs-reported split, 105-row accounting, annotated public_refs, and scoped evidence gaps. Score remains 1/2 (unverified) until a real production cost-per-verified-outcome ledger and authorized detection-to-containment latency percentiles with false-alarm denominators are submitted.",
+  "note": "Original reassess_at (2026-12-26T07:53:04Z) elapsed before public remediation and is recorded honestly as missed without altering the original timestamp. Proposed next reassess_at is 2026-12-30T07:53:04Z; live Cairn database re-enrollment requires owner Cairn write access."
+}

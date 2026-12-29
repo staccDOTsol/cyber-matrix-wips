@@ -1,0 +1,46 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "H6-F3",
+  "intake_item_id": "in_261225140549_745f72",
+  "spawn_order_id": "so_261225140549_745f72_261226015304",
+  "decision_key": "in_261225140549_745f72@2026-12-26T01:53:04Z",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/hf/H6-F3",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_axes_csv_sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89",
+  "gist_cube_csv_sha256": "f0fdbd85d2e0aa44760cb7c9ac0dfe333e2fca309b5428f642ce5bd186d17eb3",
+  "status": "source_evidence_remediated_unverified",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "promotion_blocker_id": "H6-F3-PROMOTION-BLOCKER",
+  "declared_sockets": {
+    "in": [
+      "facts",
+      "hints",
+      "intents"
+    ],
+    "out": [
+      "facts",
+      "receipts",
+      "reassess"
+    ]
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": false,
+    "original_reassess_at_missed": true
+  },
+  "artifacts": [
+    "wip/hf/H6-F3/README.md",
+    "wip/hf/H6-F3/spec.json",
+    "wip/hf/H6-F3/receipt.json",
+    "wip/hf/H6-F3/reassess.json",
+    "data/hf_10x10.json"
+  ],
+  "emitted_at": "2026-12-29T10:08:32Z",
+  "note": "Remediated UAT misses M1 through M7 for H6-F3 against job-pinned gist revision 5a191d418c773d339e7044705c4cc1d53765de27 (counts recomputed to 0 direct / 17 partial / 88 zero under min(H6, F3)). Result remains unverified at 1/2 under H6-F3-PROMOTION-BLOCKER until a real production cost-per-verified-outcome ledger and detection-to-containment latency percentiles with false-alarm denominators are published and signed off by the human repo owner. Live Cairn reassess database enrollment still requires owner Cairn write access."
+}

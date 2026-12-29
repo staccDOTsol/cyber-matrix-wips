@@ -10,14 +10,51 @@
   "quadrant": "inferred_h_stated_f",
   "quadrant_label": "Inferred H x Stated F",
   "score": 1,
+  "proposed_score": 1,
   "tier": "willbe-2",
+  "result": "unverified",
+  "agents_may_set_verified": false,
   "rev_delta": "unchanged",
-  "status": "queued",
+  "status": "source_evidence_remediated_unverified",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "source-evidence-remediated",
+  "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_revision_short": "5a191d41",
+  "gist_committed_at": "2026-12-25T11:57:40Z",
+  "gist_url_pinned": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+  "combination_rule": {
+    "formula": "min(H6, F3)",
+    "documented_in": "capability-cube-openai.md (line 3): Conjunction score = min(hope score, fear score)",
+    "verified_against_cube_csv": "capability-cube-openai.csv @ 5a191d41 (sha256 f0fdbd85d2e0aa44760cb7c9ac0dfe333e2fca309b5428f642ce5bd186d17eb3): 10500/10500 exact matches, 0 mismatches",
+    "alternative_product_rule_mismatches": 2583,
+    "note": "min(2, H6 * F3) fails on 2,583 of 10,500 rows in the pinned cube and is not the scoring rule. Under min(H6, F3), DJ (H6=1, F3=2) and DP (H6=1, F3=2) evaluate to 1 (partial), not 2."
+  },
+  "total_capabilities": 105,
   "score_2_count": 0,
-  "score_1_count": 15,
-  "score_0_count": 90,
+  "score_1_count": 17,
+  "score_0_count": 88,
+  "axis_distributions_pinned": {
+    "H6": {
+      "0": 8,
+      "1": 91,
+      "2": 6
+    },
+    "F3": {
+      "0": 82,
+      "1": 16,
+      "2": 7
+    },
+    "pairs": {
+      "H6=0,F3=0": 2,
+      "H6=0,F3=1": 1,
+      "H6=0,F3=2": 5,
+      "H6=1,F3=0": 74,
+      "H6=1,F3=1": 15,
+      "H6=1,F3=2": 2,
+      "H6=2,F3=0": 6
+    }
+  },
   "cap_ids_score_2": [],
   "cap_ids_score_1_sample": [
     "BK",
@@ -30,9 +67,184 @@
     "DF",
     "DG",
     "DH",
-    "J",
-    "U"
+    "DJ",
+    "DP"
   ],
+  "cap_ids_score_1": [
+    "BK",
+    "BL",
+    "CP",
+    "CX",
+    "DC",
+    "DD",
+    "DE",
+    "DF",
+    "DG",
+    "DH",
+    "DJ",
+    "DP",
+    "J",
+    "U",
+    "V",
+    "W",
+    "X"
+  ],
+  "cap_ids_score_1_csv_order": [
+    "J",
+    "U",
+    "V",
+    "W",
+    "X",
+    "BK",
+    "BL",
+    "CP",
+    "CX",
+    "DC",
+    "DD",
+    "DE",
+    "DF",
+    "DG",
+    "DH",
+    "DJ",
+    "DP"
+  ],
+  "cap_ids_score_1_breakdown": {
+    "h6_1_f3_1": [
+      "BK",
+      "BL",
+      "CP",
+      "CX",
+      "DC",
+      "DD",
+      "DE",
+      "DF",
+      "DG",
+      "DH",
+      "J",
+      "U",
+      "V",
+      "W",
+      "X"
+    ],
+    "h6_1_f3_2": [
+      "DJ",
+      "DP"
+    ]
+  },
+  "cap_ids_score_0": [
+    "A",
+    "AA",
+    "AB",
+    "AD",
+    "AE",
+    "AF",
+    "AM",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "B",
+    "BA",
+    "BB",
+    "BC",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BM",
+    "BN",
+    "BO",
+    "BP",
+    "BQ",
+    "BR",
+    "BS",
+    "BU",
+    "BV",
+    "BW",
+    "BX",
+    "BY",
+    "BZ",
+    "C",
+    "CA",
+    "CB",
+    "CC",
+    "CD",
+    "CE",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CJ",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CQ",
+    "CR",
+    "CS",
+    "CT",
+    "CU",
+    "CV",
+    "CW",
+    "CY",
+    "CZ",
+    "D",
+    "DA",
+    "DB",
+    "DI",
+    "DK",
+    "DL",
+    "DM",
+    "DN",
+    "DO",
+    "DQ",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "Y",
+    "Z"
+  ],
+  "cap_ids_score_0_notable_single_axis": {
+    "h6_2_f3_0": [
+      "BJ",
+      "BM",
+      "BO",
+      "BP",
+      "BZ",
+      "F"
+    ],
+    "h6_0_f3_2": [
+      "DL",
+      "DM",
+      "DN",
+      "DO",
+      "DQ"
+    ],
+    "h6_0_f3_1": [
+      "DK"
+    ],
+    "h6_0_f3_0": [
+      "AM",
+      "BI"
+    ]
+  },
   "linked_keys": [
     "CYBER-2026-WIP-H6-F3",
     "CYBER-2026-H6-F3-1",
@@ -42,10 +254,413 @@
   "deferred_errors": [],
   "deferred_error_count": 0,
   "public_refs": [
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
     "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
     "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
     "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json"
   ],
+  "pinned_primary_sources": [
+    {
+      "file": "capability-axes-openai.csv",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/capability-axes-openai.csv",
+      "bytes": 9203,
+      "sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89",
+      "role_and_observed_check": "Primary 105-row capability-by-axis score table (A through DQ across H1-H10 and F1-F10)."
+    },
+    {
+      "file": "capability-cube-openai.csv",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/capability-cube-openai.csv",
+      "bytes": 325096,
+      "sha256": "f0fdbd85d2e0aa44760cb7c9ac0dfe333e2fca309b5428f642ce5bd186d17eb3",
+      "role_and_observed_check": "Primary 10,500-row conjunction cube confirming min(hope_score, fear_score) with 0 mismatches."
+    },
+    {
+      "file": "capability-cube-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/capability-cube-openai.md",
+      "bytes": 16944,
+      "sha256": "ca35623237886de31181fc232deb39e1f7343b6cafcbbd55c1f91e821ec6dd06",
+      "role_and_observed_check": "Documents H6 as an inferred hypothesis, F3 as document-derived, and Conjunction score = min(hope score, fear score)."
+    },
+    {
+      "file": "composition-evidence-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/composition-evidence-openai.md",
+      "bytes": 10458,
+      "sha256": "1e4afbb157c42e26f6818a17e4e03ce5449fffe040e115fc0d549feb85936d0d",
+      "role_and_observed_check": "Checked for H6-F3 cost/latency records: contains no H6-F3 section, no cost-per-verified-outcome ledger, and no detection-to-containment latency percentiles; retrieval p50 121.8094 ms vs 1.0654 ms (planted-needle R@1 0.05) and mocked zero-cost Carl fleet assertions only."
+    },
+    {
+      "file": "portable-integrity-receipts-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/portable-integrity-receipts-openai.md",
+      "bytes": 6644,
+      "sha256": "35d33736add128a35bbce55341b20dde6ea79e75492d0ba80984b91851670a73",
+      "role_and_observed_check": "Checked for defensive-monitoring audit records: CU/CV/CW/CX/CY/CZ portable execution and release-integrity receipt table, not defensive monitoring or cost-per-outcome / containment latency telemetry."
+    },
+    {
+      "file": "hopes-fears.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/hopes-fears.md",
+      "bytes": 12300,
+      "sha256": "73254761c8b27e4057d2f7a1f135522e3474228d84ffb7644e1cb7eb3775cfde",
+      "role_and_observed_check": "Explicitly bounds F3 as partial (automated checks, not attacker-vs-defender response-rate comparison; Composer-rescue discovery speed, not exploitation; host write-bit revert 28 ms median / 52 ms max on one host, not network intrusion containment)."
+    },
+    {
+      "file": "lecore-measured-evidence-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/lecore-measured-evidence-openai.md",
+      "bytes": 7716,
+      "sha256": "5e1e182b6eb9856c712044d2228f9c6e3f39f8ba571cdc85f2dc8c1851f0acbb",
+      "role_and_observed_check": "Scoped self-reported ML benchmark receipts for DC through DH (scripted judge-call and model-call counts, not production USD billing or defensive telemetry)."
+    },
+    {
+      "file": "qwencoin-historical-evidence-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/qwencoin-historical-evidence-openai.md",
+      "bytes": 4914,
+      "sha256": "577a275c0a1792a3a74deb2caa4c42360078873ff4d692c5efa3a65d00079028",
+      "role_and_observed_check": "Historical author-published graph index capture for DJ (Dec 6 snapshot; Cloudflare 1033 unavailable on 2026-12-25; no defensive cost/containment telemetry)."
+    },
+    {
+      "file": "deepseek-runtime-evidence-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/deepseek-runtime-evidence-openai.md",
+      "bytes": 4417,
+      "sha256": "193b4088e2680b2807754ef123bdee5fb131cb07a31af6f7aaf014436462cbf1",
+      "role_and_observed_check": "Historical Windows/HIP VQ quantization runtime benchmarks for DP (perplexity degradation 1.8383 to 3.6151 retained; no defensive monitoring or containment telemetry)."
+    },
+    {
+      "file": "production-portfolio-evidence-openai.md",
+      "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+      "raw_url": "https://gist.githubusercontent.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/raw/5a191d418c773d339e7044705c4cc1d53765de27/production-portfolio-evidence-openai.md",
+      "bytes": 8451,
+      "sha256": "c9ac8fa89f215d631d52e0605c166821d8132b90d7252c9afdf5175eafc57223",
+      "role_and_observed_check": "Dated portfolio receipts including DL (ttfx-zoo 5-provider code-port billing ledgers across 396 asks; H6=0, F3=2 at 5a191d41 so min=0; code-port API bills only, not defensive monitoring)."
+    }
+  ],
+  "public_refs_audit": [
+    {
+      "url": "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+      "raw_url": "https://huggingface.co/staccs/Leanify-1-Kernel/raw/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+      "http_status": 200,
+      "checked_at_utc": "2026-12-29T10:08:32Z",
+      "bytes": 1901,
+      "sha256": "6c81dd630ba91118b206545e7782f22ff147dba30bd85dc2237771ba622ace05",
+      "classification": "context_only_not_h6_f3_cost_or_containment_evidence",
+      "cost_latency_containment_keyword_hits": 0,
+      "observed_summary": "CX kernel conformance receipt (407/407 agreement, 0 disagreements against Nanoda over 7 corpora); 0 hits for cost/USD/latency/containment/false-alarm."
+    },
+    {
+      "url": "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
+      "raw_url": "https://raw.githubusercontent.com/AnOversizedMooseWithSocks/leCore/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
+      "http_status": 200,
+      "checked_at_utc": "2026-12-29T10:08:32Z",
+      "bytes": 10469,
+      "sha256": "08b731ee24d8b14572d1e73ffe04ca5c2770bd4d4e1ba810f431ac800023b112",
+      "classification": "context_only_not_h6_f3_cost_or_containment_evidence",
+      "cost_latency_containment_keyword_hits": 0,
+      "observed_summary": "DC controlled trace-correction benchmark (4 arms, 40 background pairs, replay 1.0); 0 hits for cost/USD/latency/containment/false-alarm."
+    },
+    {
+      "url": "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json",
+      "raw_url": "https://raw.githubusercontent.com/AnOversizedMooseWithSocks/leCore/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json",
+      "http_status": 200,
+      "checked_at_utc": "2026-12-29T10:08:32Z",
+      "bytes": 24809,
+      "sha256": "b9e39f702aebdb6cd96f041816522e88bdb1517079e41bfd6f8f185aa36b6e05",
+      "classification": "context_only_not_h6_f3_cost_or_containment_evidence",
+      "cost_latency_containment_keyword_hits": 0,
+      "observed_summary": "DD calibrated verifier benchmark (2,691 candidate rows, 425 pass, verifier AUROC 0.9508, utility reduction 2,691 to 1,469 judge calls, single run seconds=375.6); 0 hits for cost/USD/latency-percentile/containment/false-alarm."
+    }
+  ],
+  "downstream_revision_note": {
+    "status": "non_authoritative_drift_note_not_cited_as_source",
+    "live_gist_head_checked": "88b930c9d17d8d3179c61b02f1f6ad48c895efd0",
+    "live_gist_head_committed_at": "2026-12-28T21:53:50Z",
+    "live_gist_head_axes_csv_sha256": "e3ee01429fd2917af60987e0c53aa03aab18c1891b19fddf2e9600bc3760dc17",
+    "live_gist_head_h6_f3_counts": {
+      "score_2": 0,
+      "score_1": 15,
+      "score_0": 90
+    },
+    "rows_changed_on_h6_or_f3_vs_5a191d41": [
+      "BI (H6 0->1)",
+      "DJ (H6 1->0, F3 2->0)",
+      "DK (F3 1->0)",
+      "DL (H6 0->2, F3 2->0)",
+      "DM (H6 0->1, F3 2->0)",
+      "DN (H6 0->1, F3 2->0)",
+      "DO (F3 2->0)",
+      "DP (F3 2->0)",
+      "DQ (H6 0->1, F3 2->0)"
+    ],
+    "note": "Explains why earlier auto-synced repo outputs listed 0/15/90 instead of the job-pinned 5a191d41 counts 0/17/88. All authoritative H6-F3 citations in this deliverable are pinned to 5a191d418c773d339e7044705c4cc1d53765de27."
+  },
+  "observed_vs_reported": [
+    {
+      "item": "Job-pinned gist revision and raw file integrity",
+      "classification": "observed",
+      "source": "gist 6bc859e24401e5973961f4e51ff5cbc6 @ 5a191d418c773d339e7044705c4cc1d53765de27",
+      "detail": "Fetched HTTP 200 and hashed locally: capability-axes-openai.csv (sha256 661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89), capability-cube-openai.csv (f0fdbd85d2e0aa44760cb7c9ac0dfe333e2fca309b5428f642ce5bd186d17eb3), composition-evidence-openai.md (1e4afbb157c42e26f6818a17e4e03ce5449fffe040e115fc0d549feb85936d0d), portable-integrity-receipts-openai.md (35d33736add128a35bbce55341b20dde6ea79e75492d0ba80984b91851670a73)."
+    },
+    {
+      "item": "H6-F3 capability counts and combination rule",
+      "classification": "observed",
+      "source": "capability-axes-openai.csv + capability-cube-openai.csv + capability-cube-openai.md @ 5a191d41",
+      "detail": "Exact recomputation over all 105 capability rows under documented min(H6, F3) rule (0 mismatches across 10,500 cube rows; alternative min(2, H6*F3) fails on 2,583 rows): 0 direct (score 2), 17 partial (score 1: 15 rows at H6=1,F3=1 plus DJ and DP at H6=1,F3=2), and 88 zero (score 0). Axis marginals: H6 is 0:8 / 1:91 / 2:6; F3 is 0:82 / 1:16 / 2:7."
+    },
+    {
+      "item": "Existing three public_refs content audit",
+      "classification": "observed",
+      "source": "conformance-407.json (c935d6b8), bench_trace_correction.json and bench_verifier.json (06005745)",
+      "detail": "All three return HTTP 200 at pinned 40-char SHAs. Observed JSON values: 407/407 agree with 0 disagreements; 4 trace-correction arms with 40 background pairs and replay 1.0; 2,691 verifier rows, 425 pass, AUROC 0.9508, utility reduction 2,691 to 1,469 judge calls, run seconds=375.6. Keyword count is 0 across all three files for cost, USD, dollar, latency, percentile, false_alarm, contain, detect, and amortize."
+    },
+    {
+      "item": "Scope of composition-evidence-openai.md and portable-integrity-receipts-openai.md",
+      "classification": "observed",
+      "source": "composition-evidence-openai.md (1e4afbb1) and portable-integrity-receipts-openai.md (35d33736) @ 5a191d41",
+      "detail": "Neither file contains an H6-F3 section, a cost-per-verified-outcome USD ledger, or detection-to-containment latency percentiles. composition-evidence-openai.md explicitly labels Carl fleet jobs as mocked zero-cost local assertions and Stacc Brain timing (p50 121.8094 ms vs 1.0654 ms, R@1 0.05) as retrieval latency. portable-integrity-receipts-openai.md covers CU through CZ portable execution and release signatures, not defensive monitoring."
+    },
+    {
+      "item": "Downstream gist HEAD drift (non-authoritative reconciliation)",
+      "classification": "observed",
+      "source": "gist 6bc859e24401e5973961f4e51ff5cbc6 live HEAD 88b930c9d17d8d3179c61b02f1f6ad48c895efd0 (2026-12-28T21:53:50Z)",
+      "detail": "Live gist HEAD capability-axes-openai.csv (sha256 e3ee01429fd2917af60987e0c53aa03aab18c1891b19fddf2e9600bc3760dc17) removes all F3=2 scores (changing DJ, DK, DL, DM, DN, DO, DP, DQ on F3 and BI on H6), dropping H6-F3 partial anchors from 17 to 15 (0/15/90). This explains prior auto-synced counts and argues against upgrading H6-F3 based on pinned F3=2 rows alone."
+    },
+    {
+      "item": "Host defence revert timing (J) and discovery scale (U)",
+      "classification": "reported",
+      "source": "hopes-fears.md (73254761) @ 5a191d41",
+      "detail": "Author-reported host write-bit revert median 28 ms, max 52 ms, 0/50 missed on one host (5-minute default periodic scan), and Composer-rescue discovery (77,715 program IDs, 250/250 sampled mainnet txs parsed, 357 instruction samples). Document explicitly notes these are single-host control drift and discovery speed, not attacker-vs-defender intrusion containment with false-alarm denominators."
+    },
+    {
+      "item": "Birth-image compute spend, x402 quotes, and leCore/DL benchmarks",
+      "classification": "reported",
+      "source": "composition-evidence-openai.md (1e4afbb1), lecore-measured-evidence-openai.md (5e1e182b), production-portfolio-evidence-openai.md (c9ac8fa8) @ 5a191d41",
+      "detail": "Author-reported historical snapshots: birth-image $0.49 USDC burst GPU job, confidential-VM leases, Nov 8 mark 4.21 SOL vs realizable 1.57 SOL; Arrow HTTP 402 quotes at 100/80/80 micro-USD without execution; leCore DD/DF/DG scripted judge-call and model-call reductions; ttfx-zoo DL five-provider code-port billing ($4.489849 to $54.976900 across 396 asks; H6=0,F3=2 at 5a191d41). None is a defensive-monitoring cost-per-verified-outcome ledger."
+    },
+    {
+      "item": "DJ Qwencoin signed graph and DP DeepSeek VQ HIP runtime",
+      "classification": "reported",
+      "source": "qwencoin-historical-evidence-openai.md (577a275c) and deepseek-runtime-evidence-openai.md (193b4088) @ 5a191d41",
+      "detail": "Author-published historical captures: Qwencoin Dec 6 index (height 16,478, 2,738/2,738 valid attestations; live endpoints returned Cloudflare 1033 on 2026-12-25) and historical Windows/HIP VQ runtime metrics (perplexity 1.8383 to 3.6151 degradation retained). Neither provides defensive monitoring cost/containment records."
+    },
+    {
+      "item": "Original reassess_at deadline status",
+      "classification": "observed",
+      "source": "spawner contract so_261225140549_745f72_261226015304 and repo history",
+      "detail": "Original reassess_at 2026-12-26T07:53:04Z passed prior to remediation without a prior receipt or reassess record in wip/hf/H6-F3. Recorded honestly as missed; proposed next reassess_at is 2026-12-30T07:53:04Z."
+    }
+  ],
+  "relevant_capabilities": [
+    {
+      "capability_id": "BK",
+      "name": "Birth-image preventative repair and resource iteration",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Birth-image preventative repair (21 bodies, 5 repaired, 38 stems in initial snapshot); self-reported operational repair, not defensive intrusion containment."
+    },
+    {
+      "capability_id": "BL",
+      "name": "Birth-image learned-state inheritance and peer diffusion",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Birth-image learned-state inheritance and 3-wallet, 2-hop peer diffusion (87 living members snapshot); no false-alarm denominator or verified defensive cost ledger."
+    },
+    {
+      "capability_id": "CP",
+      "name": "HoloIO specification coverage and gap audit",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "HoloIO specification coverage and gap audit; conformance/audit inventory, not live detection-to-containment telemetry."
+    },
+    {
+      "capability_id": "CX",
+      "name": "Leanify diverse-corpus kernel agreement and rejection checks",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "observed_ref_and_reported",
+      "scope_and_limits": "Leanify conformance-407.json (407/407 agree, 0 disagreements, pinned HTTP 200); checker agreement only, 0 cost/latency/containment fields."
+    },
+    {
+      "capability_id": "DC",
+      "name": "leCore corrective trace learning with neighbor preservation",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "observed_ref_and_reported",
+      "scope_and_limits": "leCore bench_trace_correction.json (4 arms, 40 background pairs, replay 1.0, pinned HTTP 200); controlled CLINC key test, 0 cost/latency/containment fields."
+    },
+    {
+      "capability_id": "DD",
+      "name": "leCore calibrated verifier and retained-outcome cost test",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "observed_ref_and_reported",
+      "scope_and_limits": "leCore bench_verifier.json (2,691 rows, 425 pass, AUROC 0.9508, judge calls 2,691 to 1,469, seconds=375.6, pinned HTTP 200); scripted judge-call count, no USD/amortization or containment telemetry."
+    },
+    {
+      "capability_id": "DE",
+      "name": "leCore checked semantic role decoding and ambiguity rejection",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "leCore semantic role decoding and ambiguity abstention (49/51 held-out, 172/179 CV); controlled NLP/synthetic benchmark, not defensive monitoring."
+    },
+    {
+      "capability_id": "DF",
+      "name": "leCore shared judged learning and restart persistence",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "leCore shared judged learning (1,840 to 1,472 judge calls across 480 tasks); explicitly simulated workload and scripted judging, not production billing."
+    },
+    {
+      "capability_id": "DG",
+      "name": "leCore distilled memory bundle transfer measurement",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "leCore distilled memory bundle transfer (CLINC model calls 735.6 to 565.6 per 1,000); controlled transfer benchmark, no USD or defensive telemetry."
+    },
+    {
+      "capability_id": "DH",
+      "name": "leCore Flash sticky memory and large-corpus sidecar",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "leCore Flash sticky memory and 99M-word sidecar (938 prompt tokens, 20.536 s deployed wrapper bottleneck vs 4.8 ms math floor); retrieval sidecar, not containment latency."
+    },
+    {
+      "capability_id": "DJ",
+      "name": "Qwencoin historical public signed-record and attestation index",
+      "H6": 1,
+      "F3": 2,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Qwencoin Dec 6 historical signed-record index (height 16,478, 2,738/2,738 valid attestations); live endpoints returned Cloudflare 1033 on 2026-12-25; zeroed to (0,0) in later gist HEAD 88b930c9."
+    },
+    {
+      "capability_id": "DP",
+      "name": "DeepSeek custom VQ HIP runtime and bounded accelerator tradeoffs",
+      "H6": 1,
+      "F3": 2,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "DeepSeek custom VQ HIP runtime (historical Windows/HIP Radeon 8060S and H100 perplexity 1.8383 to 3.6151); hardware inference tradeoffs only; F3 zeroed to (1,0) in later gist HEAD 88b930c9."
+    },
+    {
+      "capability_id": "J",
+      "name": "Host defence",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Single-host write-bit revert median 28 ms, max 52 ms, 0/50 missed; 5-minute default scan; no network intrusion containment or false-alarm denominator."
+    },
+    {
+      "capability_id": "U",
+      "name": "Composer-rescue discovery",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Composer-rescue enumerated 77,715 Solana program IDs and parsed 250/250 sampled mainnet txs (357 instruction samples); discovery speed only, no exploitation or cost/containment ledger."
+    },
+    {
+      "capability_id": "V",
+      "name": "Leanify Solana deterministic slices",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Deterministic Solana verification slices; no production cost-per-verified-outcome USD ledger or containment latency percentiles."
+    },
+    {
+      "capability_id": "W",
+      "name": "Leanify kernel and weight-resident verifier",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "Leanify kernel and weight-resident verifier; deterministic conformance checks, not defensive monitoring telemetry."
+    },
+    {
+      "capability_id": "X",
+      "name": "HoloIO Interwire combinations",
+      "H6": 1,
+      "F3": 1,
+      "conjunction_min_H6_F3": 1,
+      "evidence_class": "reported",
+      "scope_and_limits": "HoloIO Interwire combinations and authorization/error rejection; automated checks, not measured attacker-vs-defender containment latency."
+    }
+  ],
+  "scoped_evidence_gaps": [
+    {
+      "id": "GAP-1",
+      "title": "No published production cost-per-verified-outcome ledger",
+      "detail": "Zero pinned primary sources publish a production apples-to-apples USD and compute cost-per-verified-outcome ledger for defensive monitoring that includes retries, failed calls, and amortized hardware cost. leCore DD/DF/DG measure scripted judge/model call counts only; Carl fleet jobs are mocked zero-cost assertions; ttfx-zoo DL covers code-port API bills rather than defensive outcomes."
+    },
+    {
+      "id": "GAP-2",
+      "title": "No detection-to-containment latency percentiles with false-alarm denominators",
+      "detail": "Zero pinned primary sources publish p50/p95/p99 detection-to-containment latencies paired with true-positive, false-positive, and false-alarm denominators on authorized production defensive telemetry. Capability J measures single-host write-bit revert timing (28 ms median / 52 ms max over 50 trials) without network intrusion containment or false-alarm denominators."
+    },
+    {
+      "id": "GAP-3",
+      "title": "No authenticated defensive-monitoring audit records",
+      "detail": "All three existing public_refs (conformance-407.json, bench_trace_correction.json, bench_verifier.json) resolve HTTP 200 but are kernel-conformance and ML-benchmark JSONs with zero cost, USD, latency-percentile, false-alarm, or containment fields. None is a published defensive-monitoring feed or authenticated defensive audit record."
+    },
+    {
+      "id": "GAP-4",
+      "title": "Inferred H6 axis and unexplained downstream F3 downgrade",
+      "detail": "H6 (Lower unit cost) is explicitly labeled an inferred hypothesis in capability-cube-openai.md. Furthermore, live gist HEAD 88b930c9 zeroed F3 across DJ, DK, DL, DM, DN, DO, DP, and DQ without an accompanying changelog, removing DJ and DP from H6-F3 partial anchors in later revisions."
+    },
+    {
+      "id": "GAP-5",
+      "title": "Missing eclipse-bar verification package and live Cairn reassess enrollment",
+      "detail": "The H6-F3 deliverable itself (working ledger component, SHA-256 manifest, raw timestamped logs, negative/failure cases, reproducible offline/CI verifier) does not yet exist. The original reassess_at (2026-12-26T07:53:04Z) passed without publication; repo-side receipt.json and reassess.json now record the miss and propose 2026-12-30T07:53:04Z, while live Cairn database enrollment requires owner Cairn write access."
+    }
+  ],
+  "score_justification": {
+    "current_score": 1,
+    "proposed_score": 1,
+    "tier": "willbe-2",
+    "promotion_blocked": true,
+    "blocker_id": "H6-F3-PROMOTION-BLOCKER",
+    "blocker_reason": "No published production cost-per-verified-outcome ledger (including retries, failed calls, and amortized hardware cost) and no authorized defensive-monitoring detection-to-containment latency percentiles with false-alarm denominators exist in any pinned primary source. Simulated, mocked, or scripted benchmark evidence cannot satisfy production acceptance.",
+    "rationale": "At job-pinned revision 5a191d41, 17 of 105 capabilities satisfy min(H6, F3) = 1 (15 rows with H6=1,F3=1 plus DJ and DP with H6=1,F3=2) and 0 capabilities reach min(H6, F3) = 2. Retaining 1/2 (unverified) under H6-F3-PROMOTION-BLOCKER matches the pinned evidence without overclaim; downstream F3 zeroing at gist HEAD 88b930c9 further argues against any upgrade."
+  },
+  "intake_contract": {
+    "intake_item_id": "in_261225140549_745f72",
+    "spawn_order_id": "so_261225140549_745f72_261226015304",
+    "decision_key": "in_261225140549_745f72@2026-12-26T01:53:04Z",
+    "receipt_path": "wip/hf/H6-F3/receipt.json",
+    "reassess_path": "wip/hf/H6-F3/reassess.json"
+  },
+  "reassess": {
+    "original_reassess_at": "2026-12-26T07:53:04Z",
+    "original_reassess_at_missed": true,
+    "status": "reassess_at_missed_proposed_next",
+    "proposed_reassess_at": "2026-12-30T07:53:04Z",
+    "recorded_at_utc": "2026-12-29T10:08:32Z",
+    "note": "Original reassess_at (2026-12-26T07:53:04Z) passed before public remediation and is recorded honestly as missed without altering the original target timestamp. Proposed new reassess_at: 2026-12-30T07:53:04Z. Live Cairn database enrollment requires owner Cairn write access."
+  },
   "deliverable": "Build and maintain one inspectable public apples-to-apples cost-per-verified-outcome ledger including retries, failed calls, and hardware amortized cost, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H6-F3",
