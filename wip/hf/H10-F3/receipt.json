@@ -1,0 +1,51 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "H10-F3",
+  "intake_item_id": "in_261225140553_75ec34",
+  "spawn_order_id": "so_261225140553_75ec34_261226015657",
+  "decision_key": "in_261225140553_75ec34@2026-12-26T01:56:57Z",
+  "project": "proj_1119",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/hf/H10-F3",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_revision_readme": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_axes_csv_5a191d41_sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89",
+  "status": "contract_published_unverified",
+  "result": "unverified",
+  "score": 1,
+  "tier": "willbe-2",
+  "promotion_blocker_id": "H10-F3-PROMOTION-BLOCKER",
+  "declared_sockets": {
+    "in": ["facts", "hints", "intents"],
+    "out": ["facts", "receipts", "reassess"]
+  },
+  "resource_slice": {
+    "agent_slots": 1.0,
+    "capacity_status": "assigned",
+    "human_minutes": 0.0,
+    "tokens_budget_24h_pct": 0.0
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": true,
+    "published_to_repo": true
+  },
+  "initial_intent": {
+    "id": "H10-F3-I1",
+    "state": "open",
+    "text": "Close AC1-AC5: resolve cap-ID count against pinned 5a191d41 CSV, label observed vs reported per source, build authorized-telemetry detection-to-containment benchmark before any score 2."
+  },
+  "artifacts": [
+    "wip/hf/H10-F3/acceptance.json",
+    "wip/hf/H10-F3/ACCEPTANCE.md",
+    "wip/hf/H10-F3/receipt.json",
+    "wip/hf/H10-F3/reassess.json",
+    "wip/hf/H10-F3/spec.json",
+    "wip/hf/H10-F3/README.md",
+    "scripts/check_acceptance.py"
+  ],
+  "emitted_at": "2026-12-29T12:40:00Z",
+  "note": "Acceptance contract, receipt, and reassess records published for H10-F3. Gist intake 5a191d41 vs README abcbd5e7 mismatch recorded; cap-ID 23 vs 15 discrepancy recorded. Result remains unverified at score 1/2 under H10-F3-PROMOTION-BLOCKER until incident-measurement training comparison and authorized-telemetry benchmark exist."
+}

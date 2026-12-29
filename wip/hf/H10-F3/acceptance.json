@@ -1,0 +1,118 @@
+{
+  "cell": "H10-F3",
+  "intake_item_id": "in_261225140553_75ec34",
+  "spawn_order_id": "so_261225140553_75ec34_261226015657",
+  "contract_version": 1,
+  "source_baseline_rev": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "readme_gist_rev": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_revision_mismatch_note": "Intake URL pins gist 5a191d41; README and last wip sync commit 14be270 record abcbd5e7. Capability counts differ (23 vs 15 partial under min(H10,F3)>=1).",
+  "repo_head_at_draft": "e70f79b43827d5a3ad2b390ee9823bea15720a0b",
+  "repo_head_at_publish_base": "998315495650d8548140d45c8c9d1c162a9627c1",
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "result": "unverified",
+  "result_reason": "Contract, receipt and reassess records published. No observed incident-measurement data exists for this cell; external NIST/FIRST material is reported guidance, not observed evidence.",
+  "criteria": [
+    {
+      "id": "AC1",
+      "name": "pinned primary sources",
+      "requirement": "Every cited source has https URL, retrieval UTC time and sha256; gist intake rev 5a191d41 and README gist rev abcbd5e7 both recorded; mismatch explained.",
+      "measure": ["url", "sha256", "retrieved_at"]
+    },
+    {
+      "id": "AC2",
+      "name": "observed vs reported",
+      "requirement": "Each claim labelled observed (measured on raw logs/telemetry the evaluator holds) or reported (stated by publisher); normative guidance never counted as observed.",
+      "measure": ["claim_id", "label", "evidence_sha256"]
+    },
+    {
+      "id": "AC3",
+      "name": "capability IDs",
+      "requirement": "Capability IDs scoring >=1 on H10 and F3 listed from capability-axes CSV at a pinned rev; README count (15) vs recount (23) discrepancy resolved with the exact CSV sha256.",
+      "measure": ["csv_sha256", "id_list", "count"]
+    },
+    {
+      "id": "AC4",
+      "name": "scoped evidence gaps",
+      "requirement": "Gaps listed per metric (MTTD, MTTR, detection-to-containment latency, exercise outcome); current repo evidence has 0 incident-measurement terms.",
+      "measure": ["metric", "gap", "what_would_close_it"]
+    },
+    {
+      "id": "AC5",
+      "name": "justified score",
+      "requirement": "Score 2 only with an authorized-telemetry detection-to-containment benchmark (manifest + raw logs, non-simulated). Otherwise score stays 1 with a scoped blocker.",
+      "measure": ["score", "justification", "blocker"]
+    }
+  ],
+  "capability_reconciliation": {
+    "formula": "min(H10,F3) >= 1",
+    "csv_sha256_at_5a191d41": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89",
+    "csv_sha256_at_abcbd5e7": "e3ee01429fd2917af60987e0c53aa03aab18c1891b19fddf2e9600bc3760dc17",
+    "readme_partial_count_abcbd5e7": 15,
+    "computed_partial_count_5a191d41": 23,
+    "f3_score_2_ids": ["DJ", "DL", "DM", "DN", "DO", "DP", "DQ"],
+    "h10_2_f3_0_ids": ["CO"]
+  },
+  "integrity_rules": [
+    "Reported/normative guidance may never be scored as observed measurement.",
+    "Simulated, demo, mock, tabletop-only or testnet runs are non-qualifying for production acceptance.",
+    "No exploit code, attack payloads, unauthorized-target instructions, private-data export, autonomous spending, third-party contact or unapproved deployment."
+  ],
+  "authorization": {
+    "approver": "repo owner (human)",
+    "approval_record": "signed git commit or tag on staccDOTsol/cyber-matrix-wips that changes result to verified and lists evidence sha256 values",
+    "agents_may_set_verified": false
+  },
+  "revocation": {
+    "triggers": [
+      "any evidence URL stops resolving",
+      "sha256 mismatch on re-check",
+      "observed/reported label found wrong",
+      "capability ID count unreproducible",
+      "overclaim beyond measured scope"
+    ],
+    "action": "set result back to unverified (or revoked), revert score to 1 (willbe-2), record reason and UTC time, preserve history"
+  },
+  "failure_handling": {
+    "on_missing_evidence": "emit scoped blocker; result stays unverified; score stays 1",
+    "on_reassess_missed": "record status reassess_at_missed without altering original missed reassess_at"
+  },
+  "evidence": [],
+  "candidate_evidence_sources_not_yet_accepted": [
+    {
+      "name": "sp800-61r3.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+      "sha256": "e5593d6bb85daecec7e8d9549400c7b3473bcc3f06e469c82218073afa7fba2d",
+      "bytes": 1040566,
+      "kind": "reported/normative guidance",
+      "accepted": false,
+      "retrieved_at": "2026-12-29T12:40:00Z"
+    },
+    {
+      "name": "sp800-61r2.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf",
+      "sha256": "b1c5ead0632dcfb979c59d8c462b094ad2465ddaf62d5c246289d6d9b4419df1",
+      "bytes": 1744473,
+      "kind": "reported/normative guidance",
+      "accepted": false,
+      "retrieved_at": "2026-12-29T12:40:00Z"
+    },
+    {
+      "name": "sp800-84.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-84.pdf",
+      "sha256": "5ce70d6200687746a6b231f001c181621935734d92fdd043704c6113bede41a6",
+      "bytes": 471242,
+      "kind": "reported/normative guidance",
+      "accepted": false,
+      "retrieved_at": "2026-12-29T12:40:00Z"
+    },
+    {
+      "name": "first-csirt-sf-v2.1.pdf",
+      "url": "https://www.first.org/standards/frameworks/csirts/FIRST_CSIRT_Services_Framework_v2.1.0.pdf",
+      "sha256": "8561dee38166163b71dc64041913d49edf9c2cf80f5597c28f4777e4e0e44b14",
+      "bytes": 1444975,
+      "kind": "reported/normative guidance",
+      "accepted": false,
+      "retrieved_at": "2026-12-29T12:40:00Z"
+    }
+  ]
+}
