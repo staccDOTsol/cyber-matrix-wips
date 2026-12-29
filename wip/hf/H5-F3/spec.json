@@ -51,5 +51,11 @@
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H5-F3",
   "scope": "dual-use-defensive-and-authorized-eval",
-  "no_exploit_code": true
+  "no_exploit_code": true,
+  "receipt": {
+    "commit": "dd7fb0f3766fe70907cb45e3d3b82d9e8741fdea",
+    "measurement_json_sha256": "c64b5744d9612c821bbe39f135d255c454d46cb92a586cf07e1299b256f861dc",
+    "deliverable_path": "wip/hf/H5-F3/measurement.json",
+    "note": "Self-referential host-id check only; acceptance pending UAT"
+  }
 }
