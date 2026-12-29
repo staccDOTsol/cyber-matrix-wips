@@ -1,0 +1,9 @@
+2026-12-26T09:38:04Z OK gist_rev_files expected=43 got=43
+2026-12-26T09:38:04Z OK gist_rowR_direct0 expected=1 got=1
+2026-12-26T09:38:04Z OK gist_rowR_ownerlocal expected=1 got=1
+2026-12-26T09:38:04Z OK gh_search_pinky expected=0 got=0
+2026-12-26T09:38:05Z OK tree_pinky_paths:holoio expected=0 got=0
+2026-12-26T09:38:05Z OK tree_pinky_paths:holoio-userland expected=0 got=0
+2026-12-26T09:38:05Z OK tree_pinky_paths:Cairn expected=0 got=0
+2026-12-26T09:38:05Z OK tree_pinky_paths:holosol-iaas expected=0 got=0
+2026-12-26T09:38:05Z SUMMARY 8/8 checks match recorded gap state
