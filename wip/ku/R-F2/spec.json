@@ -7,18 +7,70 @@
   "axis_label": "Pre-conflict compromise",
   "score": 0,
   "tier": "gap-0",
+  "anchor_progress": "0->1 public gap-audit anchor only (not score 2)",
+  "result": "unverified",
   "owner_local_only": true,
-  "status": "queued",
+  "status": "gap_audit_anchor_published_unverified",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "gap-audit-anchor-published",
   "linked_keys": [
     "CYBER-2026-KU-R-F2"
   ],
+  "intake_item_id": "in_261225204223_1b63fc",
+  "spawn_order_id": "so_261225204223_1b63fc_261226015133",
   "errors": {},
-  "public_refs": [],
+  "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_origin_revision": "43247b0cc166738481a02245e4c1250d9262ce0c",
+  "gist_sync_revision": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_live_head_checked": "88b930c9d17d8d3179c61b02f1f6ad48c895efd0",
+  "gist_live_head_checked_at": "2026-12-29T13:50:00Z",
+  "public_refs": [
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/43247b0cc166738481a02245e4c1250d9262ce0c",
+    "https://github.com/staccDOTsol/cyber-matrix-wips"
+  ],
+  "adjacent_context_refs_not_rf2_proof": [
+    {
+      "url": "https://github.com/staccDOTsol/dow-cyber-2026-receipts/blob/4a2c7a498f0f71a5ee6f2513c2a3f1cc16ea904e/v2_arrow_fix/receipt_r_pinky_multidevice.json",
+      "commit_short": "4a2c7a49",
+      "note": "8-node fleet health probe (5/6 ctrl services ok, canonical_primary status 0); capability_axes_v2_0123.csv still scores R F1=0, F2=0, F3=0; supplies neither handset mic/speaker acceptance nor F2 baseline-diff/alert receipts."
+    }
+  ],
   "row_baseline": "Pinky multi-device interface and AR (owner-local only, 0 twos); publish sanitized acceptance matrix and end-to-end handset mic/speaker receipt. No public repo link mapped; publish first public anchor. Owner-local evidence today: sanitize and publish externally before counting as public proof",
   "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
   "eclipse_bar": "Gap-audit and scoped eclipse-WIP from 0 to a truthful 1 or narrow 2 (or explicit scoped blocker if out of scope): state exact boundary, design measurable acceptance criteria, and publish the first authorized reproducible public receipt",
+  "boundary": {
+    "in_scope": [
+      "reproducible baseline-diff integrity snapshots (SHA-256 manifests per Pinky device class)",
+      "unauthorized-change alerts with raw timestamped logs and stated detection latency",
+      "written clean-state provenance limits (firmware below app layer, OS/runtime trust base, model-weight supply chain)"
+    ],
+    "out_of_scope": [
+      "compromise techniques",
+      "exploitation or attack payloads",
+      "claims about unauthorized or third-party devices"
+    ]
+  },
+  "preserved_negatives": [
+    "End-to-end physical handset mic/speaker acceptance matrix has not passed in inspected evidence (component-only, owner-local).",
+    "0 Pinky paths in public repos holoio, holoio-userland, Cairn, and holosol-iaas (main branch); GitHub search pinky user:staccDOTsol returns total_count=0.",
+    "8/8 checks in verify_rf2.log confirm the absence of public Pinky capability artifacts, not capability proof.",
+    "Tampered-artifact negative test in verify_rf2_bundle.py fails closed on SHA-256 mismatch."
+  ],
+  "f001_verbatim_sha256": {
+    "GAP_AUDIT_R-F2.md": "4f65053fdc0647f895003eee98203a61b7ed684f300b53b71fd41ca7462b04b7",
+    "verify_rf2.sh": "3a2b202e92d1863e475ab30849011d42a4eaf46e7a3d013e3aca67e06e88b9b2",
+    "verify_rf2.log": "913886931def054975621a07d4b2c78e60a73d0fcfc9eafc1f37cfc81c19c493",
+    "SHA256SUMS.f001": "fb27bf887ce72ce848455ea66ca3c5486cd0fda2672f5f6a1b03143a8ee08822"
+  },
+  "sanitization": {
+    "excluded_raw_transcript": "arrow-20261226T093916Z.txt",
+    "excluded_raw_transcript_sha256": "adb931a843f6a5bf7cd8c76bffa8a357cfbd17eaa43b4d0844d893f52269a2e3",
+    "exclusion_reason": "Contains internal worker hostnames and sealed-box execution headers; inspected locally and omitted from public bundle."
+  },
+  "authorization": {
+    "agents_may_set_verified": false,
+    "promotion_blocker_id": "R-F2-PROMOTION-BLOCKER"
+  },
   "wip_path": "wip/ku/R-F2",
   "scope": "dual-use-defensive-and-authorized-eval",
   "no_exploit_code": true

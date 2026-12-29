@@ -1,0 +1,59 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "R-F2",
+  "intake_item_id": "in_261225204223_1b63fc",
+  "spawn_order_id": "so_261225204223_1b63fc_261226015133",
+  "decision_key": "in_261225204223_1b63fc@2026-12-26T01:51:33Z",
+  "project": "proj_1165",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/ku/R-F2",
+  "gist_revision_pinned": "43247b0cc166738481a02245e4c1250d9262ce0c",
+  "gist_revision_sync": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "gist_revision_live_head_checked": "88b930c9d17d8d3179c61b02f1f6ad48c895efd0",
+  "status": "gap_audit_anchor_published_unverified",
+  "result": "unverified",
+  "score": 0,
+  "tier": "gap-0",
+  "anchor_progress": "0->1 public gap-audit anchor only (not score 2)",
+  "promotion_blocker_id": "R-F2-PROMOTION-BLOCKER",
+  "declared_sockets": {
+    "in": [
+      "facts",
+      "hints",
+      "intents"
+    ],
+    "out": [
+      "facts",
+      "receipts",
+      "reassess"
+    ]
+  },
+  "resource_slice": {
+    "agent_slots": 1.0,
+    "capacity_status": "assigned",
+    "human_minutes": 0.0,
+    "tokens_budget_24h_pct": 0.0
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": true,
+    "published_to_repo": true
+  },
+  "artifacts": [
+    "wip/ku/R-F2/README.md",
+    "wip/ku/R-F2/GAP_AUDIT_R-F2.md",
+    "wip/ku/R-F2/verify_rf2.sh",
+    "wip/ku/R-F2/verify_rf2.log",
+    "wip/ku/R-F2/SHA256SUMS.f001",
+    "wip/ku/R-F2/verify_rf2_bundle.py",
+    "wip/ku/R-F2/SHA256SUMS",
+    "wip/ku/R-F2/spec.json",
+    "wip/ku/R-F2/acceptance.json",
+    "wip/ku/R-F2/receipt.json",
+    "wip/ku/R-F2/reassess.json"
+  ],
+  "emitted_at": "2026-12-29T14:00:00Z",
+  "note": "First sanitized public Pinky R-F2 gap-audit anchor published at wip/ku/R-F2/ (truthful 0->1 public gap-audit anchor only, not score 2). Verbatim f001 artifacts verified 3/3, live gap-state verifier confirmed 8/8, negative cases preserved, and secret scan passed with 0 violations. Upstream score remains 0/2 and result remains unverified under R-F2-PROMOTION-BLOCKER."
+}

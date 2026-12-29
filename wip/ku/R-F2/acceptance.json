@@ -1,0 +1,71 @@
+{
+  "cell": "R-F2",
+  "intake_item_id": "in_261225204223_1b63fc",
+  "spawn_order_id": "so_261225204223_1b63fc_261226015133",
+  "contract_version": 1,
+  "source_baseline_rev": "43247b0cc166738481a02245e4c1250d9262ce0c",
+  "sync_gist_rev": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+  "live_gist_head_checked": "88b930c9d17d8d3179c61b02f1f6ad48c895efd0",
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "result": "unverified",
+  "score": 0,
+  "anchor_progress": "0->1 public gap-audit anchor only (not score 2)",
+  "result_reason": "First sanitized public gap-audit anchor published with pinned gist revisions, verbatim 8/8 gap-state verifier and raw logs, SHA-256 manifests, and preserved negative cases. Upstream score remains 0/2 and result remains unverified because no sanitized per-device Pinky interface baseline manifest, real-device baseline-diff log, unauthorized-change alert log, or passed handset mic/speaker acceptance matrix exists publicly.",
+  "criteria": [
+    {
+      "id": "AC1",
+      "name": "public gap-audit anchor and exact boundary",
+      "requirement": "Pinned public directory under owner-authorized repo stating exact R-F2 defensive-integrity boundary (baseline-diff integrity snapshots, unauthorized-change alerts, clean-state provenance limits; no compromise techniques) with sanitized SHA-256 manifest and reproducible 8/8 gap-state verifier.",
+      "measure": ["pinned_url", "sha256_manifest", "gap_verifier_ratio"]
+    },
+    {
+      "id": "AC2",
+      "name": "sanitized per-device baseline manifest (full score 1)",
+      "requirement": "Sanitized SHA-256 baseline manifest covering every shipped Pinky interface artifact (app build, config, model and adapter IDs) per device class, independently reproducible at N/N matches.",
+      "measure": ["device_class", "artifact_count_N", "matched_ratio"]
+    },
+    {
+      "id": "AC3",
+      "name": "preserved negative and tamper detection cases",
+      "requirement": "Preserved negative cases including handset mic/speaker non-pass status, 0 Pinky paths in audited public repos, and a deliberately modified artifact flagged fail-closed by the verifier with raw log output.",
+      "measure": ["negative_case_id", "expected_failure", "observed_exit_code"]
+    },
+    {
+      "id": "AC4",
+      "name": "real-device baseline-diff and change-alert logs (narrow score 2)",
+      "requirement": "Raw timestamped baseline-diff log from physical Pinky device(s) with exact device and artifact denominators, plus an unauthorized-change alert firing log with stated detection latency.",
+      "measure": ["devices_checked", "artifacts_checked", "alert_latency_ms"]
+    },
+    {
+      "id": "AC5",
+      "name": "written clean-state provenance limits and honest score",
+      "requirement": "Explicit written provenance limits (firmware below app layer, OS/runtime trust base, upstream model-weight supply chain) and truthful scoring without overclaim. Separate row-R dependency: end-to-end physical handset mic/speaker acceptance matrix pass.",
+      "measure": ["provenance_limits", "score", "blocker_id"]
+    }
+  ],
+  "integrity_rules": [
+    "Public gap-audit publication is a truthful 0->1 anchor only and must never be misrepresented as score 2 or deployed integrity proof.",
+    "Simulated, mock, fixture, or synthetic device logs are non-qualifying for real-device acceptance.",
+    "No secrets, device identifiers, tokens, private hostnames, RFC1918/tailnet IPs, local user paths, or personal data may be published.",
+    "No exploit code, attack payloads, unauthorized-target instructions, private-data export, autonomous spending, or third-party contact."
+  ],
+  "authorization": {
+    "approver": "repo owner (human)",
+    "approval_record": "signed git commit or tag on staccDOTsol/cyber-matrix-wips that updates result to verified and lists real-device evidence sha256 values",
+    "agents_may_set_verified": false
+  },
+  "revocation": {
+    "triggers": [
+      "SHA256SUMS or SHA256SUMS.f001 mismatch on re-check",
+      "pinned source URL stops resolving or diverges from recorded hash",
+      "secret or private-hostname leak detected by secret_scan.py",
+      "overclaim beyond measured gap-audit scope"
+    ],
+    "action": "set result back to unverified or revoked, revert score to 0 (gap-0), record UTC timestamp and reason, preserve history"
+  },
+  "failure_handling": {
+    "on_missing_evidence": "emit scoped blocker R-F2-PROMOTION-BLOCKER; keep score 0/2 and result unverified",
+    "on_reassess_missed": "record original_reassess_at_missed=true without altering original missed timestamp"
+  },
+  "evidence": []
+}

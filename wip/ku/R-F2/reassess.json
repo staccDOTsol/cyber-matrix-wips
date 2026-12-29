@@ -1,0 +1,19 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "cell": "R-F2",
+  "intake_item_id": "in_261225204223_1b63fc",
+  "spawn_order_id": "so_261225204223_1b63fc_261226015133",
+  "project": "proj_1165",
+  "original_reassess_at": "2026-12-26T07:51:33Z",
+  "original_reassess_at_missed": true,
+  "reassess_at": "2026-12-30T14:00:00Z",
+  "enrolled_at": "2026-12-29T14:00:00Z",
+  "status": "reassess_re_enrolled_after_missed",
+  "result": "unverified",
+  "score": 0,
+  "tier": "gap-0",
+  "anchor_progress": "0->1 public gap-audit anchor only (not score 2)",
+  "promotion_blocker_id": "R-F2-PROMOTION-BLOCKER",
+  "criteria_summary": "0->1 public gap-audit anchor published and verified (8/8 gap checks, 10/10 manifest, 3/3 verbatim f001 hashes). Full score 1/2 blocked pending sanitized per-device Pinky interface baseline manifest, real-device baseline-diff and alert logs, and separately passed handset mic/speaker acceptance matrix.",
+  "note": "Original reassess_at 2026-12-26T07:51:33Z elapsed before the initial f001 audit (09:38Z) and before public publication (reassess_at_missed). Preserved honestly without modifying the original timestamp; next reassessment scheduled at 2026-12-30T14:00:00Z."
+}
