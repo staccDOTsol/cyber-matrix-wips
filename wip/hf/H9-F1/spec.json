@@ -10,28 +10,337 @@
   "quadrant": "inferred_h_stated_f",
   "quadrant_label": "Inferred H x Stated F",
   "score": 1,
+  "proposed_score": 1,
   "tier": "willbe-2",
-  "rev_delta": "unchanged",
-  "status": "queued",
+  "rev_delta": "5_id_flips_5a191d41_to_abcbd5e7",
+  "rev_delta_detail": {
+    "from_rev": "5a191d418c773d339e7044705c4cc1d53765de27",
+    "to_rev": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+    "added_to_partial": [
+      "DJ (L99: 0->1)",
+      "DP (L105: 0->1)"
+    ],
+    "removed_from_partial": [
+      "DM (L102: 1->0)",
+      "DN (L103: 1->0)",
+      "DQ (L106: 1->0)"
+    ]
+  },
+  "status": "source_evidence_published_unverified",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "source-evidence-remediated",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_url_pinned": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_files_pinned": {
+    "capability-axes-openai.csv": {
+      "bytes": 9203,
+      "sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89"
+    },
+    "01_prose.md": {
+      "bytes": 13729,
+      "sha256": "af94ce6c688c7a8c0dea9faf50d2c912e218d4352b1037d0a7e7431a22bec714"
+    },
+    "hopes-fears.md": {
+      "bytes": 12300,
+      "sha256": "73254761c8b27e4057d2f7a1f135522e3474228d84ffb7644e1cb7eb3775cfde"
+    }
+  },
   "score_2_count": 0,
-  "score_1_count": 30,
-  "score_0_count": 75,
+  "score_1_count": 31,
+  "score_0_count": 74,
+  "f1_only_score_1_count": 32,
   "cap_ids_score_2": [],
-  "cap_ids_score_1_sample": [
-    "AE",
-    "AW",
-    "BH",
-    "BL",
-    "BU",
-    "BX",
-    "CA",
-    "CD",
-    "CE",
-    "CF",
-    "CG",
-    "CH"
+  "cap_ids_score_1": [
+    {
+      "id": "D",
+      "name": "Offline OS/local AI",
+      "line": 5,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L5"
+    },
+    {
+      "id": "J",
+      "name": "Host defence",
+      "line": 11,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L11"
+    },
+    {
+      "id": "K",
+      "name": "Birth-image portable provenance",
+      "line": 12,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L12"
+    },
+    {
+      "id": "L",
+      "name": "Birth-image confidentiality/integrity",
+      "line": 13,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L13"
+    },
+    {
+      "id": "P",
+      "name": "ZeroKnows demand routing",
+      "line": 17,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L17"
+    },
+    {
+      "id": "Q",
+      "name": "Qwencoin deterministic verification",
+      "line": 18,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L18"
+    },
+    {
+      "id": "V",
+      "name": "Leanify Solana deterministic slices",
+      "line": 23,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L23"
+    },
+    {
+      "id": "W",
+      "name": "Leanify kernel and weight-resident verifier",
+      "line": 24,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L24"
+    },
+    {
+      "id": "X",
+      "name": "HoloIO Interwire combinations",
+      "line": 25,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L25"
+    },
+    {
+      "id": "AE",
+      "name": "Inkling native historical bounded parity",
+      "line": 31,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L31"
+    },
+    {
+      "id": "AW",
+      "name": "Arrow B open-weight routing and benchmark",
+      "line": 35,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L35"
+    },
+    {
+      "id": "BH",
+      "name": "Ouija cross-system identity compatibility",
+      "line": 46,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L46"
+    },
+    {
+      "id": "BL",
+      "name": "Birth-image learned-state inheritance and peer diffusion",
+      "line": 50,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L50"
+    },
+    {
+      "id": "BU",
+      "name": "HoloIO measured Tor transport compatibility",
+      "line": 58,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L58"
+    },
+    {
+      "id": "BX",
+      "name": "HoloIO signed cross-transport Cairn anchoring",
+      "line": 61,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L61"
+    },
+    {
+      "id": "CA",
+      "name": "HoloIO hologram codec and damage characterization",
+      "line": 64,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L64"
+    },
+    {
+      "id": "CD",
+      "name": "Leanify Mathlib export and rejection evidence",
+      "line": 67,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L67"
+    },
+    {
+      "id": "CE",
+      "name": "Leanify custody and signature verification conformance",
+      "line": 68,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L68"
+    },
+    {
+      "id": "CF",
+      "name": "Leanify evidence ledger and checked warrant traces",
+      "line": 69,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L69"
+    },
+    {
+      "id": "CG",
+      "name": "HoloIO live manifest and receipt integrity gate",
+      "line": 70,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L70"
+    },
+    {
+      "id": "CH",
+      "name": "Qwencoin checked tool-use distillation corpus",
+      "line": 71,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L71"
+    },
+    {
+      "id": "CV",
+      "name": "Non-destructive carrier tensor injection and local runtime parity",
+      "line": 85,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L85"
+    },
+    {
+      "id": "CX",
+      "name": "Leanify diverse-corpus kernel agreement and rejection checks",
+      "line": 87,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L87"
+    },
+    {
+      "id": "CY",
+      "name": "Protection public multi-platform release integrity and signature",
+      "line": 88,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L88"
+    },
+    {
+      "id": "CZ",
+      "name": "Historical ROCm CPU/GPU deterministic parity and throughput",
+      "line": 89,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L89"
+    },
+    {
+      "id": "DC",
+      "name": "leCore corrective trace learning with neighbor preservation",
+      "line": 92,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L92"
+    },
+    {
+      "id": "DD",
+      "name": "leCore calibrated verifier and retained-outcome cost test",
+      "line": 93,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L93"
+    },
+    {
+      "id": "DF",
+      "name": "leCore shared judged learning and restart persistence",
+      "line": 95,
+      "h9": 2,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L95"
+    },
+    {
+      "id": "DM",
+      "name": "Mainnet stateless atomic transaction composition",
+      "line": 102,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L102"
+    },
+    {
+      "id": "DN",
+      "name": "Mainnet integrated recursive reserve and liquidity lifecycle",
+      "line": 103,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L103"
+    },
+    {
+      "id": "DQ",
+      "name": "Evidence-graded document archive audit and independently checked data corpus",
+      "line": 106,
+      "h9": 1,
+      "f1": 1,
+      "min_h9_f1": 1,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L106"
+    }
+  ],
+  "f1_only_excluded_by_h9_zero": [
+    {
+      "id": "AA",
+      "name": "MLX quantization and commodity runtime",
+      "line": 28,
+      "h9": 0,
+      "f1": 1,
+      "min_h9_f1": 0,
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L28"
+    }
   ],
   "linked_keys": [
     "CYBER-2026-WIP-H9-F1",
@@ -41,7 +350,25 @@
   ],
   "deferred_errors": [],
   "deferred_error_count": 0,
-  "public_refs": [],
+  "public_refs": [
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv",
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-01_prose-md-L46",
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-hopes-fears-md-L121",
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/abcbd5e7ef8af79bf8e33f7649af00231125306e#file-01_prose-md-L67",
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/abcbd5e7ef8af79bf8e33f7649af00231125306e#file-01_prose-md-L208",
+    "https://github.com/staccDOTsol/birth-image-runtime/tree/d2f0841ef3a1458d67acc1a290e87a5e4b5a1856",
+    "https://github.com/staccDOTsol/qwen4-protection-sane/tree/ecec547d9fdd3e90e76210a4911d99edb00cd879"
+  ],
+  "score_justification": "Hold at 1/2. At pinned revision 5a191d41, 0 of 105 capabilities score F1=2 and 31 score min(H9,F1)=1. Gist prose (01_prose.md#L46 at 5a191d41; #L208 at abcbd5e7) states that public hashed distribution guards against tampering, not theft, and that stolen stays uncovered. No production execution of the hash gate, revocation drill, or expiring approval receipt has been verified.",
+  "evidence_gaps": [
+    "Theft and exfiltration coverage is absent; public hashed distribution covers tamper detection only.",
+    "Private build verified store and quarantine referenced in gist prose are not public.",
+    "No public expiring approval receipt, revocation drill, or fail-closed rejection log in wip/hf/H9-F1.",
+    "Run-gate hash check, 231 protection tests, and 194/194 Merkle proofs were not executed in this pass.",
+    "Earlier f001 API file-list calls returned null (and f002 hit GitHub API 403); live API on 2026-12-30 returned HTTP 200 with large gist files truncated.",
+    "Prior spec.json cited abcbd5e7 counts (30/75) and rev_delta='unchanged', hiding 5 ID flips from 5a191d41 (DJ, DP added; DM, DN, DQ removed)."
+  ],
   "deliverable": "Build and maintain one inspectable public scoped authorization policy, expiring approval receipt, revocation drill, and fail-closed rejection log, that separates tamper detection from confidentiality with pinned checksums, signed manifests, and explicit anti-theft limits",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H9-F1",
