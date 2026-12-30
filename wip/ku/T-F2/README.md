@@ -1,8 +1,8 @@
 # KU T-F2: Cairn coordination/replay x Pre-conflict compromise
 
-**Status:** `queued` (intake: `spawned`, spec: `wip-spec-published`, NOT shipped/verified)  
-**Score:** `1/2` (`willbe-2`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `abcbd5e7`  
-**Evidence Note:** Owner-local evidence only (not externally reproducible yet).
+**Status:** `published-partial` (public bundle on branch `wip/ku-tf2-public-artifact`, spec: `public-bundle-v1`)  
+**Score:** `1/2` (`willbe-2`) | **Axis:** `F2` (`fear`) | **Gist Revision:** `43247b0c`  
+**Evidence Note:** Sanitized production replay + gap audit publicly verifiable; DB blobs withheld per `WITHHELD.md`.
 
 ## Scope
 
@@ -33,10 +33,14 @@ Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable
 Pinned path: `wip/ku/T-F2/public-bundle/`. One-command verifier:
 
 ```bash
-git clone --depth 1 https://github.com/staccDOTsol/cyber-matrix-wips.git
+git clone --depth 1 --branch wip/ku-tf2-public-artifact https://github.com/staccDOTsol/cyber-matrix-wips.git
 cd cyber-matrix-wips/wip/ku/T-F2/public-bundle
 ./verify_tf2_bundle.sh .
+./verify_tf2_bundle.sh . --tamper-negative
 ```
+
+Record the checkout commit (`git rev-parse HEAD`) with verifier output. Pinned tree example:
+`https://github.com/staccDOTsol/cyber-matrix-wips/tree/<commit>/wip/ku/T-F2/public-bundle`
 
 Production replay denominators: **7800/7800** canonical events, **27/27** logical table hashes, **12/12** witness Ed25519 attestations, **21/21** owner-signed artifacts. F2 matrix score stays **1/2** until Tier-3 HA/pre-compromise bar is met.
 

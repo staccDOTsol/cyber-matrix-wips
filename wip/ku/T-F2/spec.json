@@ -20,7 +20,7 @@
   "public_refs": [
     "https://github.com/staccDOTsol/Cairn",
     "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/43247b0cc166738481a02245e4c1250d9262ce0c",
-    "https://github.com/staccDOTsol/cyber-matrix-wips/tree/main/wip/ku/T-F2/public-bundle"
+    "https://github.com/staccDOTsol/cyber-matrix-wips/tree/wip/ku-tf2-public-artifact/wip/ku/T-F2/public-bundle"
   ],
   "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
   "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",
