@@ -28,6 +28,18 @@ Gap-audit and eclipse-WIP promotion from 1 to an honest, independently checkable
 
 - https://github.com/staccDOTsol/Cairn
 
+## Public bundle (2026-12-30)
+
+Pinned path: `wip/ku/T-F2/public-bundle/`. One-command verifier:
+
+```bash
+git clone --depth 1 https://github.com/staccDOTsol/cyber-matrix-wips.git
+cd cyber-matrix-wips/wip/ku/T-F2/public-bundle
+./verify_tf2_bundle.sh .
+```
+
+Production replay denominators: **7800/7800** canonical events, **27/27** logical table hashes, **12/12** witness Ed25519 attestations, **21/21** owner-signed artifacts. F2 matrix score stays **1/2** until Tier-3 HA/pre-compromise bar is met.
+
 ## Required Verification Outputs
 
 - Pinned public artifact/repo/endpoint URL

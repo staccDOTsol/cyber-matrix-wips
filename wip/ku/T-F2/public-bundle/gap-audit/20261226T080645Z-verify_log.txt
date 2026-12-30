@@ -1,0 +1,14 @@
+== run1 baseline
+2026-12-26T08:04:50Z files=144 manifest_sha256=c157d9850a43b4eea52d54a6e8741215d5d83f3955d0957158c440a6606460dd
+== run2 fresh refetch vs baseline (expect MATCH)
+2026-12-26T08:04:53Z files=144 manifest_sha256=c157d9850a43b4eea52d54a6e8741215d5d83f3955d0957158c440a6606460dd
+2026-12-26T08:04:53Z RESULT=MATCH baseline=144
+exit=0
+== run3 negative: tampered baseline entry (expect DRIFT)
+2026-12-26T08:04:55Z files=144 manifest_sha256=c157d9850a43b4eea52d54a6e8741215d5d83f3955d0957158c440a6606460dd
+2026-12-26T08:04:55Z RESULT=DRIFT changed_lines=2
+1c1
+< 0c69b1eddc26c44076706d9b667297c5b25a463752d414cca0f4ab91292ac465  gist/01_prose.md
+---
+> bc69b1eddc26c44076706d9b667297c5b25a463752d414cca0f4ab91292ac465  gist/01_prose.md
+exit=1

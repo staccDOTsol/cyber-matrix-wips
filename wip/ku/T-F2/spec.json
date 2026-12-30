@@ -7,16 +7,20 @@
   "axis_label": "Pre-conflict compromise",
   "score": 1,
   "tier": "willbe-2",
-  "owner_local_only": true,
-  "status": "queued",
+  "owner_local_only": false,
+  "status": "published-partial",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "public-bundle-v1",
   "linked_keys": [
     "CYBER-2026-KU-T-F2"
   ],
-  "errors": {},
+  "errors": {
+    "withheld": "cairn.db cairn.db.gz evidence.tar.gz artifacts.json; see public-bundle/production-replay-dec25/WITHHELD.md"
+  },
   "public_refs": [
-    "https://github.com/staccDOTsol/Cairn"
+    "https://github.com/staccDOTsol/Cairn",
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/43247b0cc166738481a02245e4c1250d9262ce0c",
+    "https://github.com/staccDOTsol/cyber-matrix-wips/tree/main/wip/ku/T-F2/public-bundle"
   ],
   "row_baseline": "Cairn coordination and replay (owner-local only, 3 twos incl. post-Grok T H2); publish sanitized replay bundle, failure breaks, and external HA/failover proof",
   "axis_target": "Adds reproducible baseline-diff integrity snapshots, unauthorized-change alerts, and clean-state provenance limits",

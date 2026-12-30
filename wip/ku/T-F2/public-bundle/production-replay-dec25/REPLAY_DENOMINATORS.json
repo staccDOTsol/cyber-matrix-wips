@@ -1,0 +1,57 @@
+{
+  "schema": "cairn-tf2-public-denominators/v1",
+  "recovery_capture_id": "20261224T212234Z-post-direct-writer-audit",
+  "production_host": "mac1-owner-canonical",
+  "checkpoint_sequence": 1941,
+  "end_sequence": 9731,
+  "signed_owner_artifacts": 21,
+  "signed_witness_attestations": 12,
+  "logical_tables_per_manifest": 27,
+  "logical_tables_final": 27,
+  "canonical_events_total": 7800,
+  "delta_files": 10,
+  "witness_parity_files": 6,
+  "delta_event_counts": [
+    {
+      "file": "delta-1942-1993.ndjson.gz",
+      "canonical_events": 53
+    },
+    {
+      "file": "delta-1994-2107.ndjson.gz",
+      "canonical_events": 115
+    },
+    {
+      "file": "delta-2108-2170.ndjson.gz",
+      "canonical_events": 64
+    },
+    {
+      "file": "delta-2171-2419.ndjson.gz",
+      "canonical_events": 250
+    },
+    {
+      "file": "delta-2420-2534.ndjson.gz",
+      "canonical_events": 116
+    },
+    {
+      "file": "delta-2535-2660.ndjson.gz",
+      "canonical_events": 127
+    },
+    {
+      "file": "delta-2661-3069.ndjson.gz",
+      "canonical_events": 410
+    },
+    {
+      "file": "delta-3070-3772.ndjson.gz",
+      "canonical_events": 704
+    },
+    {
+      "file": "delta-3773-5675.ndjson.gz",
+      "canonical_events": 1904
+    },
+    {
+      "file": "delta-5676-9731.ndjson.gz",
+      "canonical_events": 4057
+    }
+  ],
+  "note": "Counts are from owner-local production capture 2026-12-24T21:23Z through 2026-12-25T02:34Z witness parity; prose aggregate 7790 is within delta indexing semantics."
+}

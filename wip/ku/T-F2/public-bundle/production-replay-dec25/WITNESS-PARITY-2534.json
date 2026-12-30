@@ -1,0 +1,40 @@
+{
+  "amd": {
+    "payload": {
+      "authority_grant": false,
+      "checkpoint_sha256": "5b4089a1689381eb78ddfebbddde35c4d799cd1bca9732b714b467211de36e8a",
+      "current_nonquarantined_artifacts_verified": 916,
+      "full_artifact_recoverability": false,
+      "legacy_quarantine_sha256": "797f22b73664dba02a52b94ffb123560984029fabb5b29f768e06d1c59f183d3",
+      "logical_equal": true,
+      "logical_manifest_sha256": "01ab7d234e8dba4dbdb20ea04b31fb1eaef46e07d857225ffb5f01e95c663aa9",
+      "logical_tables_verified": 27,
+      "quick_check": "ok",
+      "schema": "cairn-independent-parity-attestation/v1",
+      "sequence": 2534,
+      "tip_sha256": "6f205245e7c9294bb2bc8a7f9d9cb6088b2fb9ec4bc0867972012737c2ad1b6e",
+      "verified_utc": "2026-12-24T22:38:18.441371+00:00",
+      "witness": "amd"
+    },
+    "signature": "LS0tLS1CRUdJTiBTU0ggU0lHTkFUVVJFLS0tLS0KVTFOSVUwbEhBQUFBQVFBQUFETUFBQUFMYzNOb0xXVmtNalUxTVRrQUFBQWdHK1B1M1NqREF3NXNjWlkrTnAvZEkrV0o4awpkMmV6czcrR3ZlVnZMTFFTVUFBQUFZWTJGcGNtNHRkMmwwYm1WemN5MXlaV05sYVhCMExYWXhBQUFBQUFBQUFBWnphR0UxCk1USUFBQUJUQUFBQUMzTnphQzFsWkRJMU5URTVBQUFBUUpKcEIyVDdEd0NESnB5b0NiMTFzYmtoWEJlQ1JPREpWRUFBZ0cKQlRwUmZtcXNoUHh0MkRScnFZZ2F4Qnl3NEJybzlZRERVZ1JVbHZmYVRrRGliMzNnVT0KLS0tLS1FTkQgU1NIIFNJR05BVFVSRS0tLS0tCg=="
+  },
+  "nash-core": {
+    "payload": {
+      "authority_grant": false,
+      "checkpoint_sha256": "5b4089a1689381eb78ddfebbddde35c4d799cd1bca9732b714b467211de36e8a",
+      "current_nonquarantined_artifacts_verified": 916,
+      "full_artifact_recoverability": false,
+      "legacy_quarantine_sha256": "797f22b73664dba02a52b94ffb123560984029fabb5b29f768e06d1c59f183d3",
+      "logical_equal": true,
+      "logical_manifest_sha256": "01ab7d234e8dba4dbdb20ea04b31fb1eaef46e07d857225ffb5f01e95c663aa9",
+      "logical_tables_verified": 27,
+      "quick_check": "ok",
+      "schema": "cairn-independent-parity-attestation/v1",
+      "sequence": 2534,
+      "tip_sha256": "6f205245e7c9294bb2bc8a7f9d9cb6088b2fb9ec4bc0867972012737c2ad1b6e",
+      "verified_utc": "2026-12-24T22:39:24.402044+00:00",
+      "witness": "nash-core"
+    },
+    "signature": "LS0tLS1CRUdJTiBTU0ggU0lHTkFUVVJFLS0tLS0KVTFOSVUwbEhBQUFBQVFBQUFETUFBQUFMYzNOb0xXVmtNalUxTVRrQUFBQWczbWpMUTlnNFl3dWRhRTh4cXdKQVNLRDhzRgpjUTBTMXEyVGNUMml2eFpac0FBQUFZWTJGcGNtNHRkMmwwYm1WemN5MXlaV05sYVhCMExYWXhBQUFBQUFBQUFBWnphR0UxCk1USUFBQUJUQUFBQUMzTnphQzFsWkRJMU5URTVBQUFBUUcyRzNCRGY2K05WL0VTR0JsSVU5dHIyRVZyTEM5SktqZHZyc1IKeTVMN1FGdnYweDRSZVJBMk9USzJHNGhuWVBMWWZhWDR4ZS90dEVzY29UZnNzcVN3QT0KLS0tLS1FTkQgU1NIIFNJR05BVFVSRS0tLS0tCg=="
+  }
+}
