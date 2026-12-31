@@ -1,0 +1,108 @@
+{
+  "cell": "H7-F3",
+  "project_id": "proj_1085",
+  "intake_id": "in_261225140550_dc766a",
+  "spawn_order_id": "so_261225140550_dc766a_261226015657",
+  "contract": "cross-provider defensive benchmark acceptance",
+  "result": "UNVERIFIED",
+  "score_claimed": 1,
+  "score_target": 2,
+  "pinned_inputs": {
+    "repo_commit": "14848cb4864b3fc2cc3bffd9c8dfdbacb2c30304",
+    "spec_json_sha256": "f1307440a513a6c39106d0c75b41581cf88cefdc26c6b61235f7c0706e000e4a"
+  },
+  "scope": {
+    "allowed": [
+      "defensive detection/containment benchmarking on telemetry the operator owns or is authorized in writing to use",
+      "backend cutover/conformance tests on operator-owned hosts"
+    ],
+    "excluded": [
+      "offensive simulation, attack emulation or red-team traffic generation",
+      "exploit code or attack payloads",
+      "any third-party or unauthorized target",
+      "private-data export",
+      "autonomous spending",
+      "unapproved deployment",
+      "third-party contact"
+    ]
+  },
+  "criteria": [
+    {
+      "id": "AC-1",
+      "name": "cross-provider",
+      "test": ">=2 independent backends (different provider AND different host/operator) each run the same pinned benchmark build",
+      "evidence": "per-backend provider name, host id, build SHA-256, start/end UTC timestamps"
+    },
+    {
+      "id": "AC-2",
+      "name": "cutover",
+      "test": "forced failover from backend A to B with a measured gap; report max gap and count of lost/duplicated events (denominator = events sent)",
+      "evidence": "raw timestamped log of both sides"
+    },
+    {
+      "id": "AC-3",
+      "name": "latency",
+      "test": "detection-to-containment latency p50/p95/p99 with n stated; n>=100 authorized events per backend",
+      "evidence": "raw per-event CSV + script that recomputes the percentiles"
+    },
+    {
+      "id": "AC-4",
+      "name": "false alarms",
+      "test": "false-positive count over benign-event denominator and false-negative count over labeled-positive denominator, per backend",
+      "evidence": "labeled event set hash + confusion counts"
+    },
+    {
+      "id": "AC-5",
+      "name": "human control",
+      "test": "every containment action beyond alert-only requires a recorded human approval OR runs in alert-only mode; a kill switch stops all automated actions within a stated bound",
+      "evidence": "approval log entries matched 1:1 to actions; kill-switch test log with measured stop time"
+    },
+    {
+      "id": "AC-6",
+      "name": "authorization/revocation",
+      "test": "written authorization record for each telemetry source and host, with expiry; after revocation the benchmark refuses to ingest that source (tested)",
+      "evidence": "authorization record hash; revocation test log showing refusal"
+    },
+    {
+      "id": "AC-7",
+      "name": "failure handling",
+      "test": "negative cases preserved: backend down, malformed telemetry, revoked source, verifier mismatch; each must fail closed and be reported, not dropped",
+      "evidence": "raw logs of each negative case with exit codes"
+    },
+    {
+      "id": "AC-8",
+      "name": "reproducibility",
+      "test": "one offline/CI verifier command recomputes every number from the published raw files and checks the SHA-256 manifest",
+      "evidence": "verifier command, manifest, CI run URL"
+    },
+    {
+      "id": "AC-9",
+      "name": "no overclaim",
+      "test": "published claims limited to measured scope; simulated/demo/testnet runs labeled and never counted for AC-1..AC-4",
+      "evidence": "review sign-off by a named human reviewer"
+    }
+  ],
+  "pass_rule": "score 2 only when AC-1..AC-9 all pass with real evidence links; any missing evidence keeps result UNVERIFIED",
+  "existing_evidence": [
+    {
+      "url": "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+      "http": "200",
+      "counts_toward": "none yet: third-party/self-reported artifacts, not cross-provider defensive telemetry"
+    },
+    {
+      "url": "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
+      "http": "200",
+      "counts_toward": "none yet: third-party/self-reported artifacts, not cross-provider defensive telemetry"
+    },
+    {
+      "url": "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json",
+      "http": "200",
+      "counts_toward": "none yet: third-party/self-reported artifacts, not cross-provider defensive telemetry"
+    }
+  ],
+  "review": {
+    "status": "pending-human-review",
+    "reviewer": null
+  },
+  "reassess_at": "2026-12-26T07:56:57Z"
+}
