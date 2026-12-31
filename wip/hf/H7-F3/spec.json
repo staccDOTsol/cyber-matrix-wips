@@ -10,16 +10,101 @@
   "quadrant": "inferred_h_stated_f",
   "quadrant_label": "Inferred H x Stated F",
   "score": 1,
+  "proposed_score": 1,
+  "proposed_score_status": "blocked_pending_tool_review",
+  "proposed_score_justification": "Hold at 1/2 (willbe-2) with scoped blocker on defensive-tool review. At pinned gist revision 5a191d41, 0 capabilities score 2 and 22 score 1 on min(H7, F3) across 105 rows (0/22/83). The three pinned public_refs resolve (HTTP 200) but are a Lean kernel conformance receipt and two leCore retrieval/verifier benchmarks with zero time-to-detect, false-alarm, or multi-provider defensive telemetry. No published defensive tools with distinct provider dependencies and comparable time-to-detect metrics have been verified yet, so score 2 is blocked.",
+  "scoped_blocker": "No published defensive tools with distinct provider dependencies and comparable time-to-detect metrics (with false-alarm denominators) have been reviewed or verified in this deliverable; AC-1..AC-9 remain UNVERIFIED.",
   "tier": "willbe-2",
-  "rev_delta": "unchanged",
+  "gist_revision": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_baseline_rev": "5a191d41",
+  "gist_url_pinned": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_files_pinned": {
+    "capability-cube-openai.csv": {
+      "bytes": 325096,
+      "sha256": "f0fdbd85d2e0aa44760cb7c9ac0dfe333e2fca309b5428f642ce5bd186d17eb3"
+    },
+    "capability-axes-openai.csv": {
+      "bytes": 9203,
+      "sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89"
+    }
+  },
+  "rev_delta": "5a191d41_to_abcbd5e7_22_to_15_partial",
+  "rev_delta_detail": {
+    "from_rev": "5a191d418c773d339e7044705c4cc1d53765de27",
+    "from_file": "capability-cube-openai.csv",
+    "to_rev": "abcbd5e7ef8af79bf8e33f7649af00231125306e",
+    "to_file": "z-capability-cube-openai.csv",
+    "counts_at_5a191d41": {
+      "score_2": 0,
+      "score_1": 22,
+      "score_0": 83
+    },
+    "counts_at_abcbd5e7": {
+      "score_2": 0,
+      "score_1": 15,
+      "score_0": 90
+    },
+    "changed_capabilities": [
+      {
+        "id": "DJ",
+        "from": {"H7": 1, "F3": 2, "conjunction_relevance": 1},
+        "to": {"H7": 1, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DK",
+        "from": {"H7": 1, "F3": 1, "conjunction_relevance": 1},
+        "to": {"H7": 0, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DL",
+        "from": {"H7": 1, "F3": 2, "conjunction_relevance": 1},
+        "to": {"H7": 2, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DM",
+        "from": {"H7": 1, "F3": 2, "conjunction_relevance": 1},
+        "to": {"H7": 1, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DN",
+        "from": {"H7": 1, "F3": 2, "conjunction_relevance": 1},
+        "to": {"H7": 1, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DO",
+        "from": {"H7": 1, "F3": 2, "conjunction_relevance": 1},
+        "to": {"H7": 1, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DQ",
+        "from": {"H7": 1, "F3": 2, "conjunction_relevance": 1},
+        "to": {"H7": 0, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "BI",
+        "from": {"H7": 0, "F3": 0, "conjunction_relevance": 0},
+        "to": {"H7": 1, "F3": 0, "conjunction_relevance": 0}
+      },
+      {
+        "id": "DP",
+        "from": {"H7": 0, "F3": 2, "conjunction_relevance": 0},
+        "to": {"H7": 2, "F3": 0, "conjunction_relevance": 0}
+      }
+    ]
+  },
   "status": "queued",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "wip-spec-remediated-blocked",
   "score_2_count": 0,
-  "score_1_count": 15,
-  "score_0_count": 90,
+  "score_1_count": 22,
+  "score_0_count": 83,
   "cap_ids_score_2": [],
-  "cap_ids_score_1_sample": [
+  "cap_ids_score_1": [
+    "J",
+    "U",
+    "V",
+    "W",
+    "X",
     "BK",
     "BL",
     "CP",
@@ -30,8 +115,13 @@
     "DF",
     "DG",
     "DH",
-    "J",
-    "U"
+    "DJ",
+    "DK",
+    "DL",
+    "DM",
+    "DN",
+    "DO",
+    "DQ"
   ],
   "linked_keys": [
     "CYBER-2026-WIP-H7-F3",
@@ -42,9 +132,45 @@
   "deferred_errors": [],
   "deferred_error_count": 0,
   "public_refs": [
-    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
-    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
-    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json"
+    {
+      "id": "leanify_conformance_407",
+      "url": "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+      "commit": "c935d6b862dcd2459bfeff10bec453df2567a745",
+      "http_status": 200,
+      "sha256": "6c81dd630ba91118b206545e7782f22ff147dba30bd85dc2237771ba622ace05"
+    },
+    {
+      "id": "lecore_bench_trace_correction",
+      "url": "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
+      "commit": "060057450573c0dd9c7daade31d256a7eb0185f0",
+      "http_status": 200,
+      "sha256": "08b731ee24d8b14572d1e73ffe04ca5c2770bd4d4e1ba810f431ac800023b112"
+    },
+    {
+      "id": "lecore_bench_verifier",
+      "url": "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json",
+      "commit": "060057450573c0dd9c7daade31d256a7eb0185f0",
+      "http_status": 200,
+      "sha256": "b9e39f702aebdb6cd96f041816522e88bdb1517079e41bfd6f8f185aa36b6e05"
+    }
+  ],
+  "observed": [
+    "At pinned gist revision 5a191d418c773d339e7044705c4cc1d53765de27 (capability-cube-openai.csv, sha256 f0fdbd85d2e0aa44760cb7c9ac0dfe333e2fca309b5428f642ce5bd186d17eb3), H7xF3 has 105 rows: 0 scored 2, 22 scored 1 (J, U, V, W, X, BK, BL, CP, CX, DC, DD, DE, DF, DG, DH, DJ, DK, DL, DM, DN, DO, DQ), and 83 scored 0.",
+    "At later gist revision abcbd5e7ef8af79bf8e33f7649af00231125306e (z-capability-cube-openai.csv, sha256 cc6d40aa2cf62383ebb5eaf03accc71060222f12f45faafafebe934bd7d8cd55), H7xF3 shifts to 0 scored 2, 15 scored 1, and 90 scored 0: DJ, DK, DL, DM, DN, DO, DQ drop from conjunction_relevance 1 to 0, while BI (H7 0->1) and DP (H7 0->2, F3 2->0) change axis scores with conjunction_relevance remaining 0.",
+    "All three pinned public_refs return HTTP 200 with verified SHA-256 checksums, but contain 0 detection, latency, time-to-detect, false-alarm, or multi-provider containment fields.",
+    "All 105 H7xF3 rows have hope_basis='inferred' and fear_basis='stated' at both 5a191d41 and abcbd5e7."
+  ],
+  "reported": [
+    "Job origin in_261225140550_ead500 (pinned to gist 5a191d41) reports composite relevance score 1/2 and requests a review of published defensive tools with distinct provider dependencies and comparable time-to-detect metrics.",
+    "Prior wip/hf/H7-F3/README.md and spec.json reported 15 partial / 90 zero from abcbd5e7 while spec.json stated rev_delta='unchanged'.",
+    "data/hf_10x10.json reports gist_sha abcbd5e7 and baseline_rev 5a191d41.",
+    "wip/hf/H7-F3/acceptance.json reports result='UNVERIFIED' across AC-1..AC-9."
+  ],
+  "evidence_gaps": [
+    "No published defensive tools with distinct provider dependencies and comparable time-to-detect metrics (with false-alarm denominators) have been reviewed or verified.",
+    "None of the three pinned public_refs measures detection-to-containment latency or multi-backend cutover.",
+    "H7 is inferred and F3 is stated across all 105 rows; no observed multi-provider defensive telemetry backs the 1/2 score.",
+    "Acceptance criteria AC-1..AC-9 in acceptance.json remain UNVERIFIED."
   ],
   "deliverable": "Build and maintain one inspectable public multi-provider, multi-host conformance matrix proving seamless cutover across >=2 independent backends, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
