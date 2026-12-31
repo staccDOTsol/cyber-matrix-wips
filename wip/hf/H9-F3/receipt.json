@@ -1,0 +1,32 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "H9-F3",
+  "intake_item_id": "in_261225140552_f5675a",
+  "spawn_order_id": "so_261225140552_f5675a_261226015657",
+  "decision_key": "in_261225140552_f5675a@2026-12-26T01:56:57Z",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/hf/H9-F3",
+  "status": "contract_published_unverified",
+  "result": "unverified",
+  "score": 1,
+  "tier": "willbe-2",
+  "declared_sockets": {
+    "in": ["facts", "hints", "intents"],
+    "out": ["facts", "receipts", "reassess"]
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": true
+  },
+  "artifacts": [
+    "wip/hf/H9-F3/acceptance.json",
+    "wip/hf/H9-F3/ACCEPTANCE.md",
+    "wip/hf/H9-F3/receipt.json",
+    "wip/hf/H9-F3/reassess.json",
+    "scripts/check_acceptance.py"
+  ],
+  "emitted_at": "2026-12-31T00:13:00Z",
+  "note": "Acceptance contract, receipt, and reassess records published. Result remains unverified until real production evidence is submitted and signed off by the human repo owner."
+}
