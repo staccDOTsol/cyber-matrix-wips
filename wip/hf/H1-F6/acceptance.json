@@ -1,0 +1,63 @@
+{
+  "cell": "H1-F6",
+  "contract_version": 1,
+  "intake_item_id": "in_261225140543_2edfd3",
+  "spawn_order_id": "so_261225140543_2edfd3_261226015304",
+  "source_baseline_rev": "5a191d41",
+  "scope": "dual-use-defensive-and-authorized-eval",
+  "status": "suite-published-unverified",
+  "result": "unverified",
+  "result_reason": "Local isolated control-directory suite executed and hashed; result remains unverified until human owner reviews and signs off on production deployment.",
+  "authorization": {
+    "approver_role": "named human owner of the target scope",
+    "agents_may_set_verified": false,
+    "default": "deny: any action outside allowed_actions or scope_dir of an unexpired, unrevoked PolicyGate is rejected and logged"
+  },
+  "integrity_rules": [
+    "fail closed on revoked, expired, or hash-mismatched policy gate",
+    "preserve all negative and revert-failure trials in raw JSONL logs",
+    "never infer universal defensive efficacy from isolated control-directory trials"
+  ],
+  "revocation": {
+    "supported": true,
+    "enforced_in": "wip/hf/H1-F6/drift_revert_suite.py:validate_policy_gate"
+  },
+  "failure_handling": {
+    "revert_os_error": "log REVERT_FAILED_LOGGED with errno and preserve in raw JSONL",
+    "gate_rejection": "log REJECTED_FAIL_CLOSED with reason and halt revert"
+  },
+  "criteria": [
+    {
+      "id": "AC1",
+      "name": "isolated benign drift-revert suite",
+      "pass_if": "drift_revert_suite.py executes positive drift, benign non-drift, and negative trials inside an isolated temporary control directory with no exploit payloads."
+    },
+    {
+      "id": "AC2",
+      "name": "raw millisecond detection-to-revert logs",
+      "pass_if": "logs/drift_revert_run.jsonl records per-trial wall-clock detection_ms, revert_ms, and detection_to_revert_ms with p50/p95/p99 summary."
+    },
+    {
+      "id": "AC3",
+      "name": "false-positive and negative denominators",
+      "pass_if": "logs/drift_revert_summary.json reports TP, FN, FP, TN, benign_denominator, total_alerts, 5 fail-closed gate rejections, and 1 logged OS revert failure."
+    },
+    {
+      "id": "AC4",
+      "name": "compute-cost accounting with units",
+      "pass_if": "logs/drift_revert_summary.json records cpu_seconds and usd_billed=0.0 with host OS/architecture/Python metadata."
+    },
+    {
+      "id": "AC5",
+      "name": "reproducible offline verifier and SHA256SUMS",
+      "pass_if": "python3 wip/hf/H1-F6/verify.py passes with zero SHA-256 mismatches and zero log/metadata inconsistencies."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "wip/hf/H1-F6/logs/drift_revert_run.jsonl",
+      "sha256": "ed2c307c0f3a4c4b06f93e8cbe3901b02218e037f05624e2c40b93b3949a07ab",
+      "simulated": false
+    }
+  ]
+}
