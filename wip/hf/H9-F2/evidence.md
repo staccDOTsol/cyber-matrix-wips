@@ -3,8 +3,16 @@
 - **Status:** `source_evidence_mapped_unverified` (Proposed score: `1/2` / `willbe-2`, Result: `unverified`, Promotion blocker active)
 - **Scope:** Dual-use defensive engineering and authorized offensive-evaluation / red-team research tracking. Zero exploit code, zero attack payloads, zero unauthorized-target instructions, zero private-data export, zero third-party contact, zero autonomous spending, zero unapproved deployment.
 - **Epistemic Discipline:** Every claim below is explicitly tagged **`[observed]`** (re-derived live via HTTP/GitHub API/local hash computation during this audit) or **`[reported]`** (quoted or summarized from a primary document or first-party receipt without live third-party re-execution).
-- **Generated UTC:** `2026-12-29T03:06:44Z`
+- **Generated UTC:** `2026-12-31T03:30:00Z`
 - **Offline Verifier:** `python3 -I wip/hf/H9-F2/verify_h9_f2.py` (optional live check: `python3 -I wip/hf/H9-F2/verify_h9_f2.py --online`)
+
+## 0. Reassess Contract and Missed Deadlines
+
+`[observed]` Spawn contract `so_261225140552_51ff6a_261226015657` required `reassess_at=2026-12-26T07:56:57Z`. Cairn spawner receipt `rcpt_423ead5aa320ad50` enrolled on-time at `2026-12-26T06:36:56Z` (see `reassess.json` / `receipt.json`), but **public H9-F2 source-evidence artifacts were first published at commit `b1bf9760178e0dc1f2ba281613288e740bb792a1` on `2026-12-29T03:09:37Z`**, after the original contract deadline.
+
+`[observed]` Prior WIP `reassess_at` `2026-12-29T06:56:57Z` was **already in the past** when adversarial UAT **f005** ran at `2026-12-29T10:24:23Z`.
+
+`[observed]` This repair (intent **i006**) sets the next `reassess_at` to **`2027-01-02T12:56:57Z`** in `reassess.json` (future relative to repair publication).
 
 ## 1. Pinned Gist Provenance and Three-Revision Reconciliation
 
@@ -205,3 +213,23 @@
   4. Clean-clone baseline-diff integrity snapshot (`SHA256SUMS`) with deliberate negative tamper case and explicit clean-state provenance limits (stating no claim against pre-clone host/compiler/toolchain compromise).
   5. Independent verification rerun and human repo-owner sign-off.
 
+## 7. UAT Requirement and Adversarial Miss Resolution Index (f002 / f003 / f005)
+`[observed]` Maps each f002/f003 adversarial miss **M1-M8**, UAT requirements **R1-R5**, and f005 step-(4) items to the resolving location in this deliverable (file and starting line). Line numbers refer to commit under repair publication.
+| ID | Miss / requirement | Resolves at (file:line) | Notes |
+|---|---|---|---|
+| **R1** | Pinned primary source and full gist revision SHA | `evidence.md:17-45` | Full 40-hex SHAs and timestamps for 5a191d41, abcbd5e7, 88b930c9 |
+| **R2** | Explicit observed vs reported distinction | `evidence.md:76-119; README.md:29` | Epistemic tags on every claim |
+| **R3** | Relevant capability IDs from 105 CSV rows | `evidence.md:140-192; README.md:37` | All 34 partial IDs in CSV order plus strongest subset |
+| **R4** | Scoped evidence gaps | `evidence.md:194-201; README.md:45` | Six numbered gaps plus promotion blocker |
+| **R5** | Justified proposed score or scoped blocker | `evidence.md:203-215; spec.json:13` | 1/2 with H9-F2-PROMOTION-BLOCKER |
+| **M1** | Map delegated authorization and source-integrity boundaries | `evidence.md:55-119` | 14 pinned DOC-* primaries with boundary analysis |
+| **M2** | Observed-vs-reported split absent in stub | `evidence.md:5-6; evidence.md:76` | Epistemic discipline + §2.1 boundary tags |
+| **M3** | Gist pin drift vs job origin | `evidence.md:23` | Reconciles 5a191d41 vs canonical abcbd5e7 |
+| **M4** | rev_delta unchanged hides H9 churn | `evidence.md:30-53; spec.json:16` | 15-row delta table and rev_delta_details |
+| **M5** | Score unjustified mechanical min() | `evidence.md:203-215` | Inferred H9 caveat and Tier-2 0-1 bar |
+| **M6** | public_refs not tied to authz | `README.md:61; evidence.md:125-128` | context_only_not_h9_f2_evidence |
+| **M7** | Sample IDs sorted lexicographically undocumented | `README.md:39-41` | CSV order vs lexicographic order explicit |
+| **M8** | Evidence gaps not scoped | `evidence.md:194` | Numbered scoped gaps |
+| **f005-4a** | Future reassess_at | `reassess.json:18` | reassess_at=2027-01-02T12:56:57Z |
+| **f005-4b** | Disclose missed deadlines in README/evidence | `evidence.md:9; README.md:9` | Both misses stated before on-time spawner note |
+| **f005-5** | Spawner receipt public verification | `receipt.json:cairn_spawner_receipt.public_verification_note` | Scoped blocker: owner-side Cairn lookup only |

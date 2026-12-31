@@ -6,6 +6,13 @@
 **Origin Pin Reconciled:** [`5a191d418c773d339e7044705c4cc1d53765de27`](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27) (`2026-12-25T11:57:40Z`) | **Live Gist HEAD Checked:** [`88b930c9d17d8d3179c61b02f1f6ad48c895efd0`](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/88b930c9d17d8d3179c61b02f1f6ad48c895efd0) (`2026-12-28T21:53:50Z`, CSV byte-identical)  
 **`capability-axes-openai.csv` SHA-256:** `e3ee01429fd2917af60987e0c53aa03aab18c1891b19fddf2e9600bc3760dc17` (`0` direct, `34` partial, `71` zero across `105` rows)
 
+## Reassess and Missed Contract Deadlines
+
+- **`[observed]` MISSED original contract `reassess_at`:** `2026-12-26T07:56:57Z` (`spawn_order_id` `so_261225140552_51ff6a_261226015657`). Public H9-F2 mapping landed at commit `b1bf9760` on `2026-12-29T03:09:37Z`, after that deadline.
+- **`[observed]` MISSED prior WIP cycle `reassess_at`:** `2026-12-29T06:56:57Z` was past before adversarial UAT f005 at `2026-12-29T10:24:23Z`.
+- **`[observed]` On-time Cairn spawner enrollment (not a public-artifact deadline):** receipt `rcpt_423ead5aa320ad50` at `2026-12-26T06:36:56Z`, before `2026-12-26T07:56:57Z`.
+- **`[observed]` Next `reassess_at`:** `2027-01-02T12:56:57Z` in `reassess.json`. Per-miss UAT index: [`evidence.md`](./evidence.md) section **7**.
+
 ## Artifacts in This Directory
 
 - Full source-evidence mapping (14 pinned primary docs + all 105 CSV rows + 15-row revision delta): [`evidence.md`](./evidence.md)
