@@ -1,0 +1,43 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "H1-F3",
+  "intake_item_id": "in_261225212939_014e60",
+  "spawn_order_id": "so_261225212939_014e60_261226015133",
+  "decision_key": "in_261225212939_014e60@2026-12-26T01:51:33Z",
+  "project": "proj_1344",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/hf/H1-F3",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "status": "source_evidence_published_unverified",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "declared_sockets": {
+    "in": [
+      "facts",
+      "hints",
+      "intents"
+    ],
+    "out": [
+      "facts",
+      "receipts",
+      "reassess"
+    ]
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": true,
+    "original_reassess_at_missed": true
+  },
+  "artifacts": [
+    "wip/hf/H1-F3/README.md",
+    "wip/hf/H1-F3/spec.json",
+    "wip/hf/H1-F3/receipt.json",
+    "wip/hf/H1-F3/reassess.json"
+  ],
+  "emitted_at": "2026-12-31T03:05:00Z",
+  "note": "Remediated UAT misses M1-M7 (f002) and 8 FAIL requirements (f003, f004): replaced stale gist pin abcbd5e7 with 5a191d418c773d339e7044705c4cc1d53765de27, added pinned primary IR benchmark sources (NIST SP 800-61r3, IBM CODB 2025, Mandiant M-Trends 2025/2026) with explicit observed vs reported labels, mapped primary capability J (Host defence) and dropped off-topic refs, listed scoped gaps, and held score at 1/2."
+}
