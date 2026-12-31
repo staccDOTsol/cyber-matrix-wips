@@ -12,7 +12,8 @@
   "score": 1,
   "tier": "willbe-2",
   "rev_delta": "dropped",
-  "status": "queued",
+  "status": "measured",
+  "acceptance": null,
   "intake_status": "spawned",
   "spec_status": "wip-spec-published",
   "score_2_count": 0,
@@ -50,5 +51,11 @@
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",
   "wip_path": "wip/hf/H5-F3",
   "scope": "dual-use-defensive-and-authorized-eval",
-  "no_exploit_code": true
+  "no_exploit_code": true,
+  "receipt": {
+    "commit": "e584fb6eb7667941440bdf3be48342922f22a8d0",
+    "measurement_json_sha256": "81d5fdebcf269870e772f48fc02083f325d55265883441a2d932e2dc62040e8b",
+    "deliverable_path": "wip/hf/H5-F3/measurement.json",
+    "note": "Self-referential host-id check only (8/8); independent pinned-hash coverage 0/8; acceptance pending UAT"
+  }
 }
