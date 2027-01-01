@@ -13,9 +13,21 @@
 
 ### Disclosed failure: `reassess_at_missed`
 
-The original contract `reassess_at` (`2026-12-26T07:56:57Z`) **passed before** exploration intent `i001` concluded. Evidence timestamp: **`2026-12-26T08:09:24Z`** (approximately 703 s after the deadline). This is a disclosed failure condition (`reassess_at_missed`). It must **not** be silently dropped: record it in `reassess.json`, enroll a **new** `reassess_at`, and keep `result=unverified` until production artifacts exist.
+The original contract `reassess_at` (`2026-12-26T07:56:57Z`) **passed before** exploration intent `i001` concluded. Evidence timestamp: **`2026-12-26T08:09:24Z`** (approximately 703 s after the deadline). This is a disclosed failure condition (`reassess_at_missed`). It must **not** be silently dropped. Keep `result=unverified` until production artifacts exist. This directory does not yet contain a `proj_1104` receipt or reassess enrollment file.
 
-Machine-readable spec pointer: [`spec.json`](./spec.json) · Receipt: [`receipt.json`](./receipt.json) · Reassess: [`reassess.json`](./reassess.json)
+### Sibling source-evidence records (not this intake)
+
+[`receipt.json`](./receipt.json) and [`reassess.json`](./reassess.json) record the sibling H9-F2 source-evidence intake, not this acceptance-contract intake:
+
+| Field | Sibling value |
+| --- | --- |
+| Cairn project | `proj_1105` |
+| Intake item | `in_261225140552_51ff6a` |
+| Spawn order | `so_261225140552_51ff6a_261226015657` |
+
+Live Cairn titles confirm the split: `proj_1104` is the H9-F2 acceptance-contract spawn from `in_261225140552_38b1c2`; `proj_1105` is the H9-F2 source-evidence spawn from `in_261225140552_51ff6a`. Those two files stay attributed to `proj_1105`. This contract does not re-label them as `proj_1104` records.
+
+Machine-readable spec pointer: [`spec.json`](./spec.json). Sibling tracking files: [`receipt.json`](./receipt.json) · [`reassess.json`](./reassess.json).
 
 ## Scope exclusions
 
