@@ -1,7 +1,7 @@
 {
   "schema": "cairn-wip-receipt/v1",
   "receipt_id": "rcpt_423ead5aa320ad50",
-  "wip_receipt_id": "wip_rcpt_proj_1105_H9_F2_20261229T030644Z",
+  "wip_receipt_id": "wip_rcpt_proj_1105_H9_F2_20261231T033000Z",
   "project_id": "proj_1105",
   "cell": "H9-F2",
   "intake_item_id": "in_261225140552_51ff6a",
@@ -39,8 +39,11 @@
     "reassess_hint_key": "proj_024:h9063",
     "reassess_intent_key": "proj_024:i1231",
     "jira_issue": "FLOW-3911",
-    "verified": true
+    "verified": true,
+    "public_verification_note": "Spawner receipt rcpt_423ead5aa320ad50 cannot be re-verified with anonymous public GitHub/API access; ID is disclosed for owner-side Cairn lookup only."
   },
+  "repair_intent": "i006",
+  "repair_summary": "Adversarial UAT f005 repair: reassess deadline disclosure, per-miss R1-R5/M1-M8 index, future reassess_at 2027-01-02T12:56:57Z.",
   "artifacts": [
     "wip/hf/H9-F2/README.md",
     "wip/hf/H9-F2/spec.json",
@@ -50,6 +53,6 @@
     "wip/hf/H9-F2/verify_h9_f2.py",
     "wip/hf/H9-F2/SHA256SUMS"
   ],
-  "emitted_at": "2026-12-29T03:06:44Z",
-  "note": "H9-F2 source-evidence mapping, pinned primary docs, 105-row accounting, verifier, receipt, and reassess records published. Result stays unverified at score 1/2 under H9-F2-PROMOTION-BLOCKER until real production authorization/revocation/snapshot artifacts are submitted and signed off by the human repo owner."
+  "emitted_at": "2026-12-31T03:30:00Z",
+  "note": "H9-F2 source-evidence mapping with i006 UAT-miss repairs. Result stays unverified at score 1/2 under H9-F2-PROMOTION-BLOCKER until real production authorization/revocation/snapshot artifacts pass independent verification and receive human repo-owner sign-off (agents_may_set_verified: false)."
 }

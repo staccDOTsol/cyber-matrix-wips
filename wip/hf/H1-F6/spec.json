@@ -12,14 +12,20 @@
   "score": 1,
   "tier": "willbe-2",
   "rev_delta": "unchanged",
-  "status": "queued",
+  "status": "suite_and_receipt_published_unverified",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "wip-suite-published",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
   "score_2_count": 0,
   "score_1_count": 15,
   "score_0_count": 90,
   "cap_ids_score_2": [],
-  "cap_ids_score_1_sample": [
+  "cap_ids_score_1": [
+    "J",
+    "L",
+    "U",
+    "V",
+    "W",
     "BK",
     "CE",
     "CF",
@@ -29,9 +35,7 @@
     "CY",
     "DC",
     "DD",
-    "DF",
-    "J",
-    "L"
+    "DF"
   ],
   "linked_keys": [
     "CYBER-2026-WIP-H1-F6",
@@ -42,8 +46,18 @@
   "deferred_errors": [],
   "deferred_error_count": 0,
   "public_refs": [
-    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json",
-    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json"
+    {
+      "url": "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json",
+      "classification": "proxy_non_defensive",
+      "sha256": "a623e6f15847501cfb12946273b12298403ad9fea7e674dc6b99842fbd75b345",
+      "note": "BIP340 signature-vector correctness run (secs=402.25 unlabelled, 442 vectors, wrong=0); hardware unknown; not a defensive drift-revert workload."
+    },
+    {
+      "url": "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+      "classification": "proxy_non_defensive",
+      "sha256": "6c81dd630ba91118b206545e7782f22ff147dba30bd85dc2237771ba622ace05",
+      "note": "Kernel conformance run (407/407 agree, disagreements=0); no timing, FP, or cost fields."
+    }
   ],
   "deliverable": "Build and maintain one inspectable public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks, that documents safe dual-use boundaries, access-control gates, and benign verification-only scope for small operators",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",

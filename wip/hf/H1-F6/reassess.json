@@ -1,0 +1,18 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "cell": "H1-F6",
+  "intake_item_id": "in_261225140543_2edfd3",
+  "spawn_order_id": "so_261225140543_2edfd3_261226015304",
+  "project": "proj_1814",
+  "original_reassess_at": "2026-12-29T05:23:34Z",
+  "original_reassess_at_missed": true,
+  "reassess_at": "2026-12-31T23:59:59Z",
+  "enrolled_at": "2026-12-31T03:09:00Z",
+  "status": "reassess_at_missed",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "criteria_summary": "Scoped host/control drift-revert suite, raw millisecond logs, negative/fail-closed checks, SHA256SUMS, and offline verifier published for H1-F6. Score remains 1/2 (unverified) pending human owner review.",
+  "note": "Original reassess_at (2026-12-29T05:23:34Z) elapsed before suite publication and is recorded honestly as missed. Re-enrolled with future reassess_at 2026-12-31T23:59:59Z."
+}

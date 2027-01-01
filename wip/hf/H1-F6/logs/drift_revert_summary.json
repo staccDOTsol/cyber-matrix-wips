@@ -1,0 +1,49 @@
+{
+  "schema": "h1-f6.drift-revert.summary/v1",
+  "cell": "H1-F6",
+  "generated_at_utc": "2026-12-31T03:08:40.223351Z",
+  "scope_disclaimer": "Isolated local temporary control-directory workload only; no universal defensive efficacy inferred.",
+  "environment": {
+    "os": "Darwin",
+    "release": "25.4.0",
+    "machine": "arm64",
+    "python_version": "3.14.5"
+  },
+  "counts": {
+    "total_trials": 56,
+    "positive_drift_n": 25,
+    "benign_control_n": 25,
+    "negative_gate_n": 5,
+    "negative_revert_fail_n": 1,
+    "tp": 25,
+    "fn": 0,
+    "fp": 0,
+    "tn": 25,
+    "gate_rejected_fail_closed": 5,
+    "revert_failed_logged": 1
+  },
+  "timing_ms": {
+    "unit": "milliseconds_wall_clock",
+    "n": 25,
+    "min": 0.2295,
+    "p50": 0.6258,
+    "p95": 0.8454,
+    "p99": 0.8709,
+    "max": 0.878
+  },
+  "false_positive_rate": {
+    "fp": 0,
+    "tn": 25,
+    "benign_denominator": 25,
+    "benign_fp_rate": 0.0,
+    "total_alerts": 25,
+    "alert_fp_rate": 0.0
+  },
+  "compute_cost": {
+    "cpu_seconds": 0.031154,
+    "usd_billed": 0.0,
+    "billing_note": "Local workstation CPU execution; zero cloud USD spend."
+  },
+  "raw_log_file": "logs/drift_revert_run.jsonl",
+  "raw_log_sha256": "ed2c307c0f3a4c4b06f93e8cbe3901b02218e037f05624e2c40b93b3949a07ab"
+}

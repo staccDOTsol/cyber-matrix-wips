@@ -1,0 +1,18 @@
+{
+  "schema": "cairn-wip-reassess/v1",
+  "cell": "H1-F3",
+  "intake_item_id": "in_261225212939_014e60",
+  "spawn_order_id": "so_261225212939_014e60_261226015133",
+  "project": "proj_1344",
+  "original_reassess_at": "2026-12-26T20:52:44Z",
+  "original_reassess_at_missed": true,
+  "reassess_at": "2026-12-31T23:59:59Z",
+  "enrolled_at": "2026-12-31T03:05:00Z",
+  "status": "reassess_at_missed",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "criteria_summary": "Source-evidence remediation published for H1-F3 pinning 5a191d41 and primary IR benchmark sources with observed-vs-reported split, J capability mapping, and scoped gaps. Score remains 1/2 (unverified) until observed detection-to-containment latency logs with false-alarm denominators are submitted.",
+  "note": "Original reassess_at (2026-12-26T20:52:44Z) elapsed before remediation and is recorded honestly as missed without altering the original timestamp. Re-enrolled with future reassess_at 2026-12-31T23:59:59Z."
+}

@@ -5,12 +5,16 @@
   "spawn_order_id": "so_261225140552_8c6f51_261226015657",
   "original_reassess_at": "2026-12-26T07:56:57Z",
   "original_reassess_at_missed": true,
-  "reassess_at": "2026-12-30T07:56:57Z",
-  "enrolled_at": "2026-12-29T06:40:04Z",
+  "missed_reassess_windows": [
+    "2026-12-26T07:56:57Z",
+    "2026-12-30T07:56:57Z"
+  ],
+  "reassess_at": "2027-01-02T07:56:57Z",
+  "enrolled_at": "2026-12-31T04:00:00Z",
   "status": "reassess_re_enrolled_after_missed",
   "result": "unverified",
   "score": 1,
   "tier": "willbe-2",
-  "criteria_summary": "AC1-AC5 remain unverified; no real expiring approval receipt drill, revocation drill, or CI verification logs have been submitted.",
-  "note": "The original 2026-12-26T07:56:57Z reassess_at was missed before public publication. Re-enrolled honestly with future reassess_at 2026-12-30T07:56:57Z."
+  "criteria_summary": "AC1-AC5 remain unverified; delivery-delay localization is blocked on missing public claim, handoff, and accepted-artifact logs.",
+  "note": "Both 2026-12-26T07:56:57Z (original) and 2026-12-30T07:56:57Z elapsed without verification. Reported as failure (reassess_at_missed=true) and re-enrolled with future reassess_at 2027-01-02T07:56:57Z."
 }

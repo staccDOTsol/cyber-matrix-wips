@@ -10,26 +10,91 @@
   "quadrant": "og_5x5",
   "quadrant_label": "OG Stated 5x5",
   "score": 1,
+  "proposed_score": 1,
   "tier": "willbe-2",
-  "rev_delta": "unchanged",
-  "status": "queued",
+  "result": "unverified",
+  "agents_may_set_verified": false,
+  "rev_delta": "unchanged_0_10_95_at_5a191d41",
+  "status": "source_evidence_published_unverified",
   "intake_status": "spawned",
-  "spec_status": "wip-spec-published",
+  "spec_status": "source-evidence-remediated",
+  "reassess_at": "2026-12-31T23:59:59Z",
+  "original_reassess_at": "2026-12-26T20:52:44Z",
+  "original_reassess_at_missed": true,
+  "intake": {
+    "item_id": "in_261225212939_014e60",
+    "spawn_order_id": "so_261225212939_014e60_261226015133",
+    "decision_key": "in_261225212939_014e60@2026-12-26T01:51:33Z",
+    "project": "proj_1344",
+    "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+    "gist_url_pinned": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+    "reassess_at": "2026-12-26T20:52:44Z",
+    "reassess_at_missed": true
+  },
+  "gist_id": "6bc859e24401e5973961f4e51ff5cbc6",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_url_pinned": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+  "gist_files_pinned": {
+    "capability-axes-openai.csv": {
+      "bytes": 9203,
+      "sha256": "661562e0fc13849f33f2ef6825952ac78f185a9fdaa709ee098270db37c67e89"
+    },
+    "01_prose.md": {
+      "bytes": 13729,
+      "sha256": "af94ce6c688c7a8c0dea9faf50d2c912e218d4352b1037d0a7e7431a22bec714"
+    },
+    "hopes-fears.md": {
+      "bytes": 12300,
+      "sha256": "73254761c8b27e4057d2f7a1f135522e3474228d84ffb7644e1cb7eb3775cfde"
+    }
+  },
   "score_2_count": 0,
   "score_1_count": 10,
   "score_0_count": 95,
   "cap_ids_score_2": [],
-  "cap_ids_score_1_sample": [
+  "cap_ids_score_1_relevant": [
+    {
+      "id": "J",
+      "name": "Host defence",
+      "line": 11,
+      "h1": 1,
+      "f3": 1,
+      "min_h1_f3": 1,
+      "relevance": "primary_defensive_ir",
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L11"
+    },
+    {
+      "id": "U",
+      "name": "Composer-rescue discovery",
+      "line": 22,
+      "h1": 1,
+      "f3": 1,
+      "min_h1_f3": 1,
+      "relevance": "f3_automation_context_only",
+      "permalink": "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27#file-capability-axes-openai-csv-L22"
+    }
+  ],
+  "cap_ids_score_1_dropped_off_topic": [
     "BK",
     "CP",
     "CX",
     "DC",
     "DD",
     "DF",
+    "V",
+    "W"
+  ],
+  "cap_ids_score_1_sample": [
     "J",
     "U",
     "V",
-    "W"
+    "W",
+    "BK",
+    "CP",
+    "CX",
+    "DC",
+    "DD",
+    "DF"
   ],
   "linked_keys": [
     "CYBER-2026-WIP-H1-F3",
@@ -40,9 +105,60 @@
   "deferred_errors": [],
   "deferred_error_count": 0,
   "public_refs": [
-    "https://huggingface.co/staccs/Leanify-1-Kernel/blob/c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
-    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_trace_correction.json",
-    "https://github.com/AnOversizedMooseWithSocks/leCore/blob/060057450573c0dd9c7daade31d256a7eb0185f0/docs/research/evidence/bench_verifier.json"
+    "https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6/5a191d418c773d339e7044705c4cc1d53765de27",
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+    "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
+    "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2025",
+    "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026"
+  ],
+  "pinned_sources": [
+    {
+      "name": "NIST SP 800-61r3",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+      "archive_url": "http://web.archive.org/web/20261214092137/https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r3.pdf",
+      "revision_pin": "NIST SP 800-61r3 (DOI 10.6028/NIST.SP.800-61r3)",
+      "retrieved_at": "2026-12-31",
+      "bytes": 1040566,
+      "sha256": "e5593d6bb85daecec7e8d9549400c7b3473bcc3f06e469c82218073afa7fba2d",
+      "classification": "normative_framework"
+    },
+    {
+      "name": "IBM Cost of a Data Breach Report 2025",
+      "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
+      "archive_url": "http://web.archive.org/web/20261224061210/https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
+      "revision_pin": "2025-07-30",
+      "retrieved_at": "2026-12-31",
+      "bytes": 55170,
+      "sha256": "3613f35412d2720c16be7e8602141817a8218fe6abb2af853675e8a98c90d3d8",
+      "classification": "reported"
+    },
+    {
+      "name": "Mandiant M-Trends 2025",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2025",
+      "archive_url": "http://web.archive.org/web/20261214090009/https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2025",
+      "revision_pin": "M-Trends 2025",
+      "retrieved_at": "2026-12-31",
+      "bytes": 195453,
+      "sha256": "b6828676fc086be6f8749336a9c0a0284541da05b2f7ea3d2d1ccf6dbb05cc3c",
+      "classification": "reported"
+    },
+    {
+      "name": "Mandiant M-Trends 2026",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026",
+      "archive_url": "http://web.archive.org/web/20261222080250/https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026",
+      "revision_pin": "M-Trends 2026",
+      "retrieved_at": "2026-12-31",
+      "bytes": 214569,
+      "sha256": "ed892349661e1d1ed530c0f082233cf97c84d097019f5aa7e7587ed5694bf287",
+      "classification": "reported"
+    }
+  ],
+  "score_justification": "Hold at 1/2. All external IR benchmark figures (IBM 241-day lifecycle, M-Trends 11-day/14-day dwell times) are vendor-reported survey or casework aggregates, not observed detection-to-containment latency on authorized telemetry. At pinned gist 5a191d41, 0 of 105 capabilities score 2 and only J (Host defence) directly addresses host incident response.",
+  "evidence_gaps": [
+    "No observed detection-to-containment latency logs or false-alarm denominators in wip/hf/H1-F3/.",
+    "IBM Cost of a Data Breach 2025 combines MTTI, MTTC, and restore without separate containment-only distribution.",
+    "M-Trends 2025 and 2026 report dwell time (compromise-to-detection) without containment latency or raw case logs.",
+    "evals.mitre.org returned a 3,212 B JS shell; news.sophos.com timed out; attack.mitre.org/resources/engenuity/ (404) and CISA playbooks (403) were unreachable in prior UAT."
   ],
   "deliverable": "Build and maintain one inspectable public host/control drift-revert suite with raw millisecond detection-to-revert logs and negative checks, that reports real detection-to-containment latency percentiles on authorized telemetry with false-alarm denominators (no exploits)",
   "eclipse_bar": "Close the gap from score 1 (willbe-2) to an honest, independently checkable 2: deliver one narrow working component with pinned SHA-256 manifest, raw logs, negative/failure cases, and zero overclaim beyond the measured scope",

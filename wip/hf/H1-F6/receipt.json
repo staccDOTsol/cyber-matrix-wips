@@ -1,0 +1,100 @@
+{
+  "schema": "cairn-wip-receipt/v1",
+  "cell": "H1-F6",
+  "project": "proj_1814",
+  "intake_item_id": "in_261225140543_2edfd3",
+  "spawn_order_id": "so_261225140543_2edfd3_261226015304",
+  "decision_key": "in_261225140543_2edfd3@2026-12-26T01:53:04Z",
+  "repo": "https://github.com/staccDOTsol/cyber-matrix-wips",
+  "wip_path": "wip/hf/H1-F6",
+  "gist_revision_pinned": "5a191d418c773d339e7044705c4cc1d53765de27",
+  "status": "suite_and_receipt_published_unverified",
+  "result": "unverified",
+  "score": 1,
+  "proposed_score": 1,
+  "tier": "willbe-2",
+  "declared_sockets": {
+    "in": [
+      "facts",
+      "hints",
+      "intents"
+    ],
+    "out": [
+      "facts",
+      "receipts",
+      "reassess"
+    ]
+  },
+  "observable_status": {
+    "project_or_wip_spawned": true,
+    "initial_intent_open": true,
+    "receipt_emitted": true,
+    "reassess_enrolled_with_reassess_at": true,
+    "original_reassess_at_missed": true
+  },
+  "timing_ms": {
+    "workload": "isolated_local_control_dir_drift_revert",
+    "unit": "milliseconds_wall_clock",
+    "n": 25,
+    "min": 0.2295,
+    "p50": 0.6258,
+    "p95": 0.8454,
+    "p99": 0.8709,
+    "max": 0.878
+  },
+  "fp_rate": {
+    "fp": 0,
+    "tn": 25,
+    "benign_denominator": 25,
+    "benign_fp_rate": 0.0,
+    "tp": 25,
+    "fn": 0,
+    "total_alerts": 25,
+    "alert_fp_rate": 0.0,
+    "negative_gate_rejections": 5,
+    "negative_revert_failures_logged": 1
+  },
+  "compute_cost": {
+    "cpu_seconds": 0.031154,
+    "usd_billed": 0.0,
+    "environment": "Darwin 25.4.0 arm64 Python 3.14.5"
+  },
+  "proxy_refs": [
+    {
+      "ref": "hf:staccs/Leanify-1-Kernel@c935d6b862dcd2459bfeff10bec453df2567a745/receipts/custody/bip340-vectors.json",
+      "sha256": "a623e6f15847501cfb12946273b12298403ad9fea7e674dc6b99842fbd75b345",
+      "classification": "proxy_non_defensive",
+      "secs_unlabelled": 402.25,
+      "total_vectors": 442,
+      "derived_mean_ms_per_vector": 910.1,
+      "wrong": 0,
+      "hardware": "unknown",
+      "fp_rate": null,
+      "compute_cost": null
+    },
+    {
+      "ref": "hf:staccs/Leanify-1-Kernel@c935d6b862dcd2459bfeff10bec453df2567a745/receipts/kernel/conformance-407.json",
+      "sha256": "6c81dd630ba91118b206545e7782f22ff147dba30bd85dc2237771ba622ace05",
+      "classification": "proxy_non_defensive",
+      "total_agree": 407,
+      "disagreements": 0,
+      "timing_ms": null,
+      "fp_rate": null,
+      "compute_cost": null
+    }
+  ],
+  "artifacts": [
+    "wip/hf/H1-F6/README.md",
+    "wip/hf/H1-F6/spec.json",
+    "wip/hf/H1-F6/acceptance.json",
+    "wip/hf/H1-F6/receipt.json",
+    "wip/hf/H1-F6/reassess.json",
+    "wip/hf/H1-F6/drift_revert_suite.py",
+    "wip/hf/H1-F6/verify.py",
+    "wip/hf/H1-F6/logs/drift_revert_run.jsonl",
+    "wip/hf/H1-F6/logs/drift_revert_summary.json",
+    "wip/hf/H1-F6/SHA256SUMS"
+  ],
+  "emitted_at": "2026-12-31T03:09:00Z",
+  "note": "Delivered scoped benign drift-revert suite, raw ms JSONL logs (n=56 trials: 25 positive drift, 25 benign, 5 fail-closed gate rejections, 1 logged OS revert failure), offline verifier, SHA256SUMS, and remediated UAT misses M1-M7. Score held at 1/2 (unverified) until human owner review."
+}
